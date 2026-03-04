@@ -27,11 +27,11 @@
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
 | Sign Up Editing | Reem | [#17](https://github.com/R20eem/env-monitoring-dashboard/issues/17) | 18 March 2026 |  
-| Blog page | Reem | # |  Mar 2026 |
+| Blog page | Reem |  |  Mar 2026 |
 | CICD Tools | Quintin | [#18](https://github.com/R20eem/env-monitoring-dashboard/issues/18) |  Mar 2026 |
 | Wiki Set-up | Maryam | [#19](https://github.com/R20eem/env-monitoring-dashboard/issues/19) |  Mar 2026 |
 | Front-end Sign-in and Sign-up | Maryam |  |  Mar 2026 |
-| Front-end NavBar/Footer | Kuye | # |  Mar 2026 |
+| Front-end NavBar/Footer | Kuye | [#20](https://github.com/R20eem/env-monitoring-dashboard/issues/20) |  Mar 2026 |
 
 
 ## Issues Identified 
