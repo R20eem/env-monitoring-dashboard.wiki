@@ -24,6 +24,15 @@
 ## Action Items
 
 
+| Task | Assigned To | Linked Issue | Deadline |
+|------|------------|--------------|----------|
+| Sign up updated | Reem | # |  Mar 2026 | 
+| Blog page | Reem | # |  Mar 2026 |
+| Testing CICD | Quintin | # |  Mar 2026 |
+| Wiki set-up | Maryam | # |  Mar 2026 |
+| Front-end Sign-in and Sign-up | Maryam | # |  Mar 2026 |
+| Front-end Sign-in and Sign-up | Kuye | # |  Mar 2026 |
+
 ## Issues Identified 
 
 
