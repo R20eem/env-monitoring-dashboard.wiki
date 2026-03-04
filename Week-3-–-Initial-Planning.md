@@ -26,7 +26,7 @@
 
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
-| Sign Up Editing | Reem | [#17] (https://github.com/R20eem/env-monitoring-dashboard/issues/12) | March 2026 |
+| Sign Up Editing | Reem | [#17] (https://github.com/R20eem/env-monitoring-dashboard/issues/17) | March 2026 |
 | Blog page | Reem | # |  Mar 2026 |
 | Testing CICD | Quintin | # |  Mar 2026 |
 | Wiki set-up | Maryam | # |  Mar 2026 |
