@@ -3,7 +3,7 @@
 **Duration:** 20 minutes  
 **Meeting Type:** Online   
 **Location:** Microsoft Teams    
-**Attendees:** Maryam, Reem, Kuya 
+**Attendees:** Maryam, Reem, Tenyi   
 **Minutes Recorded By:** Maryam
 
 
