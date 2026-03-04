@@ -3,7 +3,7 @@
 **Duration:** 56 minutes  
 **Meeting Type:** In-Person + Online  
 **Location:** Laidlaw Library   
-**Attendees:** Maryam, Reem, Kuya, Quintin  
+**Attendees:** Maryam, Reem, Tenyi, Quintin  
 **Minutes Recorded By:** Maryam
 
 
