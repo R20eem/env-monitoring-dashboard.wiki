@@ -32,6 +32,7 @@
 | Wiki set-up | Maryam | # |  Mar 2026 |
 | Front-end Sign-in and Sign-up | Maryam | #10 |  Mar 2026 |
 | Front-end Sign-in and Sign-up | Kuye | # |  Mar 2026 |
+| Create GitHub repository | Reem | [#12](https://github.com/R20eem/env-monitoring-dashboard/issues/12) | 18 Feb 2026 |
 
 ## Issues Identified 
 
