@@ -1,4 +1,31 @@
+## Meeting Details
+**Date:** 27 Feb 2026  
+**Duration:** 20 minutes  
+**Meeting Type:** Online   
+**Location:** Microsoft Teams    
+**Attendees:** Maryam, Reem, Kuya 
+**Minutes Recorded By:** Maryam
 
-* Date: 17 Feb 2026
-* Duration: 30 minutes 
-* Attendees: Maryam ,Reem, Kuya, Quintin
+
+## Meeting Objective
+
+
+## Agenda 
+
+
+
+## Discussion Summary
+
+
+## Decisions Made
+
+
+## Action Items
+
+
+## Issues Identified 
+
+
+## Next Meeting
+
+ 
