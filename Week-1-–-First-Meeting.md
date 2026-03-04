@@ -3,7 +3,7 @@
 **Duration:** 30 minutes  
 **Meeting Type:** In-Person  
 **Location:** Sir William Henry Bragg Building   
-**Attendees:** Maryam, Reem, Kuya, Quintin  
+**Attendees:** Maryam, Reem, Tenyi, Quintin  
 **Minutes Recorded By:** Maryam
 
 
