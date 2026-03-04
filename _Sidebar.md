@@ -5,6 +5,6 @@
 
 ## Meetings
 - [[Meeting Note]]
-  - [[Week 1 – Project Direction & Planning]]
-  - [[Week 2 – Requirements & Personas]]
-  - [[Week 3 – Architecture Discussion]]
+  - [[Week 1 – First Meeting]]
+  - [[Week 2 – Personas & Changing Project]]
+  - [[Week 3 – Initial Planning]]
