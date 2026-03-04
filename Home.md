@@ -1,4 +1,3 @@
-# Crop Health Environmental Monitoring Dashboard
 ## Project Overview
 This project is a web-based Environmental Monitoring Dashboard focused on crop health monitoring.
 The system receives crop infection and environmental readings, validates incoming data, stores time-stamped records, applies alert logic based on defined thresholds, and presents results through an accessible and user-friendly dashboard.
