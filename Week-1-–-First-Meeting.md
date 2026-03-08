@@ -36,7 +36,7 @@ Overall, the meeting helped the team align their understanding of the project an
 * The team will continue researching similar environmental monitoring dashboards to gather design inspiration.
 * Weekly meetings will be held to discuss progress and coordinate tasks.
 * Will have a meeting with Julian.
-*  
+
 
 ## Action Items
 | Task | Assigned To | Deadline |
