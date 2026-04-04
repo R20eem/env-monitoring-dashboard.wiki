@@ -1,4 +1,4 @@
-# 📋 Requirements & Planning
+
 ## 📌 Introduction
 Type here 
 
