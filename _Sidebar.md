@@ -1,5 +1,6 @@
 ## Main Pages
 - [[Home]]
+- [[Requirements & Planning]]
 - [[Authentication System]]
 - [[Blog / Posts System]]
 - [[Personas]]
