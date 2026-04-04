@@ -1,17 +1,24 @@
 
 ## 📌 Introduction
-Type here 
+
+what the project is
 
 ## 🎯 Problem Statement
-type 
+
+what issue we are solving
 
 ## 👥 Stakeholders
-type here
+
+who uses it
 
 ## System Requirements
-type 
+
+what the system must do
 
 ## Deliverables 
+
+what we actually built
+
 The system was designed to include the following core deliverables:
 
 ## 🔗 Related Pages
