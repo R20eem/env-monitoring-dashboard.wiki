@@ -6,11 +6,11 @@
 - [[Implementation]]
 - [[Testing]]
 - [[Project Management]]
-- [[Meeting Note]]
+- [[Meetings & Process]]
 
 
 ## Meetings
-- [[Meeting Note]]
+- [[Meetings & Process]]
   - [[Week 1 – First Meeting]]
   - [[Week 2 – Personas & Changing Project]]
   - [[Week 3 – Initial Planning]]
