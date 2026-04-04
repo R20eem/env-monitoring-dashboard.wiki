@@ -1,9 +1,13 @@
 ## Main Pages
 - [[Home]]
 - [[Requirements & Planning]]
-- [[Authentication System]]
-- [[Blog / Posts System]]
-- [[Personas]]
+- [[Design]]
+- [[System Design]]
+- [[Implementation]]
+- [[Testing]]
+- [[Project Management]]
+- [[Meeting Note]]
+
 
 ## Meetings
 - [[Meeting Note]]
