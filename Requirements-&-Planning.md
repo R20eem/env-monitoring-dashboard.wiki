@@ -8,6 +8,11 @@ type
 ## 👥 Stakeholders
 type here
 
+## System Requirements
+
+## Deliverables 
+The system was designed to include the following core deliverables:
+
 ## 🔗 Related Pages
 * [[Personas]]
 * [[Job Stories / User Stories]] 
