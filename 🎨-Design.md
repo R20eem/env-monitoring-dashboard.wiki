@@ -1,5 +1,4 @@
-# 🎨 Design
-it will have these three main pages:
+# It will have these three main pages:
 
 ## Wireframes
 
