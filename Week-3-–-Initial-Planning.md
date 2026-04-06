@@ -26,9 +26,9 @@
 * Uncertainty about available data led to postponing detailed dashboard implementation
 * Agreed that the system should support different users (farmers, researchers, community members)
 * Discussed adding features such as:
-* * blog/posts for farmers
-* * alerts and notifications
-* * filtering data by location
+** blog/posts for farmers
+* * * alerts and notifications
+* * * filtering data by location
 * Highlighted need for simple UI for farmers (images, minimal complexity)
 * Discussed accessibility (language, usability, simple interface)
 * Decided to start frontend work while waiting for data
