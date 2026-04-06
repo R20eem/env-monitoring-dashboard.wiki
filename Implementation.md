@@ -1,4 +1,5 @@
-main pages: 
+## Authentication System
+- [[Authentication System]]
 
 ## Public System
 
@@ -6,6 +7,6 @@ main pages:
 
 ## Researcher System
 
-## Authentication System
+## Blog system 
 
 
