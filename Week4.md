@@ -4,7 +4,7 @@
 **Meeting Type:** Online   
 **Location:** Microsoft Teams    
 **Attendees:** Quintin, Reem, Tenyi   
-**Minutes Recorded By:** Maryam
+**Minutes Recorded By:**
 
 
 ## Meeting Objective
