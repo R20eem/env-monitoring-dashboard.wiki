@@ -8,15 +8,30 @@
 
 
 ## Meeting Objective 
-
+* Plan the system structure and features
+* Decide on system design (dashboard, pages, users)
+* Assign development tasks to team members
 
 
 ## Agenda 
-
+* Define system features and structure
+* Discuss dashboard design and data requirements
+* Identify user roles (farmers, researchers, community)
+* Plan initial development tasks
+* Discuss accessibility and usability
 
 
 ## Discussion Summary
-
+* The team discussed how the dashboard should look and what data it will display
+* Uncertainty about available data led to postponing detailed dashboard implementation
+* Agreed that the system should support different users (farmers, researchers, community members)
+* Discussed adding features such as:
+* * blog/posts for farmers
+* * alerts and notifications
+* * filtering data by location
+* Highlighted need for simple UI for farmers (images, minimal complexity)
+* Discussed accessibility (language, usability, simple interface)
+* Decided to start frontend work while waiting for data
 
 ## Decisions Made
 
