@@ -1,7 +1,7 @@
 ## Meeting Details
-**Date:** 19 Mar 2026  
+**Date:** 27 Mar 2026  
 **Duration:** 20 minutes  
-**Meeting Type:** Online   
+**Meeting Type:** In PersonOnline   
 **Location:** Microsoft Teams    
 **Attendees:** Quintin, Reem, Tenyi   
 **Minutes Recorded By:** Maryam
