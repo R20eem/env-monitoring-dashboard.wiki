@@ -14,3 +14,8 @@ valid login works
 invalid login error message
 extreme values correct alert
 maybe as well images to prove 
+
+like this maybe to be organised ? 
+Test:
+Expected result:
+Actual result:
