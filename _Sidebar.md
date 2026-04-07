@@ -17,3 +17,4 @@
   - [[ Week4 ]]
   - [[ Week 5 – Project Structuring Meeting ]]
   - [[ Week 5 – Product Owner Meeting ]]
+  - [[ Week 5 – Task Allocation (After Planning) ]]
