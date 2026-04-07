@@ -57,7 +57,7 @@
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
 | Full Project Plan | Maryam | [#47](https://github.com/R20eem/env-monitoring-dashboard/issues/47) | 30 March 2026 |  
-| Define Easter break tasks | Maryam | [#48](https://github.com/R20eem/env-monitoring-dashboard/issues/48) | 30 Mar 2026 |
+| Define Easter break tasks | Maryam | [#48](https://github.com/R20eem/env-monitoring-dashboard/issues/48) | 30 March 2026 |
 
 ## Issues Identified 
 * Uncertainty about implementing the scanning feature
