@@ -57,8 +57,9 @@
 
 
 ## Issues Identified 
-
+* Uncertainty about implementing the scanning feature
+* Need for clearer integration between frontend and backend
 
 ## Next Meeting
-
+To be scheduled after completion of project plan and task allocation
  
