@@ -15,4 +15,4 @@
   - [[Week 2 – Personas & Changing Project]]
   - [[Week 3 – Initial Planning]]
   - [[ Week4 ]]
-  - [[ Week 5 ]]
+  - [[ Week 5 – Team Planning Meeting ]]
