@@ -17,7 +17,8 @@ Following the completion of the full project plan, tasks were allocated through 
 | Updated Frontend Design & Layout | Tenyi | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
 | Scan Page backend | Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
 | Farmers Frontend (Dashboard) | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
-| Scan Page Frontend |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  | Profile Page (Full) | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  | Alerts (Public + Farmers) |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) |  April 2026 |   | Alerts (Researchers) |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) |  April 2026 |  
+| Scan Page Frontend |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  | Profile Page (Full) | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
+| Alerts (Public + Farmers) |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) |  April 2026 |  | Alerts (Researchers) |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) |  April 2026 |  
 
 
 
