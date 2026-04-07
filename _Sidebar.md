@@ -15,4 +15,5 @@
   - [[Week 2 – Personas & Changing Project]]
   - [[Week 3 – Initial Planning]]
   - [[ Week4 ]]
-  - [[ Week 5 – Team Planning Meeting ]]
+  - [[ Week 5 – Project Structuring Meeting ]]
+  - [[ Week 5 – Product Owner Meeting ]]
