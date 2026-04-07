@@ -54,7 +54,10 @@
 * Team members will select tasks based on the prepared plan
 
 ## Action Items
-
+| Task | Assigned To | Linked Issue | Deadline |
+|------|------------|--------------|----------|
+| Full Project Plan | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 30 March 2026 |  
+| Define Easter break tasks | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 30 Mar 2026 |
 
 ## Issues Identified 
 * Uncertainty about implementing the scanning feature
