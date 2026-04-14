@@ -32,8 +32,8 @@ Following the completion of the full project plan, tasks were allocated through 
 | Requirements & Planning (Problem Statement) | Tenyi | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
 | Requirements & Planning (Stakeholders) | Tenyi | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
 | Requirements & Planning (Deliverables) |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
-| Personas Final Version | Tenyi | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
-| Job Stories / User Stories |  | [#51](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
+| Personas Final Version | Tenyi | [#51](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
+| Job Stories / User Stories |   | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
 | Design (Wireframe + UX Testing) | Tenyi | [#52](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
 | Design (Design Decisions) | Tenyi | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
 | Design (Accessibly) |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
