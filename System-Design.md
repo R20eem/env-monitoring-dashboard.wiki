@@ -1,12 +1,14 @@
-Main pages: 
-
-## Architecture
+## System Architecture
+frontend backend database 
 
 ## Data Flow 
 
 What happens to the data step by step?
 What happens when new data arrives?
-How does dashboard get updated?
+How does dashboard get updated
+
+## Data Structure 
+
 
 ## Data & Alerts
 How does the system decide something is good or bad
