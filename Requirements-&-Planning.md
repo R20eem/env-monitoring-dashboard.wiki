@@ -9,7 +9,7 @@ who uses it
 
 ## Personas 
 
-## Job stories 
+## User/job stories 
 what users want to do
 
 ## Key Features 
