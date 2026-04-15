@@ -39,7 +39,7 @@ Introduce team members, understand the project, and decided how we can divide th
 Review project progress and consider alternative approaches  
 
 
-#### Key Decisions
+### Key Decisions
 - Identified that the environmental monitoring system may be complex to implement after the workshop  
 - Considered switching to a flight booking system  
 - Decided to seek approval before making any changes  
