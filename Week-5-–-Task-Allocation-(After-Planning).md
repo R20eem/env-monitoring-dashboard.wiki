@@ -30,7 +30,7 @@ Following the completion of the full project plan, tasks were allocated through 
 |------|------------|--------------|----------|
 | Documentation & Project Coordination | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
 | Requirements & Planning (Problem Statement) | Tenyi | [#54](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
-| Requirements & Planning (Stakeholders) | Tenyi | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
+| Requirements & Planning (Stakeholders) | Tenyi | [#55](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
 | Requirements & Planning (Deliverables) |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
 | Personas Final Version | Tenyi | [#51](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
 | Job Stories / User Stories |   | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
