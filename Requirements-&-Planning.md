@@ -1,26 +1,16 @@
 
-## 📌 Introduction
+## Problem Statement
 
-what the project is
+what issue we are solving and why it matters 
 
-## 🎯 Problem Statement
-
-what issue we are solving
-
-## 👥 Stakeholders
+## Stakeholders
 
 who uses it
 
-## System Requirements
+## Personas 
 
-what the system must do
+## Job stories 
+what users want to do
 
-## Deliverables 
-
-what we actually built
-
-The system was designed to include the following core deliverables:
-
-## 🔗 Related Pages
-* [[Personas]]
-* [[Job Stories / User Stories]] 
+## Key Features 
+that we decided to build 
