@@ -161,6 +161,16 @@ To be scheduled
 ## Next Meeting
 Scheduled for the following week to review progress and integrate data 
 
+## Meeting Details
+**Date:** 17 Mar 2026  
+**Duration:** 20 minutes  
+**Meeting Type:** Online   
+**Location:** Microsoft Teams    
+**Attendees:** Quintin, Reem, Tenyi   
+**Minutes Recorded By:** 
+
+
+
 ## Meetings
 * [[ Week 1]]
 * Week 2 - 
