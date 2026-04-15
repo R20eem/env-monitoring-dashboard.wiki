@@ -8,7 +8,7 @@ who uses it
 
 ## Personas 
 
-## User/job stories 
+## User/ Job stories 
 what users want to do
 
 ## Key Features 
