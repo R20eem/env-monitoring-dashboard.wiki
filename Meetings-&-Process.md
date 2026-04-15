@@ -1,7 +1,7 @@
 This page documents all formal team meetings held throughout the project.
 Each meeting includes discussion points, decisions made, and assigned actions
 
-## Meeting Details
+## Week 1 Meeting Details
 **Date:** 17 Feb 2026  
 **Duration:** 30 minutes  
 **Meeting Type:** In-Person  
