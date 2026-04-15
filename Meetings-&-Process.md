@@ -1,18 +1,11 @@
-This page documents all formal team meetings held throughout the project.
-Each meeting includes discussion points, decisions made, and assigned actions
-
 ## Week 1 Meeting Details
 **Date:** 17 Feb 2026  
 **Duration:** 30 minutes  
-**Meeting Type:** In-Person  
-**Location:** Sir William Henry Bragg Building   
 **Attendees:** Maryam, Reem, Tenyi, Quintin  
 **Minutes Recorded By:** Maryam
 
-
-## Meeting Objective 
-The objective of the meeting is to get to know each other, discuss each member strengths and technical backgrounds, share initial thoughts about the project.
-
+###  Meeting Objective 
+Introduce team members, understand the project, and decided how we can divide the project.
 
 ## Agenda
 * Team member introductions
