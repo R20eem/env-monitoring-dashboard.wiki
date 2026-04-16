@@ -1,10 +1,11 @@
 ## Week 1
+### Meeting Details
 **Date:** 17 Feb 2026  
 **Duration:** 30 minutes  
 **Attendees:** Maryam, Reem, Tenyi, Quintin  
 **Minutes Recorded By:** 
 
-###  Meeting Objective 
+### Meeting Objective 
 Introduce team members, understand the project, and decided how we can divide the project.
 
 ### Key Decisions
@@ -77,7 +78,7 @@ Improvements:
 **Minutes Recorded By:** Maryam
 
 
-###  Meeting Objective 
+### Meeting Objective 
 Plan system structure, decide on system design (dashboard, pages, users), define features, and assign tasks  
 
 ### Key Decisions
@@ -89,7 +90,7 @@ Plan system structure, decide on system design (dashboard, pages, users), define
 - Git branches will be used for teamwork  
 - Green/white colour scheme selected  
 
-####  Action Items
+#### Action Items
 
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
@@ -125,7 +126,7 @@ Plan system structure, decide on system design (dashboard, pages, users), define
 
 
 ## Week 4 
-###  Meeting Details
+### Meeting Details
 **Date:** 17 Mar 2026  
 **Duration:** 20 minutes     
 **Attendees:** Quintin, Reem, Tenyi   
