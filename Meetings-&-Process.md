@@ -69,49 +69,27 @@ Improvements:
 
 
 
-## Week 3 Meeting Details
+## Week 3 – System Planning & Task Allocation
+### Meeting Details
 **Date:** 03 March 2026  
-**Duration:** 56 minutes  
-**Meeting Type:** In-Person + Online  
-**Location:** Laidlaw Library   
+**Duration:** 56 minutes   
 **Attendees:** Maryam, Reem, Tenyi, Quintin  
 **Minutes Recorded By:** Maryam
 
 
-## Meeting Objective 
-* Plan the system structure and features
-* Decide on system design (dashboard, pages, users)
-* Assign development tasks to team members
+###  Meeting Objective 
+Plan system structure, decide on system design (dashboard, pages, users), define features, and assign tasks  
 
+### Key Decisions
+- Dashboard will be the main page of the system  
+- System will support multiple user roles (farmers, researchers, community)  
+- Dashboard will be simple for farmers and more detailed for researchers  
+- Frontend development will begin before receiving data  
+- Core pages defined: Home, About, Blog, Login/Signup  
+- Git branches will be used for teamwork  
+- Green/white colour scheme selected  
 
-## Agenda 
-* Define system features and structure
-* Discuss dashboard design and data requirements
-* Identify user roles (farmers, researchers, community)
-* Plan initial development tasks
-* Discuss accessibility and usability
-
-
-## Discussion Summary
-* The team discussed how the dashboard should look and what data it will display
-* Uncertainty about available data led to postponing detailed dashboard implementation
-* Agreed that the system should support different users (farmers, researchers, community members)
-* Discussed adding features such as: blog/posts for farmers, alerts and notifications, and filtering data by location
-* Highlighted need for simple UI for farmers (images, minimal complexity)
-* Discussed accessibility (language, usability, simple interface)
-* Decided to start frontend work while waiting for data
-
-## Decisions Made
-* Dashboard will be the main page of the system
-* System will support multiple user roles (farmers, researchers, community)
-* Dashboard design will be simplified for farmers and more detailed for researchers
-* Frontend development will begin before receiving data
-* Multiple pages will be developed: Home page, About page, Blog page, and Login/Signup
-* Use Git branches for teamwork
-* Use simple color scheme (green/white for environmental theme)
-
-## Action Items
-
+####  Action Items
 
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
@@ -122,28 +100,42 @@ Improvements:
 | Front-end Sign-in and Sign-up | Maryam | [#21](https://github.com/R20eem/env-monitoring-dashboard/issues/21) |  Mar 2026 |  
 | Blog page | Reem | [#22](https://github.com/R20eem/env-monitoring-dashboard/issues/22) |  Mar 2026 |  
 
-## Issues Identified 
-* No available data to start designing the dashboard
-* Uncertainty about exact system requirements
-* Complexity of dashboard features
-* Need for clarification from product owner
 
-## Next Meeting
-Scheduled for the following week to review progress and integrate data 
+### Progress Update
+- Decided to continue with the Environmental Monitoring Dashboard instead of switching to a flight booking system after the last meeting.
+- System structure and features clearly defined  
+- Tasks assigned to all team members  
+- Frontend development started  
+- Dashboard implementation delayed due to lack of data  
 
-## Meeting Details
+### Retrospective
+
+**What went well:**
+- Clear system direction established after earlier uncertainty  
+- Tasks distributed effectively across the team  
+- Good collaboration and ideas sharing  
+
+**What didn’t go well:**
+- Lack of data delayed dashboard design  
+- Some uncertainty about requirements in early stages  
+
+**Improvements:**
+- Clarify requirements earlier with product owner  
+- Continue frontend work while waiting for the data 
+
+
+## Week 4 
+###  Meeting Details
 **Date:** 17 Mar 2026  
-**Duration:** 20 minutes  
-**Meeting Type:** Online   
-**Location:** Microsoft Teams    
+**Duration:** 20 minutes     
 **Attendees:** Quintin, Reem, Tenyi   
 **Minutes Recorded By:** 
 
-## Meeting Details
+
+## Week 5
+### Meeting Details
 **Date:** 27 Mar 2026  
 **Duration:** 20 minutes  
-**Meeting Type:** In-Person + Online  
-**Location:** Laidlaw Library    
 **Attendees:** Quintin, Reem, Tenyi, Maryam   
 **Minutes Recorded By:** Maryam
 
