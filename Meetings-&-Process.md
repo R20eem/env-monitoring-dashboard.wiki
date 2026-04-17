@@ -247,13 +247,3 @@ Following the completion of the full project plan, tasks were allocated through 
 | Testing |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
 | Meetings & Process | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
 
-
- 
-
-
-## Meetings
-* [[ Week 1]]
-* Week 2 - 
-* Week 3 - 
-* [[ Week 4 ]]
-* [[ Week 5 ]]
