@@ -1,4 +1,4 @@
-## Each job story follows the format: **When I [situation], I want to [motivation], so I can [outcome]**.
+Each job story follows the format: **When I [situation], I want to [motivation], so I can [outcome]**.
 ## Farmer Dashboard (Core Features)
 
 1. **Field health overview** *(Enzokuhle & Azibo – Farmers)*  
