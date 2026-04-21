@@ -14,19 +14,46 @@ Overall, this combined approach allowed us to test both usability and system fun
 ## 2. Participants   
 
 We conducted usability testing with a small group of participants to evaluate how well the system supports different user needs. Participants were selected to represent the key personas identified in the project.
+---
+
+### Consent Script (They Read Verbatim)
+
+**Introduction**:
+"Thank you for participating in our Software engineering project. This will take about 15 minutes. I'm testing my task management interface, not you. There are no right or wrong answers."
+
+**Rights**:
+- [ ] "Your participation is voluntary. You can stop at any time without giving a reason."
+- [ ] "Your data will be anonymous. I'll use a code (like P1) instead of your name."
+- [ ] "I may take screenshots and notes. I'll remove any identifying information."
+- [ ] "Do you consent to participate?" [Wait for verbal yes]
+
+**Recorded consent timestamp**: [e.g., "P1 consented 22/11/2025 14:05"]
+
+---
 
 ### Participants
 
-| ID | Role                     | Description                                      | Accessibility Considerations                      |
-|----|--------------------------|--------------------------------------------------|--------------------------------------------------|
-| P1 | Farmer                   | Familiar with farming tasks, basic tech skills   | None                                             |
-| P2 | Farmer                   | limited technical experience         | Prefers simple UI and clear text                 |
-| P3 | Researcher               | Experienced with data analysis tools             | None                                             |
-| P4 | Researcher               | Familiar with visualisations and datasets        | None                                             |
-| P5 | Public User              | Non-technical user exploring crop conditions     | Colour vision deficiency (tested colour contrast and readability) |                               |
-| P6 | Farmer (Accessibility)   | User with limited motor control                  | Tested keyboard-only navigation                  |
-| P7 | Researcher (Accessibility) | User using assistive technology                | Tested screen reader (voiceover) support         |
----
+Testing was conducted in two phases to evaluate and improve the system.
+
+**Phase 1 (Initial Testing):**  
+Participants P1–P7 completed tasks based on their roles to identify usability and accessibility issues. This phase focused on observing how different types of users interacted with the system, including farmers, researchers, public users, and accessibility-focused users.
+
+**Phase 2 (Post-Improvement Testing):**  
+After making improvements based on findings from Phase 1, selected tasks were re-tested to evaluate whether usability and accessibility had improved. This phase focused particularly on areas where users previously experienced difficulty, such as navigation, clarity of actions, and accessibility features.
+
+The same participant groups were used to ensure consistency and allow comparison between the two phases.
+
+| ID | Role | Description | Accessibility Considerations | Test Phase |
+|----|------|------------|------------------------------|------------|
+| P1 | Farmer | Familiar with farming tasks, basic tech skills | None | Phase 1 or Phase 2 |
+| P2 | Farmer | Limited technical experience | Prefers simple UI and clear text |  |
+| P3 | Researcher | Experienced with data analysis tools | None |  |
+| P4 | Researcher | Familiar with visualisations and datasets | None |  |
+| P5 | Public User | Non-technical user exploring crop conditions | Colour vision deficiency (tested colour contrast and readability) |  |
+| P6 | Farmer (Accessibility) | User with limited motor control | Tested keyboard-only navigation |  |
+| P7 | Researcher (Accessibility) | User using assistive technology | Tested screen reader (voiceover) support | |
+
+
 ## 3. UX Testing (Persona-Based)
 
 ### Testing Tasks 
@@ -92,7 +119,213 @@ The following tasks were created based on key job stories and tested using diffe
 - **Action:** Export the dataset from the dashboard.  
 - **Success:** A file is downloaded successfully.  
 - **Target Time:** < 20 seconds  
-- Matrix
+---
+** NOTE! put ✔ for task you tested with your particpent**
+### UX Testing Matrix
+
+| Task | P1 | P2 | P3 | P4 | P5 | P6 | P7 |
+|------|----|----|----|----|----|----|----|
+| **T1: Register & Login** |  |  |  |  |  |  |  |
+| **T2: View Dashboard** |  |  |  |  |  |  |  |
+| **T3: ML Scanner** |  |  |  |  |  |  |  |
+| **T4: Community Interaction** |  |  |  |  |  |  |  |
+| **T5: Filter Posts** |  |  |  |  |  |  |  |
+| **T6: Export Data** |  |  |  |  |  |  |  |
+---
+
+### Column Explanation
+
+- **Task**: The task being tested (e.g. login, dashboard, scanner)  
+- **Participant**: The participant ID (P1–P7)  
+- **Success (✔/✖)**: Whether the participant completed the task successfully  
+- **Time (s)**: Time taken to complete the task in seconds
+- **Rating (1–5)**: How easy the participant found the task  
+  - 1 = Very difficult  
+  - 3 = Neutral  
+  - 5 = Very easy  
+- **Comments**: What the participant said (short quotes or feedback)  
+- **Issues Observed**: Problems noticed during the task (e.g. confusion, navigation issues)
+**NOTE:** If a participant did not complete a specific task, remove their row from that task’s table. Do not leave empty rows.
+## UX Testing Matrix **PHASE 1**
+
+### T1: Register & Login
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 |  |  |  |  |  |
+| P2 |  |  |  |  |  |
+| P3 |  |  |  |  |  |
+| P4 |  |  |  |  |  |
+| P5 |  |  |  |  |  |
+| P6 |  |  |  |  |  |
+| P7 |  |  |  |  |  |
+
+---
+
+### T2: View Dashboard
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 |  |  |  |  |  |
+| P2 |  |  |  |  |  |
+| P3 |  |  |  |  |  |
+| P4 |  |  |  |  |  |
+| P5 |  |  |  |  |  |
+| P6 |  |  |  |  |  |
+| P7 |  |  |  |  |  |
+
+---
+
+### T3: Use ML Scanner
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 |  |  |  |  |  |
+| P2 |  |  |  |  |  |
+| P3 |  |  |  |  |  |
+| P4 |  |  |  |  |  |
+| P5 |  |  |  |  |  |
+| P6 |  |  |  |  |  |
+| P7 |  |  |  |  |  |
+
+---
+
+### T4: Community Interaction
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 |  |  |  |  |  |
+| P2 |  |  |  |  |  |
+| P3 |  |  |  |  |  |
+| P4 |  |  |  |  |  |
+| P5 |  |  |  |  |  |
+| P6 |  |  |  |  |  |
+| P7 |  |  |  |  |  |
+
+---
+
+### T5: Filter Posts
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 |  |  |  |  |  |
+| P2 |  |  |  |  |  |
+| P3 |  |  |  |  |  |
+| P4 |  |  |  |  |  |
+| P5 |  |  |  |  |  |
+| P6 |  |  |  |  |  |
+| P7 |  |  |  |  |  |
+
+---
+
+### T6: Export Data
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 | — | — | — | Not applicable | — |
+| P2 | — | — | — | Not applicable | — |
+| P3 |  |  |  |  |  |
+| P4 |  |  |  |  |  |
+| P5 | — | — | — | Not applicable | — |
+| P6 |  |  |  |  |  |
+| P7 |  |  |  |  |  |
+
+---
+
+## Findings Table (Based on UX Testing)
+
+### How to Fill This Table
+
+- **Finding**: A clear issue or positive observation (e.g. “ML scanner unclear”, “Dashboard easy to use”)  
+- **Related Task**: Link the finding to one of your tasks (T1–T6)  
+- **Persona(s) Affected**: Which users experienced this (farmers, researchers, accessibility users)  
+- **Data Source**: Where the evidence comes from (UX matrix, comments, observations)  
+- **Observation (Evidence)**: What users actually did or said (short note or quote)  
+- **Impact (1–5)**: How serious the issue is (5 = very important)  
+- **Inclusion (1–5)**: How many users were affected (5 = many users)  
+- **Effort (1–5)**: How hard it is to fix (5 = very difficult)  
+- **Priority**: (Impact + Inclusion) - Effort  
+
+| Finding | Related Task | Persona(s) Affected | Data Source | Observation (Evidence) | Impact (1–5) | Inclusion (1–5) | Effort (1–5) | Priority |
+|--------|--------------|---------------------|-------------|------------------------|--------------|-----------------|--------------|----------|
+|        | T2: Dashboard | Farmers (P1, P2) | UX Matrix + Comments |                        |              |                 |              |          |
+|        | T3: ML Scanner | Farmers (P1, P2, P6) | UX Matrix + Notes |                        |              |                 |              |          |
+|        | T4: Community | Farmers + Researchers | UX Matrix + Comments |                        |              |                 |              |          |
+|        | T5: Filter Posts | Farmers (P1) | UX Matrix |                        |              |                 |              |          |
+|        | T6: Export Data | Researchers (P3, P4, P7) | UX Matrix |                        |              |                 |              |          |
+|        | Navigation / Accessibility | P5, P6, P7 | Accessibility Testing |                        |              |                 |              |          |
+
+### Top Priorities for Improvement
+
+1.  
+2.  
+3. 
+4.
+5.
+
+---
+## what imporvmest we have implemented? with images before and after, what issue does it solve?
+1.
+2.
+3.
+4.
+5.
+---
+## UX Testing Matrix **PHASE 2, Post-improvments**
+
+### T1: Register & Login
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 |  |  |  |  |  |
+| P2 |  |  |  |  |  |
+
+---
+
+### T2: View Dashboard
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 |  |  |  |  |  |
+| P2 |  |  |  |  |  |
+| P3 |  |  |  |  |  |
+
+---
+
+### T3: Use ML Scanner
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 |  |  |  |  |  |
+| P2 |  |  |  |  |  |
+
+---
+
+### T4: Community Interaction
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 |  |  |  |  |  |
+| P2 |  |  |  |  |  |
+
+---
+
+### T5: Filter Posts
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 |  |  |  |  |  |
+| P2 |  |  |  |  |  |
+---
+
+### T6: Export Data
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P3 |  |  |  |  |  |
+| P4 |  |  |  |  |  |
+
+---
 
 ### 4. Functional & System Testing
 - Test cases
