@@ -243,3 +243,4 @@ Non-goals:
 * Not focused on individual farmer interactions
 * Does not need simplified interfaces
 * Not interested in incomplete or unverified data
+* Not interested in data from NASA or other organisation
