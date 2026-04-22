@@ -327,11 +327,65 @@ The following tasks were created based on key job stories and tested using diffe
 
 ---
 
-### 4. Functional & System Testing
-- Test cases
-- Test files
+## 4.5 Authentication Testing
 
-### 5. Accessibility Considerations   ← NEW
+We tested the authentication part of the system using automated tests written with **pytest**. The goal was to check that both farmers and researchers can register and log in properly, and that protected routes only work when a valid token is provided.
+
+In total, **34 authentication tests were run and all passed successfully**.
+
+### Test File Structure
+
+The tests were organised inside the backend `tests` folder like this:
+
+tests/  
+└── auth/  
+  ├── test_farmer_auth.py  
+  ├── test_researcher_auth.py  
+  ├── test_me_router.py  
+  └── test_token_endpoint.py  
+
+Each file focuses on a specific part of authentication, which made it easier to keep the tests organised.
+
+### What was tested
+
+We tested the main authentication features, including:
+
+- Farmer registration and login  
+- Researcher registration and login (including organisation code)  
+- Password rules (uppercase, lowercase, number, special character)  
+- Preventing duplicate accounts  
+- Handling incorrect login details  
+- Researcher-specific checks like expired organisation access  
+- Token generation and validation  
+- Access to protected routes like `/auth/me`  
+
+### Edge cases
+
+We also tested some edge cases to make sure the system handles errors properly:
+
+- Invalid email formats  
+- Weak passwords  
+- Missing or incorrect organisation codes  
+- Expired researcher accounts  
+- Missing or invalid tokens  
+- Trying to access protected routes without permission  
+
+These tests helped make sure the system does not allow invalid actions and gives the correct error messages.
+
+### Results
+
+All tests passed:
+<img width="1196" height="373" alt="Pytest results showing all 43 authentication tests passed with minor warnings" src="https://github.com/user-attachments/assets/94930e6b-26bd-410f-ba3c-fdadd82d07d5" />
+
+- **34 tests passed**  
+- No major issues were found  
+- Some warnings appeared from external libraries, but they did not affect the results  
+
+### Summary 
+
+Overall, authentication worked as expected. Users could register and log in without problems, and invalid inputs were handled correctly. The system also correctly restricted access to protected routes and handled both farmer and researcher roles properly.
+---
+### 5. Accessibility Considerations  
 
 ### 6. Summary
 Actual result:
