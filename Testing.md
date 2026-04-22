@@ -361,8 +361,6 @@ We tested the main authentication features, including:
 
 ### Edge cases
 
-We also tested some edge cases to make sure the system handles errors properly:
-
 - Invalid email formats  
 - Weak passwords  
 - Missing or incorrect organisation codes  
@@ -375,17 +373,115 @@ These tests helped make sure the system does not allow invalid actions and gives
 ### Results
 
 All tests passed:
-<img width="1196" height="373" alt="Pytest results showing all 43 authentication tests passed with minor warnings" src="https://github.com/user-attachments/assets/94930e6b-26bd-410f-ba3c-fdadd82d07d5" />
+<img width="1196" height="373" alt="Pytest results showing all 34 authentication tests passed with minor warnings" src="https://github.com/user-attachments/assets/94930e6b-26bd-410f-ba3c-fdadd82d07d5" />
 
 - **34 tests passed**  
 - No major issues were found  
 - Some warnings appeared from external libraries, but they did not affect the results  
 
 ### Summary 
-
+----
 Overall, authentication worked as expected. Users could register and log in without problems, and invalid inputs were handled correctly. The system also correctly restricted access to protected routes and handled both farmer and researcher roles properly.
+---
+### 4.6 Scanner Testing
+
+We tested the scanner feature using automated tests with pytest. Since the scanner uses machine learning models, we used mock data for the predictions so the tests don’t depend on the actual model files. This made the tests faster and easier to run.
+
+In total, **16 scanner tests were run and all passed**.
+
+### Test File Structure
+
+tests/  
+└── scanner/  
+  └── test_scanner.py  
+
+### What was tested
+
+We tested the main parts of the scanner, including:
+
+- uploading an image with valid data  
+- handling invalid crop types  
+- missing file uploads  
+- authentication (making sure user is logged in)  
+- making sure only farmers can use the scanner  
+- getting recent scans  
+- getting a user’s own scans  
+- getting summary data  
+
+#### Edge cases
+
+- missing crop type or site id  
+- invalid or missing tokens  
+- wrong auth headers  
+- no scans in the system  
+- summary when no data exists  
+
+
+### Results
+<img width="1174" height="744" alt="Pytest results showing all 16 scanner tests passed with 21 warnings"  src="https://github.com/user-attachments/assets/45cf5742-05e7-4eed-8019-0682b94bf262" />
+- **16 tests passed**  
+- no major issues were found  
+- there were some warnings from libraries but they didn’t affect the functionality of the system  
+
+### Improvements after testing
+<img width="1178" height="536" alt="Pytest results showing all 16 scanner tests passed with 13 warnings" src="https://github.com/user-attachments/assets/ba940d2f-7ddb-4821-8652-f15fe73a64aa" />
+
+After writing and running the tests, no major issues were found in the scanner feature, as it was already working correctly.
+
+However, a few small adjustments were made:
+
+- updated time handling from `utcnow()` to `datetime.now(UTC)` to remove deprecation warnings  
+- confirmed that validation and authentication checks were working as expected  
+
+The testing mainly helped verify that the scanner was stable and behaved correctly under different scenarios, rather than requiring significant changes.
+
+## 4.8 Dashboard Testing
+
+We tested both farmer and researcher dashboards using pytest.
+
+- **9 tests passed**
+
+### What was tested
+
+- farmer summary  
+- latest temperature  
+- researcher summary  
+- data endpoint  
+- export (CSV)  
+- alert history  
+
+
+### Edge cases
+
+- invalid status  
+- invalid dates  
+- invalid severity  
+
+### Note on test selection
+
+When testing the dashboard, we followed the idea that it’s not practical to test everything. Many endpoints use the same logic, so instead of repeating tests, we tested a few representative ones.
+
+This approach is supported by testing principles (as discussed in GeeksforGeeks), which state that testing every possible case is not feasible. Instead, testing should focus on important and representative cases.
+
+We also focused more on endpoints with additional logic, such as filtering and export, as these are more likely to contain errors.
+
+### Improvements after testing
+
+<img width="1179" height="348" alt="Pytest results showing all 10 dashboard tests passed with only 1 warning" src="https://github.com/user-attachments/assets/ddc8ab36-a9e1-4041-ace4-0afca2432af8" />
+
+No major issues were found. Testing confirmed that:
+
+- data is returned correctly  
+- validation works  
+- export functions correctly  
+
 ---
 ### 5. Accessibility Considerations  
 
 ### 6. Summary
 Actual result:
+
+## References
+
+- GeeksforGeeks (2023). *Exhaustive Testing*.  
+  https://www.geeksforgeeks.org/software-engineering/exhaustive-testing/
