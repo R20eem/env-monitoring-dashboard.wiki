@@ -6,7 +6,49 @@ frontend backend database
 What happens to the data step by step?
 What happens when new data arrives?
 How does dashboard get updated
+### Sensor data flow
 
+When new sensor data is loaded into the system from the dataset, it is first validated to make sure the values are realistic. For example:
+
+- temperature must be between -20°C and 60°C  
+
+These limits were chosen as general safe bounds to catch unrealistic or corrupted data, rather than representing exact local conditions. In practice, temperatures in regions like South Africa would fall within a much smaller range, but wider limits help ensure that extreme or faulty readings are filtered out.
+
+- humidity must be between 0% and 100%  
+- leaf wetness must be between 0 and 1  
+- pest count and rainfall cannot be negative  
+
+If any value is outside these ranges, the entire row is skipped and not stored in the database. Duplicate readings (same site and timestamp) are also ignored.
+
+After validation, the system applies predefined rules to calculate alerts and status.
+
+For pest-related alerts:
+- pest count ≥ 5 → warning (pest action needed)  
+- pest count ≥ 20 → critical (pest outbreak)  
+
+For disease-related alerts:
+- moderate risk:  
+  - temperature between 10°C and 25°C  
+  - humidity ≥ 90%  
+  - leaf wetness ≥ 0.6  
+
+- high risk:  
+  - temperature between 10°C and 25°C  
+  - humidity ≥ 95%  
+  - leaf wetness ≥ 0.85  
+
+Based on these conditions, the system assigns a status such as normal, warning, or critical. It also sets alert flags and records any triggered alerts with a message and severity.
+
+These calculated values are then stored in the `sensor_readings` table, and alert events are stored in the `alert_log` table. This means the system keeps both the original readings and the processed results for later use.
+### Why this flow was used
+
+This flow separates data processing from data display. The system calculates status and alerts once when data is loaded, and the dashboard simply retrieves and shows the stored results. This makes the system more efficient and easier to maintain.
+
+We used a hybrid approach to balance performance and practicality. During testing, Random Forest did not perform well with brassica crops, especially for more complex patterns like disease detection, so we used MobileNetV2 for those cases.
+
+Since farmers like Enzokuhle and Azibo may have unstable or limited internet connection, the system needs to be fast and reliable. Random Forest was kept for maize and orchard crops because it is lightweight and quick to run, while MobileNetV2 is used only where higher accuracy is needed.
+
+This is why a hybrid model was used, combining both speed and accuracy based on the crop type and user needs.
 ## Database Design
 
 ### Database Diagram
@@ -113,18 +155,66 @@ erDiagram
 ``` 
 ### Design Decisions
 ---
+((just a draft))
 Posts, comments, and likes are linked to users using both an ID and a role. This is because farmers and researchers are stored in separate tables, so the system needs to know both who performed the action and what type of user they are.
 
 We kept farmers and researchers separate because they have different data and requirements. For example, researchers have organisation codes and connection dates, while farmers have experience and location. Combining them into one table would make the system harder to manage. Because of this, these relationships are handled in the backend rather than through direct foreign keys.
 
 One field that may not be obvious is the researcher connection end date. We added this because our researcher personas (e.g. Dr. Emily Carter and Dr. Wei Chen) are linked to organisations. In real-world scenarios, access often depends on being part of an organisation, so if a researcher leaves, their access should expire.
 
-Scan results also include a confidence value and a reason, which helps users understand the prediction instead of just seeing a label.
+Scan results also include a confidence value and a reason, which helps users understand the prediction instead of just seeing a label. This was important because we wanted farmers like Enzokuhle and Azibo to be part of the decision-making process, not just rely on the system or researchers. The dashboard plays a key role in this, as it shows current conditions, alerts, and scan results in a simple way. Farmers can use this information directly to decide whether to take action, such as checking crops, applying treatment, or monitoring a risk.
 
-This was important because we wanted farmers like Enzokuhle and Azibo to be part of the decision-making process. Since they often need to act quickly, showing confidence and a short explanation helps them understand the situation and make decisions without always waiting for a researcher.
+Since they often need to act quickly, showing confidence levels, clear status indicators, and short explanations helps them understand the situation at a glance and make decisions without always waiting for a researcher to respond.
 
 ---
-## Data Structure 
+## Data Structure
+
+The system data is organised based on the different features in the project, so everything is easier to manage and understand.
+
+### User Data
+User data is split into two tables:
+- farmers  
+- researchers  
+
+We did this because they have different roles and different information, so keeping them separate makes things clearer.
+
+### Monitoring Data
+Environmental data is stored in:
+- `sensor_readings`
+- `site_metadata`
+
+This is the data used in the dashboards, like temperature, humidity, and other readings for each site.
+
+### Alert Data
+Alerts are stored in:
+- `alert_log`
+
+This keeps a record of when something goes wrong, including what happened, when it happened, and how serious it is.
+
+### Scanner Data
+Scanner results are stored in:
+- `scan_results`
+
+This includes the prediction, confidence, and reason, and allows farmers to go back and check their previous scans.
+
+### Community Data
+The blog feature uses:
+- `posts`
+- `post_comments`
+- `post_likes`
+
+This allows users to share posts, comment, and interact with each other.
+
+### Why this structure was used
+We organised the data this way to keep things simple and not mix everything together. Each feature has its own data, which makes it easier to work with and avoids confusion when adding new features or making changes.
+
+### Changes After Testing
+
+The data structure did not require major changes after testing. Most of the issues identified during testing were related to validation and user interaction rather than how the data was organised.
+
+The existing structure was already suitable for supporting features such as dashboards, alerts, scanner results, and the blog system. Therefore, testing mainly confirmed that the structure works as expected rather than requiring redesign.
+
+---
 
 
 ## Data & Alerts
