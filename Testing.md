@@ -27,7 +27,7 @@ We conducted usability testing with a small group of participants to evaluate ho
 - [ ] "I may take screenshots and notes. I'll remove any identifying information."
 - [ ] "Do you consent to participate?" [Wait for verbal yes]
 
-**Recorded consent timestamp**: [e.g., "P1 consented 22/11/2025 14:05"]
+**Recorded consent timestamp**: [e.g., "P1 consented 24/04/2026 12:40"]
 
 ---
 
@@ -45,7 +45,7 @@ The same participant groups were used to ensure consistency and allow comparison
 
 | ID | Role | Description | Accessibility Considerations | Test Phase |
 |----|------|------------|------------------------------|------------|
-| P1 | Farmer | Familiar with farming tasks, basic tech skills | None | Phase 1 or Phase 2 |
+| P1 | Farmer | Limited technical experience | None | Phase 1|
 | P2 | Farmer | Limited technical experience | Prefers simple UI and clear text |  |
 | P3 | Researcher | Experienced with data analysis tools | None |  |
 | P4 | Researcher | Familiar with visualisations and datasets | None |  |
@@ -152,7 +152,7 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 |  |  |  |  |  |
+| P1 | ✔ |  1:07 | 4 | "Password should appear after I type it" | Most of the time was spent entering the password, as participants were unsure what they had already typed. |
 | P2 |  |  |  |  |  |
 | P3 |  |  |  |  |  |
 | P4 |  |  |  |  |  |
@@ -166,7 +166,7 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 |  |  |  |  |  |
+| P1 | ✔ | 10s | 4 | "" |  |
 | P2 |  |  |  |  |  |
 | P3 |  |  |  |  |  |
 | P4 |  |  |  |  |  |
@@ -180,7 +180,7 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 |  |  |  |  |  |
+| P1 | ✔ | 10s | 5 | - | No issues |
 | P2 |  |  |  |  |  |
 | P3 |  |  |  |  |  |
 | P4 |  |  |  |  |  |
@@ -194,7 +194,7 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 |  |  |  |  |  |
+| P1 | ✔ | 27s | 5 | - | No issues |
 | P2 |  |  |  |  |  |
 | P3 |  |  |  |  |  |
 | P4 |  |  |  |  |  |
@@ -208,7 +208,7 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 |  |  |  |  |  |
+| P1 | ✔ | 3s | 5 | - | No issues |
 | P2 |  |  |  |  |  |
 | P3 |  |  |  |  |  |
 | P4 |  |  |  |  |  |
