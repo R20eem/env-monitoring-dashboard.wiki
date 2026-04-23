@@ -27,7 +27,7 @@ We conducted usability testing with a small group of participants to evaluate ho
 - [ ] "I may take screenshots and notes. I'll remove any identifying information."
 - [ ] "Do you consent to participate?" [Wait for verbal yes]
 
-**Recorded consent timestamp**: [e.g., "P1 consented 24/04/2026 12:40"]
+**Recorded consent timestamp**: [P1 consented 24/04/2026 12:40"], [P2 consented 24/04/2026 13:10"]
 
 ---
 
@@ -45,8 +45,8 @@ The same participant groups were used to ensure consistency and allow comparison
 
 | ID | Role | Description | Accessibility Considerations | Test Phase |
 |----|------|------------|------------------------------|------------|
-| P1 | Farmer | Limited technical experience | None | Phase 1|
-| P2 | Farmer | Limited technical experience | Prefers simple UI and clear text |  |
+| P1 | Farmer | Limited technical experience | Prefers simple UI and clear text | Phase 1|
+| P2 | Researcher | not experienced with data analysis tools | None | Phase 1 |
 | P3 | Researcher | Experienced with data analysis tools | None |  |
 | P4 | Researcher | Familiar with visualisations and datasets | None |  |
 | P5 | Public User | Non-technical user exploring crop conditions | Colour vision deficiency (tested colour contrast and readability) |  |
@@ -125,12 +125,12 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Task | P1 | P2 | P3 | P4 | P5 | P6 | P7 |
 |------|----|----|----|----|----|----|----|
-| **T1: Register & Login** |  |  |  |  |  |  |  |
-| **T2: View Dashboard** |  |  |  |  |  |  |  |
-| **T3: ML Scanner** |  |  |  |  |  |  |  |
-| **T4: Community Interaction** |  |  |  |  |  |  |  |
-| **T5: Filter Posts** |  |  |  |  |  |  |  |
-| **T6: Export Data** |  |  |  |  |  |  |  |
+| **T1: Register & Login** | ✔ | - |  |  |  |  |  |
+| **T2: View Dashboard** | ✔ | - |  |  |  |  |  |
+| **T3: ML Scanner** | ✔ | - |  |  |  |  |  |
+| **T4: Community Interaction** | ✔ | - |  |  |  |  |  |
+| **T5: Filter Posts** | ✔ | ✔ |  |  |  |  |  |
+| **T6: Export Data** | - |  ✔ |  |  |  |  |  |
 ---
 
 ### Column Explanation
@@ -166,7 +166,7 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | ✔ | 10s | 4 | "" |  |
+| P1 | ✔ | 55s | 2 | "not sure what that means.  it's red so i guess it's bad, right?" | They were unsure what the crop health indicated. Although they recognised that red suggests something negative, this highlights the need for a clearer and more intuitive UI |
 | P2 |  |  |  |  |  |
 | P3 |  |  |  |  |  |
 | P4 |  |  |  |  |  |
@@ -209,7 +209,7 @@ The following tasks were created based on key job stories and tested using diffe
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
 | P1 | ✔ | 3s | 5 | - | No issues |
-| P2 |  |  |  |  |  |
+| P2 | ✔ | 2.4 | 5 | - | No issues |
 | P3 |  |  |  |  |  |
 | P4 |  |  |  |  |  |
 | P5 |  |  |  |  |  |
@@ -223,8 +223,7 @@ The following tasks were created based on key job stories and tested using diffe
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
 | P1 | — | — | — | Not applicable | — |
-| P2 | — | — | — | Not applicable | — |
-| P3 |  |  |  |  |  |
+| P2 | ✔ | 27s | 3 | "Button should be more obvious" | The participant moved down the dashboard to find the export button, even though it’s usually expected to be at the top. This might mean the button isn’t very noticeable, so it could be made more visible or clearer. |
 | P4 |  |  |  |  |  |
 | P5 | — | — | — | Not applicable | — |
 | P6 |  |  |  |  |  |
