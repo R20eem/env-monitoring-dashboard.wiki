@@ -35,5 +35,5 @@ This page documents how tasks were allocated following the completion of the pro
 | System Design (Data & Alerts) | Quintin | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
 | Implementation |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
 | Testing |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
-| Meetings & Process | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
+| Meetings & Process | Maryam | [#57](https://github.com/R20eem/env-monitoring-dashboard/issues/57) | April 2026 |  
 
