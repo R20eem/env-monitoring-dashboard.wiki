@@ -7,6 +7,8 @@
 - [[Testing]]
 - [[Project Management]]
 - [[Meetings & Process]]
+- [[Task Allocation]]
+
 
 
 
