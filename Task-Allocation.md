@@ -4,6 +4,8 @@ This page documents how tasks were allocated following the completion of the pro
 
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
+| Registration/Login Backend | | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) |  April 2026 |  
+| Registration/Login Frontend | Maryam | [#21](https://github.com/R20eem/env-monitoring-dashboard/issues/21) |  April 2026 |  
 | Researchers Backend (Dashboard) | Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) |  April 2026 |  
 | Farmers Backend (Dashboard) | Quintin | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
 | Researchers Backend (Dashboard) | Tenyi | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
