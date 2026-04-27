@@ -481,5 +481,4 @@ Actual result:
 
 ## References
 
-- GeeksforGeeks (2023). *Exhaustive Testing*.  
-  https://www.geeksforgeeks.org/software-engineering/exhaustive-testing/
+GeeksforGeeks (n.d.) Software Testing Principles. Available at: https://www.geeksforgeeks.org/software-testing-principles/ (Accessed: 20 April 2026).
