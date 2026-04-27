@@ -12,10 +12,9 @@ Overall, this combined approach allowed us to test both usability and system fun
 
 ---
 ## 2. Participants   
-
-We conducted usability testing with a small group of participants to evaluate how well the system supports different user needs. Participants were selected to represent the key personas identified in the project.
 ---
 
+We conducted usability testing with a small group of participants to evaluate how well the system supports different user needs. Participants were selected to represent the key personas identified in the project.
 ### Consent Script (They Read Verbatim)
 
 **Introduction**:
