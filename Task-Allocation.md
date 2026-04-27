@@ -21,7 +21,7 @@ This page documents how tasks were allocated following the completion of the pro
 
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
-| Documentation & Project Coordination | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
+| Documentation & Project Coordination | Maryam | [#48](https://github.com/R20eem/env-monitoring-dashboard/issues/48) | April 2026 | 
 | Requirements & Planning (Problem Statement) | Tenyi | [#54](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
 | Requirements & Planning (Stakeholders) | Tenyi | [#55](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
 | Requirements & Planning (Deliverables) |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
