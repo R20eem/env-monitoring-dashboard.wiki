@@ -476,8 +476,6 @@ No major issues were found. Testing confirmed that:
 ---
 ### 5. Accessibility Considerations  
 
-### 6. Summary
-Actual result:
 
 ## References
 
