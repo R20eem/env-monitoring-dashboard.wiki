@@ -14,7 +14,7 @@ This page documents how tasks were allocated following the completion of the pro
 | Farmers Frontend (Dashboard) | Tenyi | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
 | Scan Page Frontend | Maryam | [#70](https://github.com/R20eem/env-monitoring-dashboard/issues/70) | April 2026 |
 | Alerts (Public + Farmers) | Maryam | [#58](https://github.com/R20eem/env-monitoring-dashboard/issues/58) |  April 2026 |
-| Profile Page | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | March 2026 |
+| Profile Page | Maryam | [#50](https://github.com/R20eem/env-monitoring-dashboard/issues/50) | March 2026 |
 
 
 ## Documentation Tasks
