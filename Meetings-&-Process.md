@@ -138,112 +138,47 @@ Plan system structure, decide on system design (dashboard, pages, users), define
 **Date:** 27 Mar 2026  
 **Duration:** 20 minutes  
 **Attendees:** Quintin, Reem, Tenyi, Maryam   
-**Minutes Recorded By:** Maryam
+**Minutes Recorded By:**
 
 
-## Meeting Objective
-* Finalise the overall structure of the system
-* Define pages and features for each user type
-* Plan both technical development and documentation work
-* Prepare for task allocation during the Easter break
+### Meeting Objective 
+Finalise system structure, define features for each user type, and prepare for task allocation during the Easter break  
 
-## Agenda 
-* Review and confirm system design that was suggested 
-* Finalise pages for farmer, researchers, and community members.
-* Discuss system features and user experience
-* Plan full project workload (technical + documentation)
-* Decide how tasks will be distributed
+### Key Decisions
+- The overall system structure was finalised  
+- Main pages confirmed: Dashboard, Profile, Blog, Login/Signup, Scan  
+- Different interfaces will be implemented for farmers and researchers  
+- The system will include limited public (guest) access  
+- The system should remain simple and user-friendly, especially for farmers  
+- A full project plan will be created to organise remaining work  
 
 
-## Discussion Summary
-* The team finalised the overall structure of the system, including key features such as the dashboard, scanning functionality, profile page, and blog
-* It was agreed that the system should remain simple and user-friendly, especially for farmers
-* Different user experiences were discussed:
-   * Farmers: simplified interface with essential information and external pages for detailed data
-   * Researchers: more detailed data and recent readings
-* The idea of allowing public access (guest view) before login was discussed
-* The team reviewed current progress, including existing frontend pages (login, signup, blog)
-* Additional features such as alerts, scanning, and optional language preferences were considered
-* It was agreed that the project should balance:
-   * technical development (frontend & backend)
-   * documentation work (wiki, personas, planning)
-* The importance of organising the remaining work clearly before the Easter break was highlighted
-
-## Decisions Made
-* The system structure and core features were finalised
-* The following main pages were confirmed:
-   * Dashboard
-   * Profile page
-   * Blog page
-   * Login/Signup
-   * Scanning feature
-* Different interfaces will be implemented for:
-   * Farmers
-   * Researchers
-* The system will include limited public access before login
-* A complete project plan will be created covering:
-   * technical development (frontend, backend, integration)
-   * documentation (wiki, personas, reports)
-* The plan will include a detailed task breakdown for the Easter break
-* Team members will select tasks based on the prepared plan
-
-## Action Items
+### Action Items
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
 | Full Project Plan | Maryam | [#47](https://github.com/R20eem/env-monitoring-dashboard/issues/47) | 30 March 2026 |  
 | Define Easter break tasks | Maryam | [#48](https://github.com/R20eem/env-monitoring-dashboard/issues/48) | 30 March 2026 |
 
-## Issues Identified 
-* Uncertainty about implementing the scanning feature
-* Need for clearer integration between frontend and backend
+### Progress Update
+- System structure and key features clearly defined  
+- User roles and interfaces agreed  
+- Existing frontend pages reviewed (login, signup, blog)  
+- Preparation for task allocation completed
 
-## Next Meeting
-To be scheduled after completion of project plan and task allocation
+### Retrospective
+ 
+**What went well:**
+- Clear system structure finalised  
+- Good collaboration and discussion within the team  
+- Balanced focus on technical and documentation work  
+ 
+**What didn’t go well:**
+- Some uncertainty around advanced features (e.g. scanning)  
+- Integration between frontend and backend not fully planned  
+ 
+**Improvements:**
+- Break down complex features earlier  
+- Plan frontend–backend integration more clearly  
 
-
-This page documents how tasks were allocated following the completion of the project plan, outlining how the team organised work for the Easter break.
-
-## Context
-Following the completion of the full project plan, tasks were allocated through team (chat) rather than a formal meeting. Each team member reviewed the plan and selected tasks based on their responsibilities and interests.
-
-## Objective
-* Assign tasks for the Easter break  
-* Continue the implementation of both technical and documentation work  
-
-## Technical Tasks 
-
-| Task | Assigned To | Linked Issue | Deadline |
-|------|------------|--------------|----------|
-| Researchers Backend (Dashboard) | Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) |  April 2026 |  
-| Farmers Backend (Dashboard) | Quintin | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
-| Researchers Backend (Dashboard) | Tenyi | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
-| Updated Frontend Design & Layout | Tenyi | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
-| Scan Page backend | Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
-| Farmers Frontend (Dashboard) | Tenyi | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
-| Scan Page Frontend | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  | Profile Page (Full) | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
-| Alerts (Public + Farmers) |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) |  April 2026 |
-| Alerts (Researchers) |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) |  April 2026 |  
-
-
-
-
-## Documentation Tasks
-
-| Task | Assigned To | Linked Issue | Deadline |
-|------|------------|--------------|----------|
-| Documentation & Project Coordination | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
-| Requirements & Planning (Problem Statement) | Tenyi | [#54](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
-| Requirements & Planning (Stakeholders) | Tenyi | [#55](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
-| Requirements & Planning (Deliverables) |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
-| Personas Final Version | Tenyi | [#51](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 | 
-| Job Stories / User Stories |   | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
-| Design (Wireframe + UX Testing) | Tenyi | [#52](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |
-| Design (Design Decisions) | Tenyi | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
-| Design (Accessibly) |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
-| System Design (Architecture diagram) | Quintin | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
-| System Design (Data Flow) | Quintin | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
-| System Design (Data & Alerts) | Quintin | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
-| Implementation |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
-| Testing |  | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
-| Meetings & Process | Maryam | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | April 2026 |  
+Note: Task allocation for the Easter break was completed after this meeting and is documented in the Task Allocation page.
 
