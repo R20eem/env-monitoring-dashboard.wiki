@@ -1,5 +1,3 @@
-## Project Management
-
 ### Workflow & Task Management
 We used a GitHub Project Board to organise and track tasks throughout the project. Tasks were divided into frontend and backend work and assigned to team members based on their strengths. The board was used to track progress, update task status, and ensure all work was completed on time.
 
