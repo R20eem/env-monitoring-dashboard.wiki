@@ -227,6 +227,7 @@ We used a hybrid approach to balance performance and practicality. During testin
 Since farmers like Enzokuhle and Azibo may have unstable or limited internet connection, the system needs to be fast and reliable. Random Forest was kept for maize and orchard crops because it is lightweight and quick to run, while MobileNetV2 is used only where higher accuracy is needed.
 
 This is why a hybrid model was used, combining both speed and accuracy based on the crop type and user needs.
+
 ---
 ## Data & Alerts
 How does the system decide something is good or bad
