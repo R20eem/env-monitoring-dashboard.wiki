@@ -1,5 +1,14 @@
 ## System Architecture
-frontend backend database 
+
+The system is organised into three main parts:
+
+- **Frontend**: Built using HTML, CSS, and JavaScript. It is responsible for displaying dashboards, scanner results, and blog interactions to users.
+
+- **Backend**: Built using FastAPI (Python). We chose Python because, as a group, we were more experienced with it, which made development faster and easier. Python also has a large number of libraries and online resources, which helped when working with APIs and machine learning. FastAPI was selected because it is lightweight, fast, and simple to use for building APIs. It also integrates well with Python-based tools and supports asynchronous requests, which can improve performance (FastAPI, no date).
+
+- **Database**: A relational database (SQLite for development) is used to store users, sensor readings, alerts, scan results, and blog data. SQLite was used because it is simple to set up, does not require a separate server, and is suitable for small to medium applications while still supporting structured queries and relationships (SQLite, no date).
+
+This structure makes the system easier to manage, as each part has a clear role. It also makes it easier to update or extend the system without affecting other components.
 
 ## Data Flow 
 
@@ -44,11 +53,6 @@ These calculated values are then stored in the `sensor_readings` table, and aler
 
 This flow separates data processing from data display. The system calculates status and alerts once when data is loaded, and the dashboard simply retrieves and shows the stored results. This makes the system more efficient and easier to maintain.
 
-We used a hybrid approach to balance performance and practicality. During testing, Random Forest did not perform well with brassica crops, especially for more complex patterns like disease detection, so we used MobileNetV2 for those cases.
-
-Since farmers like Enzokuhle and Azibo may have unstable or limited internet connection, the system needs to be fast and reliable. Random Forest was kept for maize and orchard crops because it is lightweight and quick to run, while MobileNetV2 is used only where higher accuracy is needed.
-
-This is why a hybrid model was used, combining both speed and accuracy based on the crop type and user needs.
 ## Database Design
 
 ### Database Diagram
@@ -215,8 +219,15 @@ The data structure did not require major changes after testing. Most of the issu
 The existing structure was already suitable for supporting features such as dashboards, alerts, scanner results, and the blog system. Therefore, testing mainly confirmed that the structure works as expected rather than requiring redesign.
 
 ---
+## Machine Learning Approach
 
 
+We used a hybrid approach to balance performance and practicality. During testing, Random Forest did not perform well with brassica crops, especially for more complex patterns like disease detection, so we used MobileNetV2 for those cases.
+
+Since farmers like Enzokuhle and Azibo may have unstable or limited internet connection, the system needs to be fast and reliable. Random Forest was kept for maize and orchard crops because it is lightweight and quick to run, while MobileNetV2 is used only where higher accuracy is needed.
+
+This is why a hybrid model was used, combining both speed and accuracy based on the crop type and user needs.
+---
 ## Data & Alerts
 How does the system decide something is good or bad
 What data you use:
@@ -228,4 +239,9 @@ How alerts work:
 How alerts are shown:
 * colours
 * messages
+------
+References
+---- 
+FastAPI (n.d.) *FastAPI Documentation*. Available at: https://fastapi.tiangolo.com/ (Accessed: 27 April 2026).
 
+SQLite (n.d.) *SQLite Documentation*. Available at: https://www.sqlite.org/docs.html (Accessed: 27 April 2026).
