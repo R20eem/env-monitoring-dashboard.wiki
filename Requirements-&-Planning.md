@@ -129,5 +129,3 @@ Zanele grows vegetables in her backyard to supplement household income and is de
 ## User/ Job stories 
 what users want to do
 
-## Key Features 
-that we decided to build 
