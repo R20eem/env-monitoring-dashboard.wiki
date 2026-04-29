@@ -474,7 +474,6 @@ No major issues were found. Testing confirmed that:
 - export functions correctly  
 
 ---
-### 5. Accessibility Considerations  
 
 
 ## References
