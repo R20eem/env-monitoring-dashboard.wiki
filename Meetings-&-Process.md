@@ -138,7 +138,7 @@ Plan system structure, decide on system design (dashboard, pages, users), define
 **Date:** 27 Mar 2026  
 **Duration:** 20 minutes  
 **Attendees:** Quintin, Reem, Tenyi, Maryam   
-**Minutes Recorded By:**
+**Minutes Recorded By: Tenyi
 
 
 ### Meeting Objective 
