@@ -222,7 +222,7 @@ The following tasks were created based on key job stories and tested using diffe
 | P1 | ✔ | 3s | 5 | - | No issues |
 | P2 | ✔ | 2.4 | 5 | - | No issues |
 | P3 |  |  |  |  |  |
-| P4 |  |  |  |  |  |
+| P4 | ✔ | 2.58s | 5| No comments | No issue |
 | P5 |  |  |  |  |  |
 | P6 |  |  |  |  |  |
 | P7 |  |  |  |  |  |
