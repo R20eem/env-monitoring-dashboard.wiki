@@ -124,7 +124,7 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Task | P1 | P2 | P3 | P4 | P5 | P6 | P7 |
 |------|----|----|----|----|----|----|----|
-| **T1: Register & Login** | ✔ | - | - |  |  |  |  |
+| **T1: Register & Login** | ✔ | - | - | ✔ |  |  |  |
 | **T2: View Dashboard** | ✔ | - | - |  |  |  |  |
 | **T3: ML Scanner** | ✔ | - | ✔ |  |  |  |  |
 | **T4: Community Interaction** | ✔ | - | - |  |  |  |  |
@@ -154,7 +154,7 @@ The following tasks were created based on key job stories and tested using diffe
 | P1 | ✔ |  1:07 | 4 | "Password should appear after I type it" | Most of the time was spent entering the password, as participants were unsure what they had already typed. |
 | P2 |  |  |  |  |  |
 | P3 |  |  |  |  |  |
-| P4 |  |  |  |  |  |
+| P4 | ✔ | 55s | 5 | No commments | No issue |
 | P5 |  |  |  |  |  |
 | P6 |  |  |  |  |  |
 | P7 |  |  |  |  |  |
