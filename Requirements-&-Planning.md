@@ -10,12 +10,13 @@ Simultaneously, agricultural researchers lack access to distributed, real-time s
 How might we design a smart pest and crop disease monitoring system that provides early pest detection alerts for small-scale farmers in South Africa while also giving agricultural researchers access to granular, multi-site sensor data for analysis and publication?
 
 ### 1.4 Core Problem Areas
-•	Pest damage is often identified too late, after significant crop loss has already occurred
-•	Existing agricultural apps are too complex for users with limited digital literacy or formal agricultural training
-•	Unreliable internet connectivity in rural South Africa makes data-heavy applications impractical
-•	Professional agricultural advice is expensive and geographically inaccessible for many smallholder farmers
-•	Research-grade data is siloed in community spreadsheets with no cross-site comparison capability
-•	Community reports lack timestamps and geolocation, making them unsuitable for peer-reviewed analysis
+
+- Pest damage is often identified too late, after significant crop loss has already occurred  
+- Existing agricultural apps are too complex for users with limited digital literacy  
+- Unreliable internet connectivity in rural South Africa makes data-heavy applications impractical  
+- Professional agricultural advice is expensive and geographically inaccessible  
+- Research-grade data is siloed and lacks cross-site comparison capability  
+- Community reports lack timestamps and geolocation  
 
 ### 1.5 Opportunity
 There is a clear opportunity to build a sensor-integrated web application that:
@@ -25,9 +26,12 @@ There is a clear opportunity to build a sensor-integrated web application that:
 •	Captures community observations through an integrated blog and reporting feature
 •	Operates efficiently under low-bandwidth and low-end device conditions common in rural South Africa
 
+This directly influenced the design of our system, including simplified dashboards for farmers and advanced data tools for researchers.
+
 ### 1.6 Impact
 A well-designed solution has the potential to reduce crop losses through early detection, lower the cost of pest management through targeted intervention, and contribute to agricultural research that improves regional early warning systems for seasonal pest outbreaks.
 
+These challenges informed the development of [user personas](Personas), which were used to guide system design and feature prioritisation in later stages of the project.
 
 # Stakeholders
 
