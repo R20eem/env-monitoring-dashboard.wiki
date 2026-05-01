@@ -31,24 +31,25 @@ If any value is outside these ranges, the entire row is skipped and not stored i
 
 After validation, the system applies predefined rules to calculate alerts and status.
 
-For pest-related alerts:
+For pest_risk alerts:
 - pest count ≥ 5 → warning (pest action needed)  
 - pest count ≥ 20 → critical (pest outbreak)  
 
-For disease-related alerts:
-- moderate risk:  
+For disease_risk alerts:
+- warning:  
   - temperature between 10°C and 25°C  
   - humidity ≥ 90%  
   - leaf wetness ≥ 0.6  
 
-- high risk:  
+- critical:  
   - temperature between 10°C and 25°C  
   - humidity ≥ 95%  
   - leaf wetness ≥ 0.85  
 
-Based on these conditions, the system assigns a status such as normal, warning, or critical. It also sets alert flags and records any triggered alerts with a message and severity.
+Based on these conditions, the system assigns a status such as healthy, warning, or critical. It also sets alert flags and records any triggered alerts with a message and severity.
 
 These calculated values are then stored in the `sensor_readings` table, and alert events are stored in the `alert_log` table. This means the system keeps both the original readings and the processed results for later use.
+
 ### Why this flow was used
 
 This flow separates data processing from data display. The system calculates status and alerts once when data is loaded, and the dashboard simply retrieves and shows the stored results. This makes the system more efficient and easier to maintain.
@@ -159,7 +160,7 @@ erDiagram
 ``` 
 ### Design Decisions
 ---
-((just a draft))
+
 Posts, comments, and likes are linked to users using both an ID and a role. This is because farmers and researchers are stored in separate tables, so the system needs to know both who performed the action and what type of user they are.
 
 We kept farmers and researchers separate because they have different data and requirements. For example, researchers have organisation codes and connection dates, while farmers have experience and location. Combining them into one table would make the system harder to manage. Because of this, these relationships are handled in the backend rather than through direct foreign keys.
@@ -170,10 +171,14 @@ Scan results also include a confidence value and a reason, which helps users und
 
 Since they often need to act quickly, showing confidence levels, clear status indicators, and short explanations helps them understand the situation at a glance and make decisions without always waiting for a researcher to respond.
 
+The confidence score also encourages users to upload multiple images over time. By comparing results, farmers can see if the confidence increases, which may indicate that the model is becoming more certain about a potential issue. This helps them confirm whether action is needed and supports more informed decision-making in the field.
+
+
+
 ---
 ## Data Structure
 
-The system data is organised based on the different features in the project, so everything is easier to manage and understand.
+The system data is organised based on the different features in the project, so everything is easier to manage.
 
 ### User Data
 User data is split into two tables:
@@ -239,11 +244,11 @@ This is why a hybrid model was used, combining both speed and accuracy based on 
 
 The system determines whether conditions are healthy, warning, or critical based on environmental sensor data and predefined thresholds.
 
-As described in the [Data-Flow](Data-Flow) section, rules are applied to values such as temperature, humidity, leaf wetness, and pest count to detect potential risks. These rules allow the system to identify conditions such as pest outbreaks or disease risk.
+As described in the [Data-Flow](#Data-Flow) section, rules are applied to values such as temperature, humidity, leaf wetness, and pest count to detect potential risks. These rules allow the system to identify conditions such as pest outbreaks or disease risk.
 
-Rather than showing raw data, the system simplifies the results into clear statuses (normal, warning, critical). This makes it easier for users to quickly understand the situation.
+Rather than showing raw data, the system simplifies the results into clear statuses (healthy, warning, critical). This makes it easier for users to quickly understand the situation.
 
-Alerts are displayed on the dashboard using colour-coded indicators (green, orange, red) and short messages. This design was chosen to support quick decision-making, especially for farmers who may not have technical knowledge.
+Alerts are displayed on the dashboard using colour-coded indicators (green, yellow, red) and short messages. This design was chosen to support quick decision-making, especially for farmers who may not have technical knowledge.
 
 This approach ensures that complex environmental data is translated into simple and actionable information.
 References
