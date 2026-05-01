@@ -8,7 +8,7 @@ This page documents how tasks were allocated following the completion of the pro
 | Registration/Login Backend | Reem | [#12](https://github.com/R20eem/env-monitoring-dashboard/issues/12) [#14](https://github.com/R20eem/env-monitoring-dashboard/issues/14) [#16](https://github.com/R20eem/env-monitoring-dashboard/issues/16) [#23](https://github.com/R20eem/env-monitoring-dashboard/issues/23) |  February 2026 |  
 | Registration/Login Frontend | Maryam | [#21](https://github.com/R20eem/env-monitoring-dashboard/issues/21) |  April 2026 |  
 | Researchers Backend (Dashboard) | Quintin - Reem | [#74](https://github.com/R20eem/env-monitoring-dashboard/issues/74) | 22-March-2026 |  
-| Farmers Backend (Dashboard) | Reem - Quintin | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 22-March-2026 |
+| Farmers Backend (Dashboard) | Reem - Quintin | [#46](https://github.com/R20eem/env-monitoring-dashboard/issues/46) | 22-March-2026 |
 | Researchers Frontend (Dashboard) | Tenyi | [#45](https://github.com/R20eem/env-monitoring-dashboard/issues/45) | April 2026 | 
 | Updated Frontend Design & Layout | Tenyi | [#66](https://github.com/R20eem/env-monitoring-dashboard/issues/66) | April 2026 | 
 | Scan Page backend | Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 25-April-2026 | 
