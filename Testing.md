@@ -26,7 +26,7 @@ We conducted usability testing with a small group of participants to evaluate ho
 - [ ] "I may take screenshots and notes. I'll remove any identifying information."
 - [ ] "Do you consent to participate?" [Wait for verbal yes]
 
-**Recorded consent timestamp**: [P1 consented 24/04/2026 12:40"], [P2 consented 24/04/2026 13:10"], [P3 consented 01/04/2026 23:14"], [P4 consented 02/04/2026 00:10"]
+**Recorded consent timestamp**: [P1 consented 24/04/2026 12:40"], [P2 consented 24/04/2026 13:10"], [P3 consented 01/04/2026 23:14"], [P4 consented 02/04/2026 00:10"], [P5 consented 02/04/2026 00:45"]
 
 ---
 
@@ -124,7 +124,7 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Task | P1 | P2 | P3 | P4 | P5 | P6 | P7 |
 |------|----|----|----|----|----|----|----|
-| **T1: Register & Login** | ✔ | - | - | ✔ |  |  |  |
+| **T1: Register & Login** | ✔ | - | - | ✔ | ✔ |  |  |
 | **T2: View Dashboard** | ✔ | - | - |  |  |  |  |
 | **T3: ML Scanner** | ✔ | - | ✔ |  |  |  |  |
 | **T4: Community Interaction** | ✔ | - | - |  |  |  |  |
@@ -155,7 +155,7 @@ The following tasks were created based on key job stories and tested using diffe
 | P2 |  |  |  |  |  |
 | P3 |  |  |  |  |  |
 | P4 | ✔ | 55s | 5 | No commments | No issue |
-| P5 |  |  |  |  |  |
+| P5 | ✔ | 36s |  |  |  |
 | P6 |  |  |  |  |  |
 | P7 |  |  |  |  |  |
 
@@ -168,7 +168,7 @@ The following tasks were created based on key job stories and tested using diffe
 | P2 |  |  |  |  |  |
 | P3 |  |  |  |  |  |
 | P4 | ✔ | 16s | 5 | No commments | No issue |
-| P5 |  |  |  |  |  |
+| P5 | ✔ | 13s |  |  |  |
 | P6 |  |  |  |  |  |
 | P7 |  |  |  |  |  |
 ---
