@@ -26,7 +26,7 @@ We conducted usability testing with a small group of participants to evaluate ho
 - [ ] "I may take screenshots and notes. I'll remove any identifying information."
 - [ ] "Do you consent to participate?" [Wait for verbal yes]
 
-**Recorded consent timestamp**: [P1 consented 24/04/2026 12:40"], [P2 consented 24/04/2026 13:10"]
+**Recorded consent timestamp**: [P1 consented 24/04/2026 12:40"], [P2 consented 24/04/2026 13:10"], [P3 consented 01/04/2026 23:14"]
 
 ---
 
