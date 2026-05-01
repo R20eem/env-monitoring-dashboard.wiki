@@ -455,13 +455,15 @@ We tested both farmer and researcher dashboards using pytest.
 - invalid dates  
 - invalid severity  
 
-### Note on test selection
+### Note on Test Selection
 
-When testing the dashboard, we followed the idea that it’s not practical to test everything. Many endpoints use the same logic, so instead of repeating tests, we tested a few representative ones.
+When testing the dashboard, we followed the idea that it is not practical to test every possible case. Many endpoints use similar logic, so instead of repeating tests, we focused on a few representative ones.
 
-This approach is supported by testing principles (as discussed in GeeksforGeeks), which state that testing every possible case is not feasible. Instead, testing should focus on important and representative cases.
+For example, the latest temperature endpoint was tested as a representative case for other similar endpoints, such as humidity and rainfall. Since these endpoints follow the same structure and logic, testing one provides confidence that the others behave correctly.
 
-We also focused more on endpoints with additional logic, such as filtering and export, as these are more likely to contain errors.
+This approach is supported by testing principles (GeeksforGeeks, n.d.), which state that testing should focus on important and representative cases rather than attempting exhaustive coverage.
+
+We also prioritised endpoints with additional logic, such as filtering and export functionality, as these are more likely to contain errors.
 
 ### Improvements after testing
 
