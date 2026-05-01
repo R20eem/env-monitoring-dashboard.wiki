@@ -3,18 +3,18 @@ This page documents how tasks were allocated following the completion of the pro
 ## Technical Tasks 
 
 | Task | Assigned To | Linked Issue | Deadline |
-|  | Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) |  February 2026 | 
 |------|------------|--------------|----------|
+| FastAPI setup | Quintin| [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) |  February 2026  |
 | Registration/Login Backend | Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) |  February 2026 |  
 | Registration/Login Frontend | Maryam | [#21](https://github.com/R20eem/env-monitoring-dashboard/issues/21) |  April 2026 |  
-| Researchers Backend (Dashboard) | Quintin - Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 12-March-2026 |  
-| Farmers Backend (Dashboard) | Reem - Quintin | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 12-March-2026 |
+| Researchers Backend (Dashboard) | Quintin - Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 22-March-2026 |  
+| Farmers Backend (Dashboard) | Reem - Quintin | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 22-March-2026 |
 | Researchers Frontend (Dashboard) | Tenyi | [#45](https://github.com/R20eem/env-monitoring-dashboard/issues/45) | April 2026 | 
 | Updated Frontend Design & Layout | Tenyi | [#66](https://github.com/R20eem/env-monitoring-dashboard/issues/66) | April 2026 | 
-| Scan Page backend | Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 18-April-2026 | 
+| Scan Page backend | Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 25-April-2026 | 
 | Farmers Frontend (Dashboard) | Tenyi | [#53](https://github.com/R20eem/env-monitoring-dashboard/issues/53) | April 2026 |
 | Scan Page Frontend | Maryam | [#70](https://github.com/R20eem/env-monitoring-dashboard/issues/70) | April 2026 |
 | Alerts (Public + Farmers) | Maryam | [#58](https://github.com/R20eem/env-monitoring-dashboard/issues/58) |  April 2026 |
-| Alerts for Farmers (Backend) | Reem - Quintin| [#58](https://github.com/R20eem/env-monitoring-dashboard/issues/58) |  12-March-2026 |
+| Alerts for Farmers (Backend) | Reem - Quintin| [#58](https://github.com/R20eem/env-monitoring-dashboard/issues/58) |  25-March-2026 |
 | Profile Page | Maryam | [#50](https://github.com/R20eem/env-monitoring-dashboard/issues/50) | March 2026 |
 
