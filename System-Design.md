@@ -214,9 +214,15 @@ We organised the data this way to keep things simple and not mix everything toge
 
 ### Changes After Testing
 
-The data structure did not require major changes after testing. Most of the issues identified during testing were related to validation and user interaction rather than how the data was organised.
+The data structure did not require major changes after testing. Most of the issues identified were related to validation and user interaction rather than how the data was organised.
 
 The existing structure was already suitable for supporting features such as dashboards, alerts, scanner results, and the blog system. Therefore, testing mainly confirmed that the structure works as expected rather than requiring redesign.
+
+The main change made was to the scanner results after developing the frontend. A confidence score and short explanation were added to each prediction to improve how results are presented to users.
+
+This change was influenced by personas such as Azibo, who requires quick and simple information when making decisions in the field.
+
+By including a confidence value and explanation, the system allows farmers to understand the result more easily without needing detailed technical knowledge, supporting faster and more practical decision-making.
 
 ---
 ## Machine Learning Approach
@@ -230,17 +236,16 @@ This is why a hybrid model was used, combining both speed and accuracy based on 
 
 ---
 ## Data & Alerts
-How does the system decide something is good or bad
-What data you use:
-* temperature
-* humidity
-* etc.
-How alerts work:
-* thresholds (normal / warning / critical)
-How alerts are shown:
-* colours
-* messages
-------
+
+The system determines whether conditions are healthy, warning, or critical based on environmental sensor data and predefined thresholds.
+
+As described in the [Data Flow](Data-Flow) section, rules are applied to values such as temperature, humidity, leaf wetness, and pest count to detect potential risks. These rules allow the system to identify conditions such as pest outbreaks or disease risk.
+
+Rather than showing raw data, the system simplifies the results into clear statuses (normal, warning, critical). This makes it easier for users to quickly understand the situation.
+
+Alerts are displayed on the dashboard using colour-coded indicators (green, orange, red) and short messages. This design was chosen to support quick decision-making, especially for farmers who may not have technical knowledge.
+
+This approach ensures that complex environmental data is translated into simple and actionable information.
 References
 ---- 
 FastAPI (n.d.) *FastAPI Documentation*. Available at: https://fastapi.tiangolo.com/ (Accessed: 27 April 2026).
