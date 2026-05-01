@@ -229,6 +229,7 @@ This change was influenced by personas such as Azibo, who requires quick and sim
 
 By including a confidence value and explanation, the system allows farmers to understand the result more easily without needing detailed technical knowledge, supporting faster and more practical decision-making.
 
+This demonstrates how design decisions were continuously refined based on testing and user needs throughout the project.
 ---
 ## Machine Learning Approach
 
