@@ -237,7 +237,7 @@ The following tasks were created based on key job stories and tested using diffe
 | P2 | ✔ | 27s | 3 | "Button should be more obvious" | The participant moved down the dashboard to find the export button, even though it’s usually expected to be at the top. This might mean the button isn’t very noticeable, so it could be made more visible or clearer. |
 | P4 |  |  |  |  |  |
 | P5 | — | — | — | Not applicable | — |
-| P6 |  |  |  |  |  |
+| P5 | ✔ | 6.71s |  |  |  |
 | P7 |  |  |  |  |  |
 
 ---
