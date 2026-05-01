@@ -46,7 +46,7 @@ The same participant groups were used to ensure consistency and allow comparison
 |----|------|------------|------------------------------|------------|
 | P1 | Farmer | Limited technical experience | Prefers simple UI and clear text | Phase 1|
 | P2 | Researcher | not experienced with data analysis tools | None | Phase 1 |
-| P3 | Researcher | Experienced with data analysis tools | None |  |
+| P3 | farmer | Limited technical experience | None | Phase 1 |
 | P4 | Researcher | Familiar with visualisations and datasets | None |  |
 | P5 | Public User | Non-technical user exploring crop conditions | Colour vision deficiency (tested colour contrast and readability) |  |
 | P6 | Farmer (Accessibility) | User with limited motor control | Tested keyboard-only navigation |  |
@@ -124,12 +124,12 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Task | P1 | P2 | P3 | P4 | P5 | P6 | P7 |
 |------|----|----|----|----|----|----|----|
-| **T1: Register & Login** | ✔ | - |  |  |  |  |  |
-| **T2: View Dashboard** | ✔ | - |  |  |  |  |  |
-| **T3: ML Scanner** | ✔ | - |  |  |  |  |  |
-| **T4: Community Interaction** | ✔ | - |  |  |  |  |  |
-| **T5: Filter Posts** | ✔ | ✔ |  |  |  |  |  |
-| **T6: Export Data** | - |  ✔ |  |  |  |  |  |
+| **T1: Register & Login** | ✔ | - | - |  |  |  |  |
+| **T2: View Dashboard** | ✔ | - | - |  |  |  |  |
+| **T3: ML Scanner** | ✔ | - | ✔ |  |  |  |  |
+| **T4: Community Interaction** | ✔ | - | - |  |  |  |  |
+| **T5: Filter Posts** | ✔ | ✔ | - |  |  |  |  |
+| **T6: Export Data** | - |  ✔ | - |  |  |  |  |
 ---
 
 ### Column Explanation
@@ -181,7 +181,7 @@ The following tasks were created based on key job stories and tested using diffe
 |------------|--------------|----------|--------------|----------|-----------------|
 | P1 | ✔ | 10s | 5 | - | No issues |
 | P2 |  |  |  |  |  |
-| P3 |  |  |  |  |  |
+| P3 | ✔ | 16.93s | 5 | - | No issues |
 | P4 |  |  |  |  |  |
 | P5 |  |  |  |  |  |
 | P6 |  |  |  |  |  |
