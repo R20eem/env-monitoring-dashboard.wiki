@@ -57,5 +57,5 @@ Responsible for evaluating the project against the COMP2850 course criteria. The
 [personas](personas)
 
 ## User/ Job stories 
-what users want to do
+[User Stories] (User Stories)
 
