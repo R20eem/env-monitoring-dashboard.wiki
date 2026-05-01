@@ -11,7 +11,7 @@ This page documents how tasks were allocated following the completion of the pro
 | Farmers Backend (Dashboard) | Reem - Quintin | [#46](https://github.com/R20eem/env-monitoring-dashboard/issues/46) | 22-March-2026 |
 | Researchers Frontend (Dashboard) | Tenyi | [#45](https://github.com/R20eem/env-monitoring-dashboard/issues/45) | April 2026 | 
 | Updated Frontend Design & Layout | Tenyi | [#66](https://github.com/R20eem/env-monitoring-dashboard/issues/66) | April 2026 | 
-| Scan Page backend | Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 25-April-2026 | 
+| Scan Page backend | Reem | [#60](https://github.com/R20eem/env-monitoring-dashboard/issues/60) [#61](https://github.com/R20eem/env-monitoring-dashboard/issues/61) [#62](https://github.com/R20eem/env-monitoring-dashboard/issues/62) | 25-April-2026 | 
 | Farmers Frontend (Dashboard) | Tenyi | [#53](https://github.com/R20eem/env-monitoring-dashboard/issues/53) | April 2026 |
 | Scan Page Frontend | Maryam | [#70](https://github.com/R20eem/env-monitoring-dashboard/issues/70) | April 2026 |
 | Alerts (Public + Farmers) | Maryam | [#58](https://github.com/R20eem/env-monitoring-dashboard/issues/58) |  April 2026 |
