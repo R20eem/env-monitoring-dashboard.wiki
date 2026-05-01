@@ -4,7 +4,7 @@ This page documents how tasks were allocated following the completion of the pro
 
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
-| FastAPI setup | Quintin| [#12](https://github.com/R20eem/env-monitoring-dashboard/issues/12) |  February 2026  |
+| FastAPI setup | Quintin| [#18](https://github.com/R20eem/env-monitoring-dashboard/issues/18) |  February 2026  |
 | Registration/Login Backend | Reem | [#12](https://github.com/R20eem/env-monitoring-dashboard/issues/12) [#14](https://github.com/R20eem/env-monitoring-dashboard/issues/14) [#16](https://github.com/R20eem/env-monitoring-dashboard/issues/16) [#23](https://github.com/R20eem/env-monitoring-dashboard/issues/23) |  February 2026 |  
 | Registration/Login Frontend | Maryam | [#21](https://github.com/R20eem/env-monitoring-dashboard/issues/21) |  April 2026 |  
 | Researchers Backend (Dashboard) | Quintin - Reem | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 22-March-2026 |  
