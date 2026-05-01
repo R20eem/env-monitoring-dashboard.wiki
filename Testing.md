@@ -180,7 +180,7 @@ The following tasks were created based on key job stories and tested using diffe
 | P1 | ✔ | 55s | 2 | "not sure what that means.  it's red so i guess it's bad, right?" | They were unsure what the crop health indicated. Although they recognised that red suggests something negative, this highlights the need for a clearer and more intuitive UI |
 | P2 |  |  |  |  |  |
 | P3 |  |  |  |  |  |
-| P4 |  |  |  |  |  |
+| P4 | ✔ | 1:15 | 4 | no comments | sacan result table confusing |
 | P5 |  |  |  |  |  |
 | P6 |  |  |  |  |  |
 | P7 |  |  |  |  |  |
