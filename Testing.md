@@ -159,6 +159,18 @@ The following tasks were created based on key job stories and tested using diffe
 | P6 |  |  |  |  |  |
 | P7 |  |  |  |  |  |
 
+
+ login
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 | ✔ |  1:07 | 4 | "Password should appear after I type it" | Most of the time was spent entering the password, as participants were unsure what they had already typed. |
+| P2 |  |  |  |  |  |
+| P3 |  |  |  |  |  |
+| P4 | ✔ | 16s | 5 | No commments | No issue |
+| P5 |  |  |  |  |  |
+| P6 |  |  |  |  |  |
+| P7 |  |  |  |  |  |
 ---
 
 ### T2: View Dashboard
