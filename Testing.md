@@ -223,7 +223,7 @@ The following tasks were created based on key job stories and tested using diffe
 | P2 | ✔ | 2.4 | 5 | - | No issues |
 | P3 |  |  |  |  |  |
 | P4 | ✔ | 2.58s | 5| No comments | No issue |
-| P5 |  |  |  |  |  |
+| P5 | ✔ | 2s |  |  |  |
 | P6 |  |  |  |  |  |
 | P7 |  |  |  |  |  |
 
