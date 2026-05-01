@@ -69,3 +69,93 @@ Each job story follows the format: **When I [situation], I want to [motivation],
 
 18. **Log into my account** *(Enzokuhle & Azibo – Farmers; Dr. Emily Carter & Dr. Wei Chen – Researchers)*  
     **When I** return to the system, **I want to** log into my account securely, **so I can** access my personalised dashboard, data, and tools.
+--------------
+## Task Prioritisation 
+
+The following tasks were prioritised based on their importance to core system functionality and were used to guide testing.
+
+---
+
+**Task 1: Register and log into the system**  
+Persona: Enzokuhle / Dr. Emily Carter  
+**Priority: High (Core functionality)**  
+
+Scenario: You are a new user who wants to start using the system.  
+Action: Create an account, select your role, and log in.  
+Success: You are able to access your dashboard without errors.  
+Target Time: < 1 minute  
+
+---
+
+**Task 2: View dashboard and understand crop health**  
+Persona: Azibo (Farmer)  
+**Priority: High (Core functionality)**  
+
+Scenario: You want to quickly check the condition of your crops.  
+Action: Open the dashboard and review the health indicators and alerts.  
+Success: You can identify whether crops are healthy or at risk.  
+Target Time: < 30 seconds  
+
+---
+
+**Task 3: Use the ML scanner**  
+Persona: Enzokuhle (Farmer)  
+**Priority: High (Core functionality)**  
+
+Scenario: You notice a problem with a plant and want to understand what is wrong.  
+Action: Upload an image using the scanner and view the result.  
+Success: A prediction is displayed and you understand what it means.  
+Target Time: < 45 seconds  
+
+---
+
+**Task 4: Interact with the community blog**  
+Persona: Azibo / Dr. Emily Carter  
+**Priority: Medium (Supporting feature)**  
+
+Scenario: You want to share a farming issue or respond to another user.  
+Action: Create a post or reply to an existing post.  
+Success: Your post or response appears in the feed.  
+Target Time: < 1 minute  
+
+---
+
+**Task 5: Filter posts by user type**  
+Persona: Enzokuhle (Farmer)  
+**Priority: Medium (Usability feature)**  
+
+Scenario: You prefer advice from researchers rather than other farmers.  
+Action: Use the filter to view only researcher posts.  
+Success: The feed updates and only shows researcher posts.  
+Target Time: < 10 seconds  
+
+---
+
+**Task 6: Export data from researcher dashboard**  
+Persona: Dr. Wei Chen (Researcher)  
+**Priority: High (critical for researchers)**  
+
+Scenario: You want to use system data for further analysis.  
+Action: Export the dataset from the dashboard.  
+Success: A file is downloaded successfully.  
+Target Time: < 20 seconds  
+
+---
+
+## Link to Testing
+
+Testing was prioritised based on these tasks. Core tasks such as authentication, dashboard data retrieval, and export functionality were tested in detail, as failures in these areas would prevent users from completing key actions.
+
+Tasks that involved additional logic, such as filtering and export, were also tested to ensure correct validation and handling of edge cases.
+
+Less critical features, such as blog interaction, were tested more lightly, as they do not directly impact core system functionality.
+
+## Evolution of Job Stories
+
+Some job stories were refined during development as we gained a better understanding of user needs.
+
+For example, the farmer dashboard job story was initially focused on displaying data, but was later updated to emphasise quick understanding and decision-making. This led to the use of simplified layouts and colour-coded alerts.
+
+Similarly, the scanner feature was expanded to include confidence values and explanations, as early versions only returned predictions without context.
+
+These changes show how the job stories evolved throughout the project and directly influenced system improvements.
