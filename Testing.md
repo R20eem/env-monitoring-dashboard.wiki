@@ -209,7 +209,7 @@ The following tasks were created based on key job stories and tested using diffe
 | P2 |  |  |  |  |  |
 | P3 |  |  |  |  |  |
 | P4 | ✔ | 44s | 5 | "suggestion to have upload images feature" | no issue |
-| P5 |  |  |  |  |  |
+| P5 | ✔ | 25.79s |  |  |  |
 | P6 |  |  |  |  |  |
 | P7 |  |  |  |  |  |
 
