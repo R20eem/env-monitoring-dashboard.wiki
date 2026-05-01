@@ -54,7 +54,7 @@ The student team responsible for designing, building, and maintaining the system
 Responsible for evaluating the project against the COMP2850 course criteria. They have high influence over the scope and quality standards of the deliverables, though they are not end users of the system itself.
  
 # Personas 
-[persona](persona)
+[personas](personas)
 
 ## User/ Job stories 
 what users want to do
