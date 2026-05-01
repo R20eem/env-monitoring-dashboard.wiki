@@ -239,7 +239,7 @@ This is why a hybrid model was used, combining both speed and accuracy based on 
 
 The system determines whether conditions are healthy, warning, or critical based on environmental sensor data and predefined thresholds.
 
-As described in the [Data Flow](Data-Flow) section, rules are applied to values such as temperature, humidity, leaf wetness, and pest count to detect potential risks. These rules allow the system to identify conditions such as pest outbreaks or disease risk.
+As described in the [Data-Flow](Data-Flow) section, rules are applied to values such as temperature, humidity, leaf wetness, and pest count to detect potential risks. These rules allow the system to identify conditions such as pest outbreaks or disease risk.
 
 Rather than showing raw data, the system simplifies the results into clear statuses (normal, warning, critical). This makes it easier for users to quickly understand the situation.
 
@@ -247,6 +247,7 @@ Alerts are displayed on the dashboard using colour-coded indicators (green, oran
 
 This approach ensures that complex environmental data is translated into simple and actionable information.
 References
+
 ---- 
 FastAPI (n.d.) *FastAPI Documentation*. Available at: https://fastapi.tiangolo.com/ (Accessed: 27 April 2026).
 
