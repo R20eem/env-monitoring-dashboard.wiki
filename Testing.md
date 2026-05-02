@@ -26,7 +26,7 @@ We conducted usability testing with a small group of participants to evaluate ho
 - [ ] "I may take screenshots and notes. I'll remove any identifying information."
 - [ ] "Do you consent to participate?" [Wait for verbal yes]
 
-**Recorded consent timestamp**: [P1 consented 24/04/2026 12:40"], [P2 consented 24/04/2026 13:10"], [P3 consented 01/04/2026 23:14"], [P4 consented 02/04/2026 00:10"], [P5 consented 02/04/2026 00:45"]
+**Recorded consent timestamp**: [P1 consented 24/04/2026 12:40"], [P2 consented 24/04/2026 13:10"], [P3 consented 01/04/2026 23:14"], [P4 consented 02/04/2026 00:10"], [P5 consented 02/04/2026 00:45"], [P6 consented 02/04/2026 01:10"]
 
 ---
 
@@ -35,10 +35,10 @@ We conducted usability testing with a small group of participants to evaluate ho
 Testing was conducted in two phases to evaluate and improve the system.
 
 **Phase 1 (Initial Testing):**  
-Participants P1–P7 completed tasks based on their roles to identify usability and accessibility issues. This phase focused on observing how different types of users interacted with the system, including farmers, researchers, public users, and accessibility-focused users.
+Participants P1–P6 completed tasks based on their roles to identify usability and accessibility issues. This phase focused on observing how different types of users interacted with the system, including farmers, researchers, public users, and accessibility-focused users.
 
 **Phase 2 (Post-Improvement Testing):**  
-After making improvements based on findings from Phase 1, selected tasks were re-tested to evaluate whether usability and accessibility had improved. This phase focused particularly on areas where users previously experienced difficulty, such as navigation, clarity of actions, and accessibility features.
+After making improvements based on findings from Phase 1, selected tasks were re-tested to evaluate whether usability and accessibility had improved. This phase focused particularly on areas where users previously experienced difficulty.
 
 The same participant groups were used to ensure consistency and allow comparison between the two phases.
 
@@ -47,10 +47,10 @@ The same participant groups were used to ensure consistency and allow comparison
 | P1 | Farmer | Limited technical experience | Prefers simple UI and clear text | Phase 1|
 | P2 | Researcher | not experienced with data analysis tools | None | Phase 1 |
 | P3 | farmer | Limited technical experience | None | Phase 1 |
-| P4 | Researcher | Familiar with visualisations and datasets | None |  |
-| P5 | Public User | Non-technical user exploring crop conditions | Colour vision deficiency (tested colour contrast and readability) |  |
-| P6 | Farmer (Accessibility) | User with limited motor control | Tested keyboard-only navigation |  |
-| P7 | Researcher (Accessibility) | User using assistive technology | Tested screen reader (voiceover) support | |
+| P4 | farmer| Has some technical experience | None | phase 1 |
+| P5 | Researcher | Experienced with data analysis tools | None | Phase 1 |
+| P6 | Farmer| Has some technical experience | Colour vision deficiency (tested colour contrast and readability) | Phase 1 |
+
 
 
 ## 3. UX Testing (Persona-Based)
@@ -122,14 +122,17 @@ The following tasks were created based on key job stories and tested using diffe
 ** NOTE! put ✔ for task you tested with your particpent**
 ### UX Testing Matrix
 
+### UX Testing Matrix
+
 | Task | P1 | P2 | P3 | P4 | P5 | P6 | P7 |
 |------|----|----|----|----|----|----|----|
-| **T1: Register & Login** | ✔ | - | - | ✔ | ✔ |  |  |
-| **T2: View Dashboard** | ✔ | - | - |  |  |  |  |
-| **T3: ML Scanner** | ✔ | - | ✔ |  |  |  |  |
-| **T4: Community Interaction** | ✔ | - | - |  |  |  |  |
-| **T5: Filter Posts** | ✔ | ✔ | - |  |  |  |  |
-| **T6: Export Data** | - |  ✔ | - |  |  |  |  |
+| **T1: Register & Login** | ✔ | - | - | ✔ | ✔ | ✔ | - |
+| **T2: View Dashboard** | ✔ | - | - | ✔ | - | ✔ | - |
+| **T3: ML Scanner** | ✔ | - | ✔ | ✔ | - | ✔ | - |
+| **T4: Community Interaction** | ✔ | - | - | ✔ | ✔ | ✔ | - |
+| **T5: Filter Posts** | ✔ | ✔ | - | - | ✔ | ✔ | - |
+| **T6: Export Data** | - | ✔ | - | - | ✔ | - | - |
+
 ---
 
 ### Column Explanation
@@ -147,30 +150,25 @@ The following tasks were created based on key job stories and tested using diffe
 **NOTE:** If a participant did not complete a specific task, remove their row from that task’s table. Do not leave empty rows.
 ## UX Testing Matrix **PHASE 1**
 
-### T1: Register & Login
+### T1.1: Register
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | ✔ |  1:07 | 4 | "Password should appear after I type it" | Most of the time was spent entering the password, as participants were unsure what they had already typed. |
-| P2 |  |  |  |  |  |
-| P3 |  |  |  |  |  |
-| P4 | ✔ | 55s | 5 | No commments | No issue |
-| P5 | ✔ | 36s |  |  |  |
-| P6 | ✔ | 40s |  |  |  |
-| P7 |  |  |  |  |  |
+| P1 | ✔ |  1:07 | 3 | "Password should appear after I type it" | Participant struggled to track what they had typed, which increased completion time. |
+| P4 | ✔ | 55s | 3 | - | had the same issue as P1, making the password appear seems like a must |
+| P5 | ✔ | 36s | 5 | "What does the connection date mean?" | Participant entered incorrect data (birth date instead of organisation date), indicating unclear field meaning |
+| P6 | ✔ | 40s | 5 | - | - |
 
 
- login
+### T1.2 Login
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | ✔ |  1:07 | 4 | "Password should appear after I type it" | Most of the time was spent entering the password, as participants were unsure what they had already typed. |
-| P2 |  |  |  |  |  |
-| P3 |  |  |  |  |  |
-| P4 | ✔ | 16s | 5 | No commments | No issue |
-| P5 | ✔ | 13s |  |  |  |
-| P6 | ✔ | 10s |  |  |  |
-| P7 |  |  |  |  |  |
+| P1 | ✔ | 1:07 | 4 | "Password should appear after I type it" | Most of the time was spent entering the password, as participants were unsure what they had already typed. |
+| P4 | ✔ | 16s | 5 | No comments | No issue |
+| P5 | ✔ | 13s | 5 | No comments | No issue |
+| P6 | ✔ | 10s | No comments | No issue |
+
 ---
 
 ### T2: View Dashboard
@@ -178,12 +176,9 @@ The following tasks were created based on key job stories and tested using diffe
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
 | P1 | ✔ | 55s | 2 | "not sure what that means.  it's red so i guess it's bad, right?" | They were unsure what the crop health indicated. Although they recognised that red suggests something negative, this highlights the need for a clearer and more intuitive UI |
-| P2 |  |  |  |  |  |
-| P3 |  |  |  |  |  |
-| P4 | ✔ | 1:15 | 4 | no comments | sacan result table confusing |
-| P5 |  |  |  |  |  |
-| P6 | ✔ | 34.3s |  | "colour should be clearer" |  |
-| P7 |  |  |  |  |  |
+| P4 | ✔ | 1:15 | 4 | no comments | Focused on scan results instead of dashboard could be a layout issue. |
+| P6 | ✔ | 34.3s | 5 | “Use clearer colours like green for healthy and red for disease.” | - |
+
 
 ---
 
@@ -191,13 +186,12 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | ✔ | 10s | 5 | - | No issues |
-| P2 |  |  |  |  |  |
-| P3 | ✔ | 16.93s | 5 | - | No issues |
-| P4 | ✔ | 43s | 5 | change site id, to text | No issues |
-| P5 |  |  |  |  |  |
-| P6 | ✔ | 24s |  |  |  |
-| P7 |  |  |  |  |  |
+| P1 | ✔ | 10s | 5 | - | - |
+| P3 | ✔ | 16.93s | 5 | - | - |
+| P4 | ✔ | 43s | 5 | “Change the site ID field to clearer text, as I did not know what to enter since I did not provide a site ID during registration.” | No issues |
+| P6 | ✔ | 24s | 5 | - | - |
+
+
 
 ---
 
@@ -205,13 +199,11 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | ✔ | 27s | 5 | - | No issues |
-| P2 |  |  |  |  |  |
-| P3 |  |  |  |  |  |
-| P4 | ✔ | 44s | 5 | "suggestion to have upload images feature" | no issue |
-| P5 | ✔ | 25.79s |  |  |  |
-| P6 | ✔ | 33.52s |  |  |  |
-| P7 |  |  |  |  |  |
+| P1 | ✔ | 27s | 5 | - | - |
+| P4 | ✔ | 44s | 5 | “It would be useful to upload images in posts.” | - |
+| P5 | ✔ | 25.79s | 5 | - | - |
+| P6 | ✔ | 33.52s | 5 | - | - |
+
 
 ---
 
@@ -219,13 +211,12 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | ✔ | 3s | 5 | - | No issues |
-| P2 | ✔ | 2.4 | 5 | - | No issues |
-| P3 |  |  |  |  |  |
-| P4 | ✔ | 2.58s | 5| No comments | No issue |
-| P5 | ✔ | 2s |  |  |  |
-| P6 | ✔ | 2.7s |  |  |  |
-| P7 |  |  |  |  |  |
+| P1 | ✔ | 3s | 5 | - | - |
+| P2 | ✔ | 2.4 | 5 | - | - |
+| P4 | ✔ | 2.58s | 5 | - | - |
+| P5 | ✔ | 2s | 5 | - | - |
+| P6 | ✔ | 2.7s | 5 | - | - |
+
 
 ---
 
@@ -233,12 +224,9 @@ The following tasks were created based on key job stories and tested using diffe
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | — | — | — | Not applicable | — |
 | P2 | ✔ | 27s | 3 | "Button should be more obvious" | The participant moved down the dashboard to find the export button, even though it’s usually expected to be at the top. This might mean the button isn’t very noticeable, so it could be made more visible or clearer. |
-| P4 |  |  |  |  |  |
-| P5 | — | — | — | Not applicable | — |
-| P5 | ✔ | 6.71s |  |  |  |
-| P7 |  |  |  |  |  |
+| P5 | ✔ | 6.71s | 5 | - | - |
+
 
 ---
 
@@ -256,22 +244,29 @@ The following tasks were created based on key job stories and tested using diffe
 - **Effort (1–5)**: How hard it is to fix (5 = very difficult)  
 - **Priority**: (Impact + Inclusion) - Effort  
 
+
+## Findings Table (Based on UX Testing)
+
 | Finding | Related Task | Persona(s) Affected | Data Source | Observation (Evidence) | Impact (1–5) | Inclusion (1–5) | Effort (1–5) | Priority |
 |--------|--------------|---------------------|-------------|------------------------|--------------|-----------------|--------------|----------|
-|        | T2: Dashboard | Farmers (P1, P2) | UX Matrix + Comments |                        |              |                 |              |          |
-|        | T3: ML Scanner | Farmers (P1, P2, P6) | UX Matrix + Notes |                        |              |                 |              |          |
-|        | T4: Community | Farmers + Researchers | UX Matrix + Comments |                        |              |                 |              |          |
-|        | T5: Filter Posts | Farmers (P1) | UX Matrix |                        |              |                 |              |          |
-|        | T6: Export Data | Researchers (P3, P4, P7) | UX Matrix |                        |              |                 |              |          |
-|        | Navigation / Accessibility | P5, P6, P7 | Accessibility Testing |                        |              |                 |              |          |
+| Password visibility issue | T1: Register/Login | All users (P1, P4) | UX Matrix + Comments | “Password should appear after I type it” | 4 | 4 | 2 | 6 |
+| Connection date unclear | T1: Register | Researchers (P5) | UX Matrix + Comments | User entered birth date instead of organisation date | 3 | 2 | 2 | 3 |
+| Dashboard meaning unclear | T2: Dashboard | Farmers (P1) | UX Matrix + Comments | “Not sure what that means, it’s red so I guess it’s bad” | 5 | 3 | 3 | 5 |
+| Dashboard layout confusion | T2: Dashboard | Farmers (P4) | UX Matrix + Observation | User focused on scan results instead of dashboard | 3 | 2 | 2 | 3 |
+| Colour clarity issue | T2: Dashboard | Farmers (P6) | UX Matrix + Comments | Suggested clearer colours (green = healthy, red = disease) | 4 | 3 | 2 | 5 |
+| Site ID input unclear | T3: ML Scanner | Farmers (P4) | UX Matrix + Comments | User unsure what to enter for site ID | 3 | 2 | 2 | 3 |
+| Missing image upload in blog | T4: Community | Farmers & Researchers (P4) | UX Matrix + Comments | Suggested adding image upload feature | 3 | 2 | 3 | 2 |
+| Export button not visible | T6: Export Data | Researchers (P2) | UX Matrix + Comments | “Button should be more obvious” | 4 | 2 | 2 | 4 |
+
+-------
 
 ### Top Priorities for Improvement
 
-1.  
-2.  
-3. 
-4.
-5.
+1. Improve dashboard clarity (labels + status explanation)  
+2. Add clearer colour indicators for crop health  
+3. Improve password visibility in authentication  
+4. Make export button more visible and easier to find  
+5. Clarify input fields (e.g. site ID, connection date)  
 
 ---
 ## what imporvmest we have implemented? with images before and after, what issue does it solve?
