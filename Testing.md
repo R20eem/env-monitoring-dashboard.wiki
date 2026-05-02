@@ -444,7 +444,10 @@ The testing mainly helped verify that the scanner was stable and behaved correct
 
 We tested both farmer and researcher dashboards using pytest.
 
-- **9 tests passed**
+-tests/  
+└── dashboard/  
+  ├── test_farmer_dashboard.py  
+  ├── test_researcher_dashboard.py
 
 ### What was tested
 
@@ -474,7 +477,7 @@ We also prioritised endpoints with additional logic, such as filtering and expor
 
 ### Improvements after testing
 
-<img width="1179" height="348" alt="Pytest results showing all 10 dashboard tests passed with only 1 warning" src="https://github.com/user-attachments/assets/ddc8ab36-a9e1-4041-ace4-0afca2432af8" />
+<img width="1100" height="730" alt="Pytest results showing all 12 dashboard tests passed with only 1 warning" src=<img width="1581" height="722"  src="https://github.com/user-attachments/assets/b6416d22-0899-45f9-ba91-0e2806e6188f" />
 
 No major issues were found. Testing confirmed that:
 
