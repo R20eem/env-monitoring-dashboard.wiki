@@ -156,7 +156,7 @@ The following tasks were created based on key job stories and tested using diffe
 | P3 |  |  |  |  |  |
 | P4 | ✔ | 55s | 5 | No commments | No issue |
 | P5 | ✔ | 36s |  |  |  |
-| P6 |  |  |  |  |  |
+| P6 | ✔ | 40s |  |  |  |
 | P7 |  |  |  |  |  |
 
 
@@ -169,7 +169,7 @@ The following tasks were created based on key job stories and tested using diffe
 | P3 |  |  |  |  |  |
 | P4 | ✔ | 16s | 5 | No commments | No issue |
 | P5 | ✔ | 13s |  |  |  |
-| P6 |  |  |  |  |  |
+| P6 | ✔ | 10s |  |  |  |
 | P7 |  |  |  |  |  |
 ---
 
@@ -182,7 +182,7 @@ The following tasks were created based on key job stories and tested using diffe
 | P3 |  |  |  |  |  |
 | P4 | ✔ | 1:15 | 4 | no comments | sacan result table confusing |
 | P5 |  |  |  |  |  |
-| P6 |  |  |  |  |  |
+| P6 | ✔ | 34.3s |  |  |  |
 | P7 |  |  |  |  |  |
 
 ---
