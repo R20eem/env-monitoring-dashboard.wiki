@@ -486,7 +486,74 @@ No major issues were found. Testing confirmed that:
 - export functions correctly  
 
 ---
+## 4.9 Blog Testing
 
+We tested the blog feature using automated tests written with **pytest**. The aim was to check that users can create posts, like and unlike posts, and add comments, while also making sure the system handles errors properly and only allows authorised actions.
+
+In total, **16 blog tests were run and all passed successfully**.
+
+### Test File Structure
+
+The tests were organised inside the backend `tests` folder like this:
+
+tests/
+└── posts/
+├── test_posts.py
+├── test_comments.py
+└── test_likes.py
+
+
+
+Each file focuses on a different part of the blog system, which made the tests easier to manage and understand.
+
+### What was tested
+
+We tested the main blog features, including:
+
+- creating a new post  
+- retrieving all posts (feed)  
+- retrieving a single post  
+- liking and unliking posts  
+- preventing duplicate likes  
+- adding comments to posts  
+- retrieving comments for a post  
+- checking like and comment counts  
+
+### Edge cases
+
+- creating a post without being logged in  
+- liking or commenting without a valid token  
+- liking the same post more than once  
+- unliking a post that hasn’t been liked  
+- adding a comment to a post that does not exist  
+- retrieving posts or comments that do not exist  
+
+These tests helped make sure the system behaves correctly and does not allow invalid actions.
+
+### Results
+
+<img width="906" height="178" alt="Pytest results showing all 16 dashboard tests passed with 19 warning" src="https://github.com/user-attachments/assets/c8f25456-b3ef-4f8e-9330-562247855ad3" />
+
+- **16 tests passed**  
+- no major issues were found  
+- a few warnings appeared from external libraries, but they did not affect the results  
+
+### Improvements after testing
+
+No major changes were needed after testing, as the blog feature was already working correctly.
+
+However, testing helped confirm that:
+
+- duplicate likes are properly prevented  
+- errors are returned when interacting with invalid posts  
+- authentication is correctly enforced for actions like posting, liking, and commenting  
+
+### Summary
+
+Overall, the blog feature worked as expected. Users were able to create posts, interact with them, and view comments without issues. The system also handled invalid inputs correctly and restricted to authenticated users only.
+
+This shows that the blog functionality is stable and supports user interaction as intended.
+-------------
 
 ## References
 
