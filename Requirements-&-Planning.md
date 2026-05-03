@@ -37,6 +37,17 @@ These challenges informed the development of [user personas](Personas), which we
 
 The Smart Pest Monitor system serves a range of direct and indirect stakeholders across the agricultural and research landscape of South Africa. Understanding each group's needs, level of influence, and interest is essential to prioritising features and communication strategies throughout development.
 
+## Stakeholder Analysis
+
+| Stakeholder                         | Role                                      | Level of Interest | Level of Influence |
+|------------------------------------|-------------------------------------------|-------------------|--------------------|
+| Small-scale Farmers                | Primary end user                          | High              | High               |
+| Agricultural Researchers           | Secondary end user / data consumer        | High              | Medium             |
+| Community Members & Home Gardeners | Tertiary user / blog contributors         | Medium            | Low                |
+| NGOs & Government Extension Services | Indirect beneficiary / data partners   | Medium            | Medium             |
+| Development Team (Students)        | Builders and maintainers of the system    | High              | High               |
+| Academic Supervisors / Lecturers   | Project oversight and evaluation          | Medium            | High               |
+
 <img width="956" height="567" alt="Screenshot 2026-04-27 201300" src="https://github.com/user-attachments/assets/2ed92f65-f7df-4998-85cb-f0399bb6e982" />
 
 ### Small-Scale Farmers
