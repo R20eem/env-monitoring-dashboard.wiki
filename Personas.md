@@ -1,4 +1,4 @@
-# Persona 1 (Farmer)
+## Enzokuhle (Farmer)
 <img width="400" height="280" alt="image of Enzokuhle, 29 years old farmer in the field" src="https://github.com/user-attachments/assets/ff8b2548-3c1e-45d1-a4cf-dfbc8277da23" />
 
 Name: Enzokuhle
@@ -50,7 +50,7 @@ Non-goals:
 * Does not want to learn technical systems
 * Not interested in raw datasets
 
-# Persona 2 (Farmer)
+## Azibo (Farmer)
 <img width="390" height="280" alt="image of Azibo, 72![alt](url) years old farmer in the field" src="https://github.com/user-attachments/assets/51b94cc4-85a0-4c17-b4ee-8da674c6163d" />
 
 Name: Azibo
@@ -106,7 +106,7 @@ Non-goals:
 
 
 
-# Persona 3 (Public user --> no account)
+## Omphile (Public User)
 
 <img width="390" height="280" alt="image of 43 years old female shop owner" src="https://github.com/user-attachments/assets/1e2c8d4b-b37c-4a47-9cab-9071ec95eab5" />
 
@@ -155,7 +155,7 @@ Constraints:
 # Persona 4 (Researcher)
 <img width="390" height="280" alt="image of 36 years old female researcher" src="https://github.com/user-attachments/assets/aa74dca4-4baf-416c-b451-03a7078b4668" />
 
-Name: Dr. Emily Carter
+## Dr. Emily Carter (Researcher)
 
 Age: 36
 
@@ -202,7 +202,7 @@ Non-goals:
 * Not focused on individual crop scans alone
 * Not interested in unverified or unreliable data
 
-# Persona 5 (Researcher)
+## Dr. Wei Chen (Researcher)
 
 <img width="390" height="280" alt="image of 26 years old male researcher" src="https://github.com/user-attachments/assets/f8b66998-a481-482a-8e5c-116bf2b6fabc" />
 
