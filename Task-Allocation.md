@@ -17,4 +17,6 @@ This page documents how tasks were allocated following the completion of the pro
 | Alerts (Public + Farmers) | Maryam | [#58](https://github.com/R20eem/env-monitoring-dashboard/issues/58) |  April 2026 |
 | Alerts for Farmers (Backend) | Reem | [#58](https://github.com/R20eem/env-monitoring-dashboard/issues/58) |  25-March-2026 |
 | Profile Page | Maryam | [#50](https://github.com/R20eem/env-monitoring-dashboard/issues/50) | March 2026 |
+| Blog Page | Tenyi | [#34](https://github.com/R20eem/env-monitoring-dashboard/issues/34) | March 2026 |
+
 
