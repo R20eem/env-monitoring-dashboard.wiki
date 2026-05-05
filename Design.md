@@ -41,7 +41,7 @@ Maintaining two dashboards did add extra development effort, bug fixes sometimes
 ### Change After Testing
 Initially the farmer dashboard had one single view. During Phase 1 UX testing, 
 [P1](Testing#t2-view-dashboard) and [P4](Testing#t2-view-dashboard) both struggled 
-with the graphs and data in that view — P1 rated it 2 out of 5 and said 
+with the graphs and data in that view P1 rated it 2 out of 5 and said 
 *"not sure what that means"*, and P4 spent over a minute on the page before 
 finding the health indicators. One view was clearly not working for all farmers.
 
@@ -61,7 +61,7 @@ Full test results are in the [Testing](Testing#t2-view-dashboard) page.
 ## 1.3 Colour-Coded Status Indicators
 
 ### Decision
-We use a three-tier colour system across the dashboard — green for healthy, yellow 
+We use a three-tier colour system across the dashboard green for healthy, yellow 
 for warning, and red for critical. Every colour indicator also has a text label 
 next to it.
 
@@ -75,7 +75,7 @@ who does not have the technical background to interpret raw data.
 We also thought about the environment these farmers are actually using the app in. 
 Enzokuhle and Azibo are likely standing in a field in direct sunlight, where screen 
 glare makes anything low-contrast very hard to read. This is why we used bold, 
-high-contrast colours and large text for all status indicators — so the dashboard 
+high-contrast colours and large text for all status indicators so the dashboard 
 is readable outdoors, not just on a desk.
 
 ### Trade-off
@@ -264,15 +264,184 @@ not a full data log
 
 <img width="640" height="341.5" alt="scanner-page" src="https://github.com/user-attachments/assets/fb0a81bc-a58d-493e-9931-e601e7fc8056" />
 
+---------
 
+## 1.10 Export Button Placement and Visibility
 
-## 1.7 Data Analysis Approach
 ### Decision
-The system captures temperature, soil quality, humidity, and wetness sensor data. The data model supports inferential statistics, specifically cross-category comparison on time ranges to detect when high temperature conditions correlate with increased soil pest activity and trigger farmer alerts.
+We moved the export functionality from a button in the top right corner of the 
+overview page to a dedicated export bar at the top of the Data Tables page, with 
+filters for site, status, and date range alongside a clear "Download CSV" button.
+
 ### Rationale
-As identified in the codesigning sessions, inferential statistics — comparing categories such as humidity over soil versus temperature — provide a more actionable insight than descriptive statistics alone. Predicting pest presence from environmental conditions enables proactive alerts rather than reactive responses.
+[Dr. Wei Chen](Personas#dr-wei-chen-researcher) needs to export structured datasets 
+to use in his research. Having the export as a standalone green button in the top 
+right of the overview page meant it was easy to miss, especially for a researcher 
+who lands on the page and immediately starts looking at the data. The export 
+function is closely tied to the data tables, so it made more sense to place it 
+directly above the data the researcher is trying to export, alongside filters so 
+they can narrow down exactly what they want before downloading.
+
+### Change After Testing
+This came directly from Phase 1 UX testing. [P2](Testing#t6-export-data) spent 
+27 seconds looking for the export button and rated the task 3 out of 5, commenting 
+*"the button should be more obvious."* Looking at the before screenshot, the export 
+button was sitting in the top right corner of the overview page alongside other 
+navigation buttons, which made it easy to overlook.
+
+After testing we moved the export feature entirely to the Data Tables page and 
+gave it a prominent bar at the top of the page with site filters, status filters, 
+and date range, followed by a clearly labelled green "Download CSV" button. 
+This means researchers can filter exactly what they need and export in one place, 
+rather than having to find a button on a different page.
+
+| Before | After |
+|---|---|
+| <img width="400" alt="before-export-overview" src="https://github.com/user-attachments/assets/6ccf7a81-0ab3-44e7-adb1-77b903a05eaa" /> | <img width="400" alt="after-export-overview" src="https://github.com/user-attachments/assets/0c4a9e34-b99d-416f-b089-e152ec6f8922" /> |
+
+| Data Tables Before | Data Tables After |
+|---|---|
+| <img width="400" alt="before-export-data-tables" src="https://github.com/user-attachments/assets/25beb92b-6125-493b-b8e9-6dab1fc19594" /> | <img width="400" alt="after-export-data-tables" src="https://github.com/user-attachments/assets/4a0b1313-015f-4c0f-ba9f-afd22d40a51a" /> |
+
+
+
+
+----
+
+
+
+## 1.8 Password Visibility Toggle and Input Field Clarity
+
+### Decision
+We added a password visibility toggle to both the login and registration forms, 
+and added a helper text below the connection end date field on the registration 
+form to clarify what it is asking for.
+
+### Rationale
+Both changes came directly from user needs identified through our personas. 
+[Enzokuhle](Personas#enzokuhle-farmer) and [Azibo](Personas#azibo-farmer) are 
+not frequent app users, so small friction points like not being able to see what 
+they are typing in a password field can slow them down significantly or cause 
+login failures. For the connection date field, [Dr. Emily Carter](Personas#dr-emily-carter-researcher) 
+is linked to a university organisation, and the field asking for a date was not 
+clear enough about what date was actually needed.
+
+### Change After Testing
+Both of these changes came directly from Phase 1 UX testing findings.
+
+[P1](Testing#t1-register-and-login) took over a minute to complete the login 
+task and specifically said *"password should appear after I type it"*. 
+[P4](Testing#t1-register-and-login) had the same issue and noted it felt like 
+a must-have fix. As a result we added a show/hide toggle to the password field 
+on both the login and registration pages.
+
+[P5](Testing#t11-register) entered their birth date instead of their organisation 
+access expiry date and asked *"what does the connection date mean?"* This showed 
+the field label alone was not enough context. We added a helper text below the 
+field reading "Access expiry date, must be a future date" to make it clear what 
+was expected.
+
+
+| Login Before | Login After |
+|---|---|
+| <img width="350" alt="farmer-login-before" src="https://github.com/user-attachments/assets/52034c42-6699-4e88-b3b3-af28824b769b" /> | <img width="350" alt="farmer-login-after" src="https://github.com/user-attachments/assets/2da5b143-9b51-404a-8f50-cccc155cdbaa" /> |
+
+| Register Before | Register After |
+|---|---|
+| <img width="350" alt="register-before" src="https://github.com/user-attachments/assets/50b75fab-366d-4fed-87f9-95443f75267b" /> | <img width="350" alt="register-after" src="https://github.com/user-attachments/assets/64ed566e-e567-455e-b082-aa22d4e219dc" /> |
+
+
+## 1.10 Alert Threshold Logic and Data Analysis
+
+### Decision
+Rather than showing farmers raw sensor values, the system applies predefined 
+threshold rules to the data and converts the results into simple statuses: 
+healthy, warning, or critical. These are calculated when data is loaded, not 
+when the dashboard is opened.
+
+### Rationale
+[Enzokuhle](Personas#enzokuhle-farmer) and [Azibo](Personas#azibo-farmer) cannot 
+be expected to look at a humidity reading of 92% and know whether that is 
+dangerous for their crops. The threshold logic does that interpretation for them. 
+For example, if temperature is between 10 and 25 degrees, humidity is above 90%, 
+and leaf wetness is above 0.6, the system flags a disease warning automatically. 
+This means farmers get a direct answer rather than having to figure it out 
+themselves.
+
+For researchers like [Dr. Emily Carter](Personas#dr-emily-carter-researcher) and 
+[Dr. Wei Chen](Personas#dr-wei-chen-researcher), the raw data is still accessible 
+through the researcher dashboard so they can do their own analysis on top of 
+what the system already calculates.
+
+The full threshold rules are documented in the 
+[System Design](System-Design#data-flow) page.
+
 ### Trade-off
-Predictive models require sufficient training data to be reliable. For the initial version, the system will use threshold-based rules as a proxy for predictive modelling, with the intent to incorporate machine learning features as the dataset grows.
+Threshold-based rules are simpler and more predictable than machine learning 
+models, but they are also less flexible. A rule that works well for one region 
+or crop type might not be accurate for another. For this version of the system 
+we used fixed thresholds based on the dataset provided, with the intention of 
+moving towards more adaptive logic as more data becomes available. This is noted 
+as a future improvement in the 
+[project overview](Project-Overview#future-improvements).
+
+### Change After Testing
+The alert logic itself did not change after testing. However, how alerts are 
+presented to farmers did change significantly, as documented in the colour 
+indicator section above. The thresholds were already producing correct results 
+during testing, but participants could not always interpret what the alerts 
+meant, which is why the card redesign was needed.
+
+| Condition | Threshold | Alert Level |
+|---|---|---|
+| Pest count | 5 or more | Warning |
+| Pest count | 20 or more | Critical |
+| Temp 10-25°C + Humidity 90%+ + Leaf wetness 0.6+ | All three met | Disease Warning |
+| Temp 10-25°C + Humidity 95%+ + Leaf wetness 0.85+ | All three met | Disease Critical |
+
+---------
+## 1.12 Language Support (Afrikaans)
+
+### Decision
+We added Afrikaans as the only additional language option in the system, 
+accessible through a language toggle on the researcher dashboard and public 
+facing pages.
+
+### Rationale
+[Azibo](Personas#azibo-farmer) speaks Afrikaans and local languages only and 
+does not understand English well. This made language support a real accessibility 
+concern, not just a nice to have feature. We chose Afrikaans specifically because 
+it is one of the most widely spoken and well documented languages in South Africa, 
+which meant translation resources were more reliable and accurate compared to 
+other local languages.
+
+We are aware that South Africa has 11 official languages and that many farmers 
+may only speak indigenous local languages such as Zulu, Xhosa, or Sotho. 
+Ideally the system would support all of these. However, we made a deliberate 
+decision not to add languages that are less well documented in translation tools, 
+because an inaccurate translation of an alert or health status could be more 
+harmful than no translation at all. If a farmer misreads a critical alert because 
+the translation was wrong, that defeats the entire purpose of the feature.
+
+Afrikaans was the most practical and responsible starting point given these 
+constraints.
+
+### Trade-off
+Supporting only Afrikaans means a large portion of the farmers we designed for 
+may still not be able to use the system in their first language. This is a 
+limitation we acknowledge. The system still uses plain language and visual 
+indicators throughout to reduce reliance on English text, as documented in the 
+[plain language section](Design-Decisions#16-plain-language-and-visual-communication).
+
+### Future Improvement
+As noted in the [project overview](Project-Overview#future-improvements), 
+multi-language support is a planned future improvement. As more reliable 
+translation resources become available for South African indigenous languages, 
+the system could be extended to support them. A community-driven translation 
+approach, where fluent speakers contribute and verify translations, would be 
+one way to ensure accuracy without relying solely on automated tools.
+
+------------------
 
 # Wireframe & UX Testing
 ## 2.1 Wireframe Overview
