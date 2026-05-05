@@ -12,7 +12,7 @@ from UX testing.
 
 ---
 
-## 1.2 Role-Based Dashboard Separation
+## 1.1 Role-Based Dashboard Separation
 
 ### Decision
 We built two separate dashboard views, one for farmers and one for researchers. 
@@ -58,7 +58,7 @@ Full test results are in the [Testing](Testing#t2-view-dashboard) page.
 
 ---
 
-## 1.3 Colour-Coded Status Indicators
+## 1.2 Colour-Coded Status Indicators
 
 ### Decision
 We use a three-tier colour system across the dashboard green for healthy, yellow 
@@ -107,6 +107,48 @@ sure the combinations passed the minimum contrast ratio requirements.
 | Before | After |
 |--------|-------|
 | <img width="400" alt="farmer-dash-before" src="https://github.com/user-attachments/assets/f7fdeb75-f84c-4386-914b-0dcf0f3b4eea" /> | <img width="400" alt="farmer-dash-after-with-clear-colours" src="https://github.com/user-attachments/assets/51029721-f868-4df8-acaf-36b1e93ef6f9" /> |
+
+
+----
+
+
+## 1.3 Plain Language and Visual Communication
+
+### Decision
+All farmer-facing screens use plain-language descriptions and visual icons. 
+Raw sensor values are hidden behind simplified status labels in the farmer view.
+
+### Rationale
+[Azibo](Personas#azibo-farmer) speaks Afrikaans and local languages only and 
+does not understand English well. Even for [Enzokuhle](Personas#enzokuhle-farmer), 
+terms like "relative humidity percentage" or "leaf wetness index" are not 
+immediately useful when she needs to decide whether to act. The system translates 
+these into plain descriptions like "Disease risk detected" or "Pest activity 
+warning" so farmers can act without needing to understand the underlying data.
+
+This also links to our accessibility approach. Language and literacy are forms 
+of accessibility that are just as important as visual accessibility, and we kept 
+this in mind throughout the farmer dashboard design. This is documented further 
+in the [accessibility section](Design-Decisions#24-accessibility-considerations).
+
+### Trade-off
+Simplifying data means some detail is lost in the farmer view. This was a 
+deliberate choice. Farmers who want more context can ask through the blog, 
+and researchers have full access to the raw data through their own dashboard. 
+The two dashboards working together means no information is actually lost from 
+the system, it is just shown to the right people in the right format.
+
+### Change After Testing
+This decision was reinforced during testing. [P1](Testing#t2-view-dashboard) 
+struggled with the initial dashboard which showed numerical scores and technical 
+descriptions. After the card redesign described in the 
+[colour indicator section](Design-Decisions#13-colour-coded-status-indicators), 
+plain language descriptions like "Your maize field has high humidity right now. 
+This can cause disease to spread. Check your plants soon." replaced the technical 
+labels. No participant raised confusion about what the alerts meant after this 
+change was made.
+
+------
 
 
 ## 1.4 Sidebar Navigation Structure
@@ -196,7 +238,7 @@ reference the result in a post instead.
 
 ---
 
-## 1.7 ML Scanner with Confidence Score and Explanation
+## 1.6 ML Scanner with Confidence Score and Explanation
 
 ### Decision
 The ML scanner returns three things for every scan: a prediction, a confidence 
@@ -266,7 +308,7 @@ not a full data log
 
 ---------
 
-## 1.10 Export Button Placement and Visibility
+## 1.7 Export Button Placement and Visibility
 
 ### Decision
 We moved the export functionality from a button in the top right corner of the 
@@ -351,7 +393,7 @@ was expected.
 | <img width="350" alt="register-before" src="https://github.com/user-attachments/assets/50b75fab-366d-4fed-87f9-95443f75267b" /> | <img width="350" alt="register-after" src="https://github.com/user-attachments/assets/64ed566e-e567-455e-b082-aa22d4e219dc" /> |
 
 
-## 1.10 Alert Threshold Logic and Data Analysis
+## 1.9 Alert Threshold Logic and Data Analysis
 
 ### Decision
 Rather than showing farmers raw sensor values, the system applies predefined 
@@ -400,7 +442,7 @@ meant, which is why the card redesign was needed.
 | Temp 10-25°C + Humidity 95%+ + Leaf wetness 0.85+ | All three met | Disease Critical |
 
 ---------
-## 1.12 Language Support (Afrikaans)
+## 1.10 Language Support (Afrikaans)
 
 ### Decision
 We added Afrikaans as the only additional language option in the system, 
@@ -431,7 +473,7 @@ Supporting only Afrikaans means a large portion of the farmers we designed for
 may still not be able to use the system in their first language. This is a 
 limitation we acknowledge. The system still uses plain language and visual 
 indicators throughout to reduce reliance on English text, as documented in the 
-[plain language section](Design-Decisions#16-plain-language-and-visual-communication).
+[Plain Language and Visual Communication](Design-Decisions#13-plain-language-and-visual-communication) section.
 
 ### Future Improvement
 As noted in the [project overview](Project-Overview#future-improvements), 
@@ -443,7 +485,7 @@ one way to ensure accuracy without relying solely on automated tools.
 
 ------------------
 
-## 1.12 User Flow
+## 1.11 User Flow
 
 Before we started building, we mapped out the main user journeys to make sure 
 the navigation made sense for each type of user. These flows were based directly 
@@ -465,7 +507,7 @@ researcher dashboard with filters and export ready to use.
 
 ---
 
-## 1.13 Role-Based Routing
+## 1.12 Role-Based Routing
 
 ### Decision
 When a user registers they select either Farmer or Researcher. This role is 
