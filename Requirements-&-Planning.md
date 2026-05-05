@@ -111,24 +111,31 @@ The Smart Pest Monitor system serves a range of direct and indirect stakeholders
 ### Small-Scale Farmers
 The primary users of the system. They are typically first-generation farmers with basic smartphone access and limited formal agricultural training. They need actionable, plain-language alerts and a mobile-friendly interface that works on low data. Their involvement shapes the entire farmer-facing dashboard design.
 
+
+
 ### Agricultural Researchers
 Secondary power users who require granular, cross-site data analysis capabilities. They are data-literate and need features such as date range filters, CSV export, and multi-location trend comparison. They are likely to be the group that validates sensor accuracy and publishes findings from the system.
+
+
 
 ### Community Members & Home Gardeners
 Users who contribute community observations through the blog feature. They benefit from accessible, plain-language status information and need a mobile-friendly blog submission interface. Their contributions create a distributed human-sensor layer complementing the hardware sensors.
 
+
+
 ### NGOs & Government Extension Services
 Indirect stakeholders who may use aggregated data from the platform to inform agricultural policy, extension advice, or early-warning communications. Not direct users of the application, but potential downstream consumers of research outputs generated from it.
+
+
 
 ### Development Team
 The student team responsible for designing, building, and maintaining the system. As a stakeholder group, the team must balance technical feasibility with user needs while meeting academic project requirements.
 
+
+
 ### Academic Supervisors / Lecturers
 Responsible for evaluating the project against the COMP2850 course criteria. They have high influence over the scope and quality standards of the deliverables, though they are not end users of the system itself.
- 
-# Personas 
-[personas](personas)
 
-## User/ Job stories 
-[User-Stories](User-Stories)
+---
 
+To see how these problems shaped our user research, see the [Personas](Personas) page. The job stories and feature priorities that followed are documented in [User Stories](User-Stories).
