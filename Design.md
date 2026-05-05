@@ -196,6 +196,76 @@ reference the result in a post instead.
 
 ---
 
+## 1.7 ML Scanner with Confidence Score and Explanation
+
+### Decision
+The ML scanner returns three things for every scan: a prediction, a confidence 
+score, and a short plain-language explanation.
+
+### Rationale
+[Enzokuhle's](Personas#enzokuhle-farmer) job story says: *"When I upload an image 
+and get an instant prediction, I want to understand the reasoning behind the result, 
+so I can take action quickly."* Without the confidence score and explanation, that 
+job story was not being met.
+
+The prediction tells the farmer what the model thinks is wrong with the crop, 
+for example "Early Blight detected" or "Healthy". The confidence score is a 
+percentage that shows how certain the model is about that prediction. For example, 
+a confidence of 91% means the model is fairly certain, while 45% would suggest 
+the result is less reliable and the farmer should scan again with a clearer image 
+or from a different angle. This gives farmers like [Enzokuhle](Personas#enzokuhle-farmer) 
+the context they need to decide whether to act immediately or wait and check again, 
+without needing a researcher to interpret the result for them.
+
+The confidence score also encourages farmers to upload multiple images over time. 
+If confidence increases across scans, that gives them more certainty that something 
+is actually wrong and action is needed, which supports better decision-making 
+without always relying on expert input.
+
+### Trade-off
+We used a hybrid ML model, Random Forest for maize and orchard crops and 
+MobileNetV2 for brassica crops. Random Forest is lighter and faster, which matters 
+for users like [Enzokuhle](Personas#enzokuhle-farmer) and 
+[Azibo](Personas#azibo-farmer) who may have slow connections. MobileNetV2 gives 
+better accuracy for brassica crops but is heavier to run. The full reasoning 
+behind this is in the [System Design](System-Design#machine-learning-approach) page.
+
+### Change After Testing
+Initially the scanner only returned a bare prediction label, for example 
+"disease detected", with no additional context. We realised during development 
+that this was not useful enough for farmers who needed to decide whether to act 
+or wait. A label alone gave them no way to judge how reliable the result was.
+
+We then added the confidence score and a short plain-language explanation to 
+every scan result. Although the UX testing tasks did not specifically target the 
+confidence score, we observed during testing that participants found the scanner 
+straightforward to use and no participant raised confusion about the results. 
+[P1](Testing#t3-use-ml-scanner), [P3](Testing#t3-use-ml-scanner), and 
+[P4](Testing#t3-use-ml-scanner) all completed the scanner task successfully and 
+rated it 5 out of 5, which gave us confidence that adding the explanation and 
+score made the results clear enough for non-technical farmers to understand 
+and act on.
+
+### Recent Scan History
+
+We also added a recent scan history section to the scanner page, which displays 
+the last 5 scans a farmer has submitted. This was added so that farmers like 
+[Enzokuhle](Personas#enzokuhle-farmer) can compare results over time without 
+having to remember previous outcomes. For example, if a farmer scans the same 
+crop three times over a week and the confidence score for a disease prediction 
+keeps increasing, that is a strong signal that the issue is getting worse and 
+action is needed.
+
+We limited it to 5 scans to keep the page simple and uncluttered, which was 
+important for users like [Azibo](Personas#azibo-farmer) who can find too much 
+information on one page overwhelming. Showing the full scan history would have 
+added unnecessary complexity for a farmer who just needs a quick comparison, 
+not a full data log
+
+<img width="640" height="341.5" alt="scanner-page" src="https://github.com/user-attachments/assets/fb0a81bc-a58d-493e-9931-e601e7fc8056" />
+
+
+
 ## 1.7 Data Analysis Approach
 ### Decision
 The system captures temperature, soil quality, humidity, and wetness sensor data. The data model supports inferential statistics, specifically cross-category comparison on time ranges to detect when high temperature conditions correlate with increased soil pest activity and trigger farmer alerts.
