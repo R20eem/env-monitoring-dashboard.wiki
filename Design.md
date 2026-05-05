@@ -58,21 +58,91 @@ Full test results are in the [Testing](Testing#t2-view-dashboard) page.
 
 ---
 
-## 1.3 Use of Color-Coded Status Indicators
+## 1.3 Colour-Coded Status Indicators
+
 ### Decision
-Status across the dashboard is communicated through a three-tier color system: green (normal), amber/yellow (warning), and red (critical).
+We use a three-tier colour system across the dashboard — green for healthy, yellow 
+for warning, and red for critical. Every colour indicator also has a text label 
+next to it.
+
 ### Rationale
-Users like Thabo and Zanele are not expected to interpret numerical sensor values. A color-coded indicator allows them to assess crop risk at a glance, reducing the cognitive load and time-to-action for early pest intervention.
+Neither [Azibo](Personas#azibo-farmer) nor [Enzokuhle](Personas#enzokuhle-farmer) 
+should have to read through numbers or technical values to know if something is 
+wrong. A colour indicator lets them check the situation at a glance, which matters 
+especially for Enzokuhle who is often checking between other tasks, and for Azibo 
+who does not have the technical background to interpret raw data.
+
+We also thought about the environment these farmers are actually using the app in. 
+Enzokuhle and Azibo are likely standing in a field in direct sunlight, where screen 
+glare makes anything low-contrast very hard to read. This is why we used bold, 
+high-contrast colours and large text for all status indicators — so the dashboard 
+is readable outdoors, not just on a desk.
+
 ### Trade-off
-Color alone is not accessible for users with color vision deficiency. To address this, the design incorporates text labels and iconography alongside color indicators.
+Colour alone does not work for everyone. A user with colour vision deficiency would 
+not be able to rely on green vs red without the text labels. We were aware of this 
+from early on, which is why text labels were always part of the plan, not something 
+added later as an afterthought.
+
+### Change After Testing
+This came up directly in testing. [P1](Testing#t2-view-dashboard) looked at the 
+dashboard and said *"it's red so I guess it's bad, right?"* but they had to scroll 
+down the dashboard to find other visuals before they could work out what the 
+status actually meant. The original design showed a numerical score (74/100) 
+with a plain "Attention" label and technical descriptions like "Leaf wetness 
+sustained 3+ days", which was not immediately clear to a non-technical farmer. 
+[P6](Testing#participants) has colour vision deficiency and also flagged that 
+status needed to be more distinct.
+
+Based on this feedback we redesigned the cards to show plain-language status 
+badges ("Needs Attention", "Act Now"), crop icons, simple explanations of what 
+is happening, and a direct "What to do" instruction, so farmers know exactly 
+what action to take without having to interpret the data themselves. We also 
+checked our colour contrast against 
+[WCAG AA standards](https://www.w3.org/WAI/standards-guidelines/wcag/) to make 
+sure the combinations passed the minimum contrast ratio requirements.
+
+**Before — colour indicators only, no text labels:**  &nbsp;&nbsp;&nbsp;&nbsp; **After — text labels added following P1 and P6 feedback:**
+
+| Before | After |
+|--------|-------|
+| <img width="400" alt="farmer-dash-before" src="https://github.com/user-attachments/assets/f7fdeb75-f84c-4386-914b-0dcf0f3b4eea" /> | <img width="400" alt="farmer-dash-after-with-clear-colours" src="https://github.com/user-attachments/assets/51029721-f868-4df8-acaf-36b1e93ef6f9" /> |
+
 
 ## 1.4 Sidebar Navigation Structure
+
 ### Decision
-A persistent left-side navigation bar with links to Dashboard, Blog, and Profile was implemented as the primary navigation model, consistent with the about.html reference standard used across the site.
+A persistent left-side navigation bar with links to Dashboard, Scanner, Blog, 
+and Profile was implemented for larger screens. On mobile, the navigation moves 
+to the bottom of the screen.
+
 ### Rationale
-A consistent sidebar layout across all pages reduces the learning curve for users who are not frequent app users. It also ensures navigation is always visible and accessible, which is particularly important on mobile.
+This decision was directly shaped by our personas. [Azibo](Personas#azibo-farmer) 
+does not use technology regularly and does not trust it easily, if the navigation 
+changed between pages or felt unpredictable, that would likely confuse him and 
+make the system feel unreliable. Keeping navigation always visible and in the same 
+place means he never has to think about how to get around.
+
+For [Enzokuhle](Personas#enzokuhle-farmer), speed matters. She needs to be able 
+to open the app, go straight to the scanner, upload an image, and get a result 
+as quickly as possible. Having the scanner always one tap away in the navigation 
+bar, whether she is on desktop or mobile, reduces the time spent navigating and 
+gets her to the information she needs faster.
+
+The bottom navigation bar on mobile was chosen specifically because farmers are 
+likely using the app one-handed in the field. A bottom bar is much easier to 
+reach with a thumb than a sidebar, which would require stretching across the screen.
+
+We also noticed that most popular social media apps that are widely used on mobile like Instagram and TikTok use a bottom navigation bar. If farmers like 
+[Azibo](Personas#azibo-farmer) and [Enzokuhle](Personas#enzokuhle-farmer) already 
+use apps like these, a bottom nav bar would feel familiar and natural to them 
+without any learning curve. We felt that if it works for apps used by billions 
+of people on mobile, it was likely a good pattern to follow for our use case too.
+
 ### Trade-off
-On small mobile screens, a persistent sidebar can take up valuable content space. This was addressed by ensuring the layout is responsive and collapses appropriately on smaller viewports.
+Maintaining two navigation layouts sidebar for desktop and bottom bar for mobile added some extra development effort. However, a sidebar on mobile would have taken up too much screen space and been awkward to use in the field, so the 
+trade-off was worth it for the improved usability on the devices our farmers 
+are most likely to be using.
 
 ## 1.5 Blog Feature for Community Observations
 ### Decision
