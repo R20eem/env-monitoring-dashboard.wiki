@@ -144,21 +144,57 @@ Maintaining two navigation layouts sidebar for desktop and bottom bar for mobile
 trade-off was worth it for the improved usability on the devices our farmers 
 are most likely to be using.
 
-## 1.5 Blog Feature for Community Observations
-### Decision
-A community blog was included as a core feature, allowing users to post text observations and photos of pest activity.
-### Rationale
-Community members like Zanele provide a valuable distributed observation layer. Pest sightings reported through the blog complement sensor data and help researchers identify outbreaks in areas without full sensor coverage. Acknowledging community contributions also increases user engagement and trust.
-### Trade-off
-User-generated content introduces moderation challenges. For the scope of this project, moderation is handled at a basic level, with the expectation that more robust controls would be added in a production version.
+### Change After Testing
+Although the navigation bar was not a core focus of our UX testing and no task 
+was designed specifically to evaluate it, we observed during sessions that 
+participants moved between pages smoothly and did not face any issues finding 
+where they needed to go. No participant raised any concerns about navigation 
+during any of the tasks, which gave us confidence that the layout was working 
+as intended.
 
-## 1.6 Image and Icon-Based Communication
+----
+
+
+
+## 1.5 Community Blog with Role Filter
+
 ### Decision
-The solution incorporates the use of images and visual icons rather than relying solely on text, particularly for status communication and blog posts.
+We built a community blog where farmers and researchers can post, comment, and 
+like each other's content. We also added a filter so users can choose to see only 
+farmer posts or only researcher posts.
+
 ### Rationale
-As noted in the solutions ideation phase, a significant portion of the target user base in South Africa may not be fluent in English or may have limited reading ability. Visual communication is more universally accessible and reduces reliance on language proficiency.
+[Enzokuhle](Personas#enzokuhle-farmer) has no affordable access to agricultural 
+experts. Right now she relies on guessing or her mother's advice when something 
+goes wrong. The blog creates a space where researchers like 
+[Dr. Emily Carter](Personas#dr-emily-carter-researcher) can respond to farmer 
+posts directly with proper evidence-based advice. Dr. Carter's job story 
+*"When I see a farmer's post, I want to respond with research-based advice, so 
+I can support real-world farming decisions"* was the main reason this feature 
+was prioritised.
+
+The filter came from [Enzokuhle's](Personas#enzokuhle-farmer) job story: 
+*"When I browse the blog, I want to filter between farmer and researcher posts, 
+so I can focus on the information I trust most."* Not every farmer wants to read 
+general community posts, some specifically want expert-backed advice, and the 
+filter gives them that option without removing anything from other users.
+
 ### Trade-off
-Icons must be carefully chosen and tested with users to ensure they are culturally appropriate and universally understood. Misinterpreted icons can cause more confusion than plain text.
+User generated content is hard to moderate. For this version of the system, 
+only authenticated users can post, which provides a basic level of control. 
+A production version would need a more robust moderation system, which we noted 
+as a future improvement in the [project overview](Project-Overview#future-improvements).
+
+### Change After Testing
+[P4](Testing#t4-community-interaction) suggested adding image uploads to posts 
+so farmers could share photos of crop issues directly in the blog. We did not 
+implement this in the current version due to time, but the scanner's confidence 
+score and explanation partially addresses this, farmers can run a scan and 
+reference the result in a post instead.
+
+<img width="640" height="319" alt="blog-page" src="https://github.com/user-attachments/assets/65c4b50c-0856-4cd3-b510-b7d8334479d6" />
+
+---
 
 ## 1.7 Data Analysis Approach
 ### Decision
