@@ -2,18 +2,61 @@
 <img width="922" height="972" alt="image" src="https://github.com/user-attachments/assets/b51dd573-9442-4a7f-8ddf-bde9f22313aa" />
 
 
-#  Design Decisions
+# Design Decisions
 
 ## 1.1 Overview
-This section documents the key design decisions made during the development of the Smart Pest Monitor interface, including the rationale behind them and the trade-offs considered.
+This section documents the key design decisions made during the development of the 
+Eco Leaf interface. Each decision is linked to a specific user need identified 
+through our personas and job stories, and where relevant, updated based on findings 
+from UX testing.
+
+---
 
 ## 1.2 Role-Based Dashboard Separation
+
 ### Decision
-Two distinct dashboard views were designed: one for farmers and one for researchers. Role is selected at sign-in and determines which dashboard the user is shown.
+We built two separate dashboard views, one for farmers and one for researchers. 
+When a user registers they select their role, and that determines which dashboard 
+they see when they log in.
+
 ### Rationale
-The farmer persona (Thabo) and the researcher persona (Dr. Naledi) have fundamentally different needs. A single unified dashboard would either overwhelm farmers with complexity or deprive researchers of the data depth they require. Separation allows each view to be optimised for its user type.
+This came directly from our personas. [Enzokuhle](Personas#enzokuhle-farmer) and 
+[Azibo](Personas#azibo-farmer) both need quick, simple crop health updates, but 
+for different reasons. Enzokuhle studied Agricultural Science at university so she 
+is not completely unfamiliar with data, but her main constraint is time as she is a 
+full-time teacher, and she needs answers fast, without analysing graphs. Azibo on 
+the other hand has very low digital literacy and finds technology difficult to trust, 
+so even basic charts can feel overwhelming for him. Neither of them needs the level 
+of detail that researchers require, but Enzokuhle sits somewhere in the middle,
+she can handle slightly more information than Azibo, but not the full researcher view.
+
+[Dr. Emily Carter](Personas#dr-emily-carter-researcher) and 
+[Dr. Wei Chen](Personas#dr-wei-chen-researcher) need filters, trend data, and CSV 
+export to support their research. One dashboard could not serve all of these users 
+without making it worse for at least one of them, so we built two separate views.
+
 ### Trade-off
-Maintaining two dashboard views increases development and maintenance effort. However, this cost is justified by the significant improvement in usability for both primary user groups.
+Maintaining two dashboards did add extra development effort, bug fixes sometimes had to be applied to both views separately. That said, merging them into one would have meant either exposing farmers to filters and data tables they do not need, or removing the CSV export and trend analysis that researchers depend on. Neither was an acceptable trade-off given the needs of our user groups.
+
+### Change After Testing
+Initially the farmer dashboard had one single view. During Phase 1 UX testing, 
+[P1](Testing#t2-view-dashboard) and [P4](Testing#t2-view-dashboard) both struggled 
+with the graphs and data in that view — P1 rated it 2 out of 5 and said 
+*"not sure what that means"*, and P4 spent over a minute on the page before 
+finding the health indicators. One view was clearly not working for all farmers.
+
+So we split it into two:
+
+- **Quick View** — clean, simple, just colour indicators and short alerts. 
+  Built with [Azibo](Personas#azibo-farmer) in mind. The goal is to answer 
+  "are my crops okay?" in a few seconds.
+- **Detailed View** — still simple, but includes some trend data and more context 
+  for farmers like [Enzokuhle](Personas#enzokuhle-farmer) who have some 
+  agricultural background and want a bit more before making a decision.
+
+Full test results are in the [Testing](Testing#t2-view-dashboard) page.
+
+---
 
 ## 1.3 Use of Color-Coded Status Indicators
 ### Decision
