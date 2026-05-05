@@ -443,9 +443,60 @@ one way to ensure accuracy without relying solely on automated tools.
 
 ------------------
 
+## 1.12 User Flow
+
+Before we started building, we mapped out the main user journeys to make sure 
+the navigation made sense for each type of user. These flows were based directly 
+on our [personas](Personas) and [job stories](User-Stories).
+
+- **New user**: Landing page → Register → Select role → Role-based dashboard
+- **Returning farmer**: Login → Farmer dashboard → Scanner, Blog, or Profile
+- **Returning researcher**: Login → Researcher dashboard → Blog, Profile, or About
+- **Public user (no account)** : Landing page → View public dashboard status only
+
+[Omphile](Personas#omphile-public-user) sits in the last category. She does not 
+need to register and should be able to get the information she needs from the 
+public dashboard without any extra steps. The other flows were designed around 
+minimising the number of steps between login and the information each user 
+actually needs. For [Enzokuhle](Personas#enzokuhle-farmer) that means getting 
+to the farmer dashboard or scanner as fast as possible, and for 
+[Dr. Wei Chen](Personas#dr-wei-chen-researcher) that means reaching the 
+researcher dashboard with filters and export ready to use.
+
+---
+
+## 1.13 Role-Based Routing
+
+### Decision
+When a user registers they select either Farmer or Researcher. This role is 
+stored and used every time they log in to route them to the correct dashboard 
+automatically.
+
+### Rationale
+Without role-based routing, every user would land on the same page after login 
+and would have to navigate manually to find their dashboard. For 
+[Azibo](Personas#azibo-farmer) who is not confident with technology, having 
+to figure out where to go after logging in adds unnecessary friction. For 
+[Dr. Emily Carter](Personas#dr-emily-carter-researcher) who is time-poor due 
+to her research workload, landing directly on her dashboard with data already 
+loaded is much more efficient than navigating there manually every time.
+
+Role-based routing also prevents farmers from accidentally landing on the 
+researcher dashboard, which would show them data tables and filters they do 
+not need and would likely confuse them.
+
+### Trade-off
+The role is set at registration and cannot currently be changed without creating 
+a new account. This is a minor limitation, but for the scope of this project it 
+was not a priority since farmers and researchers are distinct user groups with 
+no overlap in our personas. A future version could allow role switching or 
+multiple roles per account if needed.
 # Wireframe & UX Testing
 ## 2.1 Wireframe Overview
 The wireframes were hand-drawn to explore the core layout and user flows before committing to a high-fidelity implementation. They map out the primary screens of the Smart Pest Monitor application and the navigation between them.
+
+--------
+
 
 ## 2.2 Screens Designed
 
@@ -470,15 +521,6 @@ Displays the user's personal information and account details. Includes a Sign Ou
 ### About Us Page
 A text-based informational page providing context on the project and its mission. Accessible via sidebar navigation. Includes a Sign Out option.
 
-## 2.3 User Flow
-The primary user flows identified from the wireframe are:
-•	New user: Landing page → Sign In / Register → Role-based Dashboard or Blog
-•	Returning farmer: Sign In → Farmer Dashboard → Blog or Profile
-•	Returning researcher: Sign In → Researcher Dashboard → Blog, Profile, or About
-•	Community member: Sign In → Blog → Post observation or read posts
-
-## 2.4 Role-Based Routing
-A key design decision visible in the wireframes is that the sign-in form includes a role selector (Farmer or Researcher). This value is used to route authenticated users to the appropriate dashboard view. Farmers see a simplified status-focused dashboard; researchers see a data-dense dashboard with charts and filtering tabs.
 
 ## 2.5 UX Design Principles Applied
 •	Color-coded status indicators to make conditions immediately legible without text reading
