@@ -473,7 +473,7 @@ Supporting only Afrikaans means a large portion of the farmers we designed for
 may still not be able to use the system in their first language. This is a 
 limitation we acknowledge. The system still uses plain language and visual 
 indicators throughout to reduce reliance on English text, as documented in the 
-[Plain Language and Visual Communication](Design-Decisions#13-plain-language-and-visual-communication) section.
+[Plain Language and Visual Communication](Design#13-plain-language-and-visual-communication) section.
 
 ### Future Improvement
 As noted in the [project overview](Project-Overview#future-improvements), 
