@@ -269,13 +269,91 @@ The following tasks were created based on key job stories and tested using diffe
 5. Clarify input fields (e.g. site ID, connection date)  
 
 ---
-## what imporvmest we have implemented? with images before and after, what issue does it solve?
-1.
-2.
-3.
-4.
-5.
+
+## Improvements Implemented After Phase 1 Testing
+
+The following improvements were made directly in response to findings from 
+Phase 1 UX testing. Each one is linked to a specific finding in the findings 
+table above and documented in more detail on the 
+[Design Decisions](Design-Decisions) page.
+
 ---
+
+### 1. Dashboard Card Redesign
+**Finding addressed:** Dashboard meaning unclear (Priority 5) + Colour clarity issue (Priority 5)
+**Participants affected:** [P1](Testing#participants), [P6](Testing#participants)
+
+The original dashboard showed numerical scores (e.g. 74/100) with plain "Attention" 
+labels and technical descriptions. [P1](Testing#participants) had to scroll down 
+the page to find other visuals before understanding what the status meant, and 
+[P6](Testing#participants) flagged that colours needed to be more distinct.
+
+We redesigned the cards to show plain-language status badges ("Needs Attention", 
+"Act Now"), crop icons, simple explanations, and a direct "What to do" instruction. 
+Text labels were added alongside all colour indicators so the meaning is never 
+conveyed by colour alone.
+
+| Before | After |
+|---|---|
+| <img width="400" alt="farmer-dash-before" src="https://github.com/user-attachments/assets/f7fdeb75-f84c-4386-914b-0dcf0f3b4eea" /> | <img width="400" alt="farmer-dash-after" src="https://github.com/user-attachments/assets/51029721-f868-4df8-acaf-36b1e93ef6f9" /> |
+
+Full rationale in [Design Decisions — Colour-Coded Status Indicators](Design-Decisions#12-colour-coded-status-indicators).
+
+---
+
+### 2. Password Visibility Toggle and Connection Date Clarification
+**Finding addressed:** Password visibility issue (Priority 6) + Connection date unclear (Priority 3)
+**Participants affected:** [P1](Testing#participants), [P4](Testing#participants), [P5](Testing#participants)
+
+[P1](Testing#participants) and [P4](Testing#participants) both struggled to 
+complete the login task because they could not see what they were typing in the 
+password field. [P5](Testing#participants) entered their birth date instead of 
+their organisation access expiry date because the field label was not clear enough.
+
+We added a show/hide toggle to the password field on both login and registration 
+pages, and added helper text below the connection date field reading 
+"Access expiry date, must be a future date".
+
+| Login Before | Login After |
+|---|---|
+| <img width="350" alt="farmer-login-before" src="https://github.com/user-attachments/assets/52034c42-6699-4e88-b3b3-af28824b769b" /> | <img width="350" alt="farmer-login-after" src="https://github.com/user-attachments/assets/2da5b143-9b51-404a-8f50-cccc155cdbaa" /> |
+
+| Register Before | Register After |
+|---|---|
+| <img width="350" alt="register-before" src="https://github.com/user-attachments/assets/50b75fab-366d-4fed-87f9-95443f75267b" /> | <img width="350" alt="register-after" src="https://github.com/user-attachments/assets/64ed566e-e567-455e-b082-aa22d4e219dc" /> |
+
+Full rationale in [Design Decisions — Password Visibility Toggle](Design-Decisions#19-password-visibility-toggle-and-input-field-clarity).
+
+---
+
+### 3. Export Button Moved to Data Tables Page
+**Finding addressed:** Export button not visible (Priority 4)
+**Participants affected:** [P2](Testing#participants)
+
+[P2](Testing#participants) spent 27 seconds searching for the export button 
+and rated the task 3 out of 5, saying "the button should be more obvious." 
+The button was previously positioned in the top right corner of the overview 
+page alongside other navigation buttons, making it easy to miss.
+
+We moved the export feature to the top of the Data Tables page and gave it a 
+dedicated bar with site filters, status filters, and date range pickers alongside 
+a clearly labelled green "Download CSV" button.
+
+| Before | After |
+|---|---|
+| <img width="400" alt="before-export-overview" src="https://github.com/user-attachments/assets/6ccf7a81-0ab3-44e7-adb1-77b903a05eaa" /> | <img width="400" alt="after-export-overview" src="https://github.com/user-attachments/assets/0c4a9e34-b99d-416f-b089-e152ec6f8922" /> |
+
+| Data Tables Before | Data Tables After |
+|---|---|
+| <img width="400" alt="before-export-data-tables" src="https://github.com/user-attachments/assets/25beb92b-6125-493b-b8e9-6dab1fc19594" /> | <img width="400" alt="after-export-data-tables" src="https://github.com/user-attachments/assets/4a0b1313-015f-4c0f-ba9f-afd22d40a51a" /> |
+
+Full rationale in [Design Decisions — Export Button Placement](Design-Decisions#110-export-button-placement-and-visibility).
+
+
+
+---
+
+
 ## UX Testing Matrix **PHASE 2, Post-improvments**
 
 ### T1: Register & Login
