@@ -2,6 +2,7 @@
 - [[Home]]
 - [[Requirements & Planning]]
     - [[Personas]]
+    - [[User Stories]]
 - [[Design]]
 - [[System Design]]
 - [[Implementation]]
