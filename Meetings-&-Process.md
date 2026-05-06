@@ -36,7 +36,6 @@ Introduce team members, understand the project, and decided how we can divide th
 ### Meeting Objective
 Review project progress and consider alternative approaches  
 
-
 ### Key Decisions
 - Identified that the environmental monitoring system may be complex to implement after the workshop  
 - Considered switching to a flight booking system  
@@ -66,7 +65,6 @@ Improvements:
 - Confirm project direction before proceeding with development  
 
 
-
 ## Week 3 – System Planning & Task Allocation
 ### Meeting Details
 **Date:** 03 March 2026  
@@ -74,11 +72,12 @@ Improvements:
 **Attendees:** Maryam, Reem, Tenyi, Quintin  
 **Minutes Recorded By:** Maryam
 
-
 ### Meeting Objective 
 Plan system structure, decide on system design (dashboard, pages, users), define features, and assign tasks  
 
 ### Key Decisions
+- Decided to continue with the Environmental Monitoring Dashboard rather than switching to a flight booking system.
+- Switched main language from Kotlin to Python since we all know it better, and FastAPI made backend development quicker
 - Dashboard will be the main page of the system  
 - System will support multiple user roles (farmers, researchers, community)  
 - Dashboard will be simple for farmers and more detailed for researchers  
@@ -88,7 +87,6 @@ Plan system structure, decide on system design (dashboard, pages, users), define
 - Green/white colour scheme selected  
 
 #### Action Items
-
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
 | Sign Up Editing | Reem | [#17](https://github.com/R20eem/env-monitoring-dashboard/issues/17) | 18 March 2026 |  
@@ -100,11 +98,10 @@ Plan system structure, decide on system design (dashboard, pages, users), define
 
 
 ### Progress Update
-- Decided to continue with the Environmental Monitoring Dashboard instead of switching to a flight booking system after the last meeting.
 - System structure and features clearly defined  
 - Tasks assigned to all team members  
 - Frontend development started  
-- Dashboard implementation delayed due to lack of data  
+- Dashboard implementation delayed due to lack of data
 
 ### Retrospective
 
