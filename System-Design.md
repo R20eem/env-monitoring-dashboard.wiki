@@ -174,6 +174,11 @@ The confidence score also encourages users to upload multiple images over time. 
 
 ### Class Diagram
 
+
+The following diagram shows the main classes in the system and how they relate 
+to each other. Unlike the ER diagram which focuses on database tables, this 
+diagram reflects the Python model classes used in the backend.
+
 ```mermaid
 classDiagram
 
@@ -273,10 +278,14 @@ Researcher "1" --> "many" Post : authors
 ```
 
 ----
-
 ## Data Structure
 
-The system data is organised based on the different features in the project, so everything is easier to manage.
+Each part of the data structure was designed around the needs of a specific
+user group. Farmer and scanner data support [Enzokuhle](Personas#enzokuhle-farmer)
+and [Azibo](Personas#azibo-farmer), researcher and alert data support
+[Dr. Emily Carter](Personas#dr-emily-carter-researcher) and
+[Dr. Wei Chen](Personas#dr-wei-chen-researcher), and community data supports
+the blog used by both groups. The system data is organised based on the different features in the project.
 
 ### User Data
 User data is split into two tables:
