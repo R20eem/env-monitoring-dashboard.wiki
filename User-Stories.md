@@ -234,7 +234,7 @@ key changes and the reasoning behind them.
 
 ### Sprint 1: Initial Requirements (COIL Phase, Weeks 1-2)
 
-During the COIL workshops with () in South Africa
+During the COIL workshops with University of Fort students in South Africa
 our initial job stories were broad and focused on data display rather than user
 action. The farmer dashboard job story was originally written as:
 
