@@ -12,9 +12,6 @@ This structure makes the system easier to manage, as each part has a clear role.
 
 ## Data Flow 
 
-What happens to the data step by step?
-What happens when new data arrives?
-How does dashboard get updated
 ### Sensor data flow
 
 When new sensor data is loaded into the system from the dataset, it is first validated to make sure the values are realistic. For example:
@@ -165,9 +162,9 @@ Posts, comments, and likes are linked to users using both an ID and a role. This
 
 We kept farmers and researchers separate because they have different data and requirements. For example, researchers have organisation codes and connection dates, while farmers have experience and location. Combining them into one table would make the system harder to manage. Because of this, these relationships are handled in the backend rather than through direct foreign keys.
 
-One field that may not be obvious is the researcher connection end date. We added this because our researcher personas (e.g. Dr. Emily Carter and Dr. Wei Chen) are linked to organisations. In real-world scenarios, access often depends on being part of an organisation, so if a researcher leaves, their access should expire.
+One field that may not be obvious is the researcher connection end date. We added this because our researcher personas (e.g.[Dr. Emily Carter](Personas#dr-emily-carter-researcher) & [Dr. Wei Chen](Personas#dr-wei-chen-researcher)) are linked to organisations. In real-world scenarios, access often depends on being part of an organisation, so if a researcher leaves, their access should expire.
 
-Scan results also include a confidence value and a reason, which helps users understand the prediction instead of just seeing a label. This was important because we wanted farmers like Enzokuhle and Azibo to be part of the decision-making process, not just rely on the system or researchers. The dashboard plays a key role in this, as it shows current conditions, alerts, and scan results in a simple way. Farmers can use this information directly to decide whether to take action, such as checking crops, applying treatment, or monitoring a risk.
+Scan results also include a confidence value and a reason, which helps users understand the prediction instead of just seeing a label. This was important because we wanted farmers like [Enzokuhle](Personas#enzokuhle-farmer) and [Azibo](Personas#azibo-farmer) to be part of the decision-making process, not just rely on the system or researchers. The dashboard plays a key role in this, as it shows current conditions, alerts, and scan results in a simple way. Farmers can use this information directly to decide whether to take action, such as checking crops, applying treatment, or monitoring a risk.
 
 Since they often need to act quickly, showing confidence levels, clear status indicators, and short explanations helps them understand the situation at a glance and make decisions without always waiting for a researcher to respond.
 
@@ -225,7 +222,7 @@ The existing structure was already suitable for supporting features such as dash
 
 The main change made was to the scanner results after developing the frontend. A confidence score and short explanation were added to each prediction to improve how results are presented to users.
 
-This change was influenced by personas such as Azibo, who requires quick and simple information when making decisions in the field.
+This change was influenced by personas such as [Azibo](Personas#azibo-farmer), who requires quick and simple information when making decisions in the field.
 
 By including a confidence value and explanation, the system allows farmers to understand the result more easily without needing detailed technical knowledge, supporting faster and more practical decision-making.
 
@@ -236,7 +233,7 @@ This demonstrates how design decisions were continuously refined based on testin
 
 We used a hybrid approach to balance performance and practicality. During testing, Random Forest did not perform well with brassica crops, especially for more complex patterns like disease detection, so we used MobileNetV2 for those cases.
 
-Since farmers like Enzokuhle and Azibo may have unstable or limited internet connection, the system needs to be fast and reliable. Random Forest was kept for maize and orchard crops because it is lightweight and quick to run, while MobileNetV2 is used only where higher accuracy is needed.
+Since farmers like [Enzokuhle](Personas#enzokuhle-farmer) and [Azibo](Personas#azibo-farmer) may have unstable or limited internet connection, the system needs to be fast and reliable. Random Forest was kept for maize and orchard crops because it is lightweight and quick to run, while MobileNetV2 is used only where higher accuracy is needed.
 
 This is why a hybrid model was used, combining both speed and accuracy based on the crop type and user needs.
 
