@@ -14,7 +14,7 @@ Simultaneously, agricultural researchers lack access to distributed, real-time s
 
 How might we design a smart pest and crop disease monitoring system that provides early, plain-language alerts for small-scale farmers in South Africa, particularly those with low digital literacy and unreliable internet access, while simultaneously giving agricultural researchers a structured, exportable dataset for cross-site analysis?
 
-This framing emerged directly from our [personas](personas). [Enzokuhle](Personas#enzokuhle-farmer) and [Azibo](Personas#azibo-farmer) represent the farmer side: both need speed and simplicity, but for different reasons. Enzokuhle is short on time and needs fast answers between teaching shifts. Azibo has low digital literacy and struggles with English language tools. On the researcher side, Dr. Emily Carter needs to connect NASA environmental data with real field conditions, and Dr. Wei Chen needs exportable, structured data from South African farms specifically. These four personas shape every design decision in the system.
+This framing emerged directly from our [personas](personas). [Enzokuhle](Personas#enzokuhle-farmer) and [Azibo](Personas#azibo-farmer) represent the farmer side: both need speed and simplicity, but for different reasons. Enzokuhle is short on time and needs fast answers between teaching shifts. [Azibo](Personas#azibo-farmer) has low digital literacy and struggles with English language tools. On the researcher side, [Dr. Emily Carter](Personas#dr-emily-carter-researcher) needs to connect NASA environmental data with real field conditions, and [Dr. Wei Chen](Personas#dr-wei-chen-researcher) needs exportable, structured data from South African farms specifically. These four personas shape every design decision in the system.
 
 ---
 
@@ -22,7 +22,7 @@ This framing emerged directly from our [personas](personas). [Enzokuhle](Persona
 
 #### 1.4.1 Pest damage is often identified too late
 
-Small-scale farmers have no reliable way to detect crop issues early enough to act. [[Enzokuhle|Personas#enzokuhle-farmer]] currently relies on guessing or informal advice — by the time visible damage appears, the opportunity for early intervention has already passed.
+Small-scale farmers have no reliable way to detect crop issues early enough to act. [Enzokuhle](Personas#enzokuhle-farmer) currently relies on guessing or informal advice by the time visible damage appears, the opportunity for early intervention has already passed.
 
 This made early alert detection a core requirement from the start, which is why the dashboard prioritises clear, immediate health status over detailed data.
 
@@ -32,7 +32,7 @@ This made early alert detection a core requirement from the start, which is why 
 
 #### 1.4.2 Existing tools are too complex
 
-Most available agricultural apps assume a level of digital literacy that many farmers do not have. [[Azibo|Personas#azibo-farmer]] finds technology difficult to trust and would struggle with dashboards built around graphs or technical terminology.
+Most available agricultural apps assume a level of digital literacy that many farmers do not have. [Azibo](Personas#azibo-farmer) finds technology difficult to trust and would struggle with dashboards built around graphs or technical terminology.
 
 This directly shaped our decision to use colour-coded status indicators (green / yellow / red) and plain-language alerts rather than displaying raw sensor values.
 
@@ -41,7 +41,7 @@ This directly shaped our decision to use colour-coded status indicators (green /
 
 #### 1.4.3 Internet connectivity is unreliable in rural South Africa
 
-Both [[Enzokuhle|Personas#enzokuhle-farmer]] and [[Azibo|Personas#azibo-farmer]] experience slow or unstable internet connections, and Enzokuhle relies on a mobile device only.
+Both [Enzokuhle](Personas#enzokuhle-farmer) and [Azibo](Personas#azibo-farmer) experience slow or unstable internet connections, and Enzokuhle relies on a mobile device only.
 
 This influenced the use of a lightweight backend (FastAPI + SQLite) and the decision to preprocess alerts server-side. As a result, the dashboard retrieves already processed data rather than performing heavy calculations at runtime.
 
@@ -50,9 +50,9 @@ This influenced the use of a lightweight backend (FastAPI + SQLite) and the deci
 
 #### 1.4.4 Professional agricultural advice is expensive and hard to access
 
-Farmers like [[Enzokuhle|Personas#enzokuhle-farmer]] cannot afford regular consultations with agricultural experts.
+Farmers like [Enzokuhle](Personas#enzokuhle-farmer) cannot afford regular consultations with agricultural experts.
 
-This is why the community blog was prioritised as a core feature — it creates a direct channel for researchers like [[Dr. Emily Carter|Personas#dr-emily-carter-researcher]] to respond to farmer posts with evidence-based advice.
+This is why the community blog was prioritised as a core feature — it creates a direct channel for researchers like [Dr. Emily Carter](Personas#dr-emily-carter-researcher) to respond to farmer posts with evidence-based advice.
 
 
 ---
@@ -60,7 +60,7 @@ This is why the community blog was prioritised as a core feature — it creates 
 
 #### 1.4.5 Research-grade data from South African farms is difficult to access
 
-[[Dr. Wei Chen|Personas#dr-wei-chen-researcher]] struggles to find consistent, real-world data from the region, as it is often scattered across local records and difficult to compare across sites.
+[Dr. Wei Chen](Personas#dr-wei-chen-researcher) struggles to find consistent, real-world data from the region, as it is often scattered across local records and difficult to compare across sites.
 
 The researcher dashboard and CSV export feature were built to address this, providing structured, downloadable data from multiple monitored sites.
 
@@ -70,7 +70,7 @@ The researcher dashboard and CSV export feature were built to address this, prov
 
 #### 1.4.6 Public users need accessible information without registration
 
-[[Omphile|Personas#omphile-public-user]] requires high-level crop condition data to make sourcing decisions but has no reason to register on the platform.
+[Omphile](Personas#omphile-public-user) requires high-level crop condition data to make sourcing decisions but has no reason to register on the platform.
 
 This informed the decision to make key dashboard status information publicly accessible without requiring login.
 
