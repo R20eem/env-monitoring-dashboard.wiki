@@ -215,7 +215,7 @@ Finalise system structure, define features for each user type, and prepare for t
 - Break down complex features earlier  
 - Plan frontend–backend integration more clearly  
 
-Note: Task allocation for the Easter break was completed after this meeting and is documented in the Task Allocation page.
+Note: Task allocation for the Easter break was completed after this meeting and is documented in the [Task Allocation](Task-Allocation) page.
 
 
 
