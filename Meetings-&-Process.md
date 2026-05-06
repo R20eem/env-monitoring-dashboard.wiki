@@ -200,7 +200,7 @@ Finalise system structure, define features for each user type, and prepare for t
 - Preparation for task allocation completed
 
 ### Retrospective
-*Following Week 4's improvements to begin backend development quickly and plan frontend–backend integration earlier, this week's meeting was used to finalise the system structure and prepare task allocation for the Easter break — giving the backend a clear plan to start from.*
+*Following Week 4's improvements to begin backend development quickly and plan frontend–backend integration earlier, this week's meeting was used to finalise the system structure and prepare task allocation for the Easter break.*
 
 **What went well:**
 - Clear system structure finalised  
