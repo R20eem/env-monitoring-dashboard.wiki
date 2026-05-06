@@ -122,6 +122,7 @@ Dashboard. With direction now clear, planning moved much faster this week.*
 - Continue frontend work while waiting for the data 
 
 
+
 ## Week 4  
 ### Meeting Details  
 **Date:** 17 Mar 2026  
@@ -137,10 +138,11 @@ Review current development progress and update task responsibilities
 - Confirmed that About Us and Blog pages are fully functional  
 - Assigned backend development for the dashboard to Quintin  
 
-### Action Items  
-| Task | Assigned To | Deadline |
-|------|------------|----------|
-| Develop backend for dashboard | Quintin | Next Meeting |
+
+### Action Items
+| Task | Assigned To | Linked Issue | Deadline |
+|------|------------|--------------|----------|
+| Develop backend for dashboard | Quintin | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 2026 |  
 
 ### Progress Update  
 - Login and registration pages completed  
@@ -150,7 +152,21 @@ Review current development progress and update task responsibilities
 
 ### Notes  
 - Strong frontend progress achieved  
-- Team now shifting focus towards backend development and system integration  
+- Team now shifting focus towards backend development and system integration
+
+### Retrospective
+*Following Week 3's improvement to clarify requirements earlier and continue frontend work in parallel, the team made strong progress on the frontend this week — login, registration, About Us, and Blog all completed.*
+
+**What went well:**
+- Frontend core pages largely complete
+- Clear handover from frontend to backend work, with Quintin taking on the dashboard backend
+
+**What didn't go well:**
+- Backend work hadn't started yet, so the system still felt frontend-heavy
+
+**Improvements:**
+- Begin backend development as soon as possible to balance progress
+
 
 
 ## Week 5
@@ -159,7 +175,6 @@ Review current development progress and update task responsibilities
 **Duration:** 20 minutes  
 **Attendees:** Quintin, Reem, Tenyi, Maryam   
 **Minutes Recorded By: Tenyi
-
 
 ### Meeting Objective 
 Finalise system structure, define features for each user type, and prepare for task allocation during the Easter break  
@@ -171,7 +186,6 @@ Finalise system structure, define features for each user type, and prepare for t
 - The system will include limited public (guest) access  
 - The system should remain simple and user-friendly, especially for farmers  
 - A full project plan will be created to organise remaining work  
-
 
 ### Action Items
 | Task | Assigned To | Linked Issue | Deadline |
