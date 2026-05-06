@@ -1,13 +1,14 @@
 ## Main Pages
 - [[Home]]
-- [[Project Management]]
 - [[Requirements & Planning]]
+    - [[Personas]]
 - [[Design]]
 - [[System Design]]
 - [[Implementation]]
 - [[Testing]]
 - [[Meetings & Process]]
 - [[Task Allocation]]
+- [[Project Management]]
 
 
 
