@@ -15,13 +15,11 @@ Introduce team members, understand the project, and decided how we can divide th
 - All team members will research similar environmental monitoring dashboards websites   
 - Plan to meet with product owner (Julian) 
 
-
 ### Action Items
 | Task | Assigned To | Deadline |
 |-----|-----|-----|
 | Review the project specification and prepare questions | All Members | Next Meeting |
 | Research similar environmental monitoring dashboards | All Members | Next Meeting |
-
 
 ### Notes
 - Team discussed backgrounds and interests (frontend, backend, design)  
@@ -34,7 +32,6 @@ Introduce team members, understand the project, and decided how we can divide th
 **Duration:** 20 minutes     
 **Attendees:** Maryam, Reem, Tenyi   
 **Minutes Recorded By:** Tenyi 
-
 
 ### Meeting Objective
 Review project progress and consider alternative approaches  
