@@ -104,6 +104,8 @@ Plan system structure, decide on system design (dashboard, pages, users), define
 - Dashboard implementation delayed due to lack of data
 
 ### Retrospective
+Following Week 2's improvement to confirm project direction before proceeding, we settled on continuing with the Environmental Monitoring 
+Dashboard. With direction now clear, planning moved much faster this week.
 
 **What went well:**
 - Clear system direction established after earlier uncertainty  
