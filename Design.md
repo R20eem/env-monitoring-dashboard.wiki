@@ -1,5 +1,7 @@
 #  Wireframes
 <img width="922" height="972" alt="image" src="https://github.com/user-attachments/assets/b51dd573-9442-4a7f-8ddf-bde9f22313aa" />
+<img width="1487" height="1849" alt="image" src="https://github.com/user-attachments/assets/bdaf7cd4-a53b-4700-af62-6be7780cc9d6" />
+
 
 
 # Design Decisions
