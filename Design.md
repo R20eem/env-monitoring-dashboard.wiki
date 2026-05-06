@@ -571,16 +571,15 @@ A text-based informational page providing context on the project and its mission
 
 
 ## 2.5 UX Design Principles Applied
-•	Color-coded status indicators to make conditions immediately legible without text reading
-•	Plain language throughout — no technical sensor jargon in farmer-facing screens
-•	Mobile-first layout to support lower-end Android devices and rural connectivity
-•	Minimal navigation structure: Dashboard, Blog, Profile, Sign Out — reducing cognitive load
-•	Role-appropriate information density — farmers see summaries, researchers see raw data
+* Color-coded status indicators to make conditions immediately legible without text reading
+* Plain language throughout — no technical sensor jargon in farmer-facing screens
+* Mobile-first layout to support lower-end Android devices and rural connectivity
+* Minimal navigation structure: Dashboard, Blog, Profile, Sign Out — reducing cognitive load
+* Role-appropriate information density — farmers see summaries, researchers see raw data
 
 ## 2.6 Accessibility Considerations
-Based on the Zanele persona and the accessibility task assigned in the project, the following considerations apply to the wireframe design:
-•	Color alone is not used to convey status — icons or text labels accompany all color-coded indicators
-•	Font sizes are sufficient for readability on small screens
-•	Touch targets are sized appropriately for mobile interaction without requiring precision input
-•	Image-based communication (icons) is supported alongside text, particularly for users with low English literacy
- 
+Based on the Azibo persona and the accessibility task assigned in the project, the following considerations apply to the wireframe design:
+* Color alone is not used to convey status — icons or text labels accompany all color-coded indicators
+* Font sizes are sufficient for readability on small screens
+* Touch targets are sized appropriately for mobile interaction without requiring precision input
+* Image-based communication (icons) is supported alongside text, particularly for users with low English literacy
