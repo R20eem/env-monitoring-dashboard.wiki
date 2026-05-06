@@ -14,7 +14,7 @@ Simultaneously, agricultural researchers lack access to distributed, real-time s
 
 How might we design a smart pest and crop disease monitoring system that provides early, plain-language alerts for small-scale farmers in South Africa, particularly those with low digital literacy and unreliable internet access, while simultaneously giving agricultural researchers a structured, exportable dataset for cross-site analysis?
 
-This framing emerged directly from our [personas](personas). Enzokuhle and Azibo represent the farmer side: both need speed and simplicity, but for different reasons. Enzokuhle is short on time and needs fast answers between teaching shifts. Azibo has low digital literacy and struggles with English language tools. On the researcher side, Dr. Emily Carter needs to connect NASA environmental data with real field conditions, and Dr. Wei Chen needs exportable, structured data from South African farms specifically. These four personas shape every design decision in the system.
+This framing emerged directly from our [personas](personas). [Enzokuhle](Personas#enzokuhle-farmer) and [Azibo](Personas#azibo-farmer) represent the farmer side: both need speed and simplicity, but for different reasons. Enzokuhle is short on time and needs fast answers between teaching shifts. Azibo has low digital literacy and struggles with English language tools. On the researcher side, Dr. Emily Carter needs to connect NASA environmental data with real field conditions, and Dr. Wei Chen needs exportable, structured data from South African farms specifically. These four personas shape every design decision in the system.
 
 ---
 
