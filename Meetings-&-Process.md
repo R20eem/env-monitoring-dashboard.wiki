@@ -174,7 +174,7 @@ Review current development progress and update task responsibilities
 **Date:** 27 Mar 2026  
 **Duration:** 20 minutes  
 **Attendees:** Quintin, Reem, Tenyi, Maryam   
-**Minutes Recorded By: Tenyi
+**Minutes Recorded By:** Tenyi
 
 ### Meeting Objective 
 Finalise system structure, define features for each user type, and prepare for task allocation during the Easter break  
@@ -200,7 +200,8 @@ Finalise system structure, define features for each user type, and prepare for t
 - Preparation for task allocation completed
 
 ### Retrospective
- 
+*Following Week 4's improvements to begin backend development quickly and plan frontend–backend integration earlier, this week's meeting was used to finalise the system structure and prepare task allocation for the Easter break — giving the backend a clear plan to start from.*
+
 **What went well:**
 - Clear system structure finalised  
 - Good collaboration and discussion within the team  
@@ -217,8 +218,8 @@ Finalise system structure, define features for each user type, and prepare for t
 Note: Task allocation for the Easter break was completed after this meeting and is documented in the Task Allocation page.
 
 
+
 ## Product Owner Meeting (Demo) 
- 
 ### Meeting Details  
 **Date:** 27 March 2026
 **Duration:** approx 20 minutes 
