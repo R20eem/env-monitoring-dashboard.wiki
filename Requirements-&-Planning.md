@@ -1,3 +1,7 @@
+## 1. Problem
+
+### 1.1 Overview
+Small-scale farmers and agricultural researchers in South Africa face significant challenges in detecting, tracking, and responding to pest activity and crop disease. This project addresses those challenges through a smart, sensor-driven environmental monitoring system.
 
 ------
 
