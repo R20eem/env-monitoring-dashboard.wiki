@@ -1,17 +1,40 @@
-### Workflow & Task Management
-We used a GitHub Project Board to organise and track tasks throughout the project. Tasks were divided into frontend and backend work and assigned to team members based on their strengths. The board was used to track progress, update task status, and ensure all work was completed on time.
+This page documents how the team organised, tracked, and delivered work using GitHub. Tasks were derived from user stories on the [User Stories](User-Stories) page and assigned through the [Task Allocation](Task-Allocation) page.
 
-### Git Strategy
-We followed a feature-branch workflow. Each new feature was developed in a separate branch and merged into the main branch only after testing and review through pull requests. This helped keep the main branch stable and working at all times.
+## Workflow
 
-### Issue Tracking
-GitHub Issues were used to report bugs and improvements. Each issue included clear and useful descriptions so that any team member could understand and work on it easily.
+We followed an Agile-style process with weekly meetings as informal sprint boundaries. The cycle for any piece of work was: create an issue → assign it on the Project Board → branch from `main` → open a Pull Request → CI runs automatically → someone reviews → merge once CI passes and the review is approved.
 
-### Team Collaboration
-The team agreed on python as the main language for backend side and agreed on consistent commenting style to maintain readable and understandable code. We also communicated regularly and used clear task assignments to ensure smooth collaboration between frontend and backend development.
+## Branching Strategy
 
-### Link to User Stories
-Tasks on the project board were based on user stories defined in the Requirements page. This ensured that development work was aligned with user needs and priorities.
+`main` was treated as the always-working trunk. All feature work was done on branches named with a `type/description` convention so the purpose of every branch was clear from its name.
 
-### Improvements
-Initially, task distribution was not always clear. We improved this by using the project board more actively and assigning tasks more clearly, which helped increase efficiency and accountability.
+| Prefix | Used for | Examples |
+|---|---|---|
+| `feature/` | New functionality | `feature/farmers-alerts`, `feature/improvements-3-5` |
+| `test/` or `test-` | Adding test coverage | `test-export`, `test-scanner`, `test-blog` |
+| `docs/` | Documentation and code comments | `docs/ml-training`, `docs/tests-auth`, `docs/file-comments` |
+| `fixes-/` | Bug fixes | `fixes-/-button` |
+
+Early branches were less consistent; we standardised on this convention from Sprint 2 onwards.
+
+[Screenshot: GitHub branches view]
+
+## Pull Requests and Code Review
+
+Every change to `main` went through a Pull Request. We did not allow direct pushes to `main`. Each PR was reviewed by another team member before being merged, which caught issues that automated tests could not — code style, missing edge cases, and design decisions that needed discussion.
+
+[Screenshot: closed Pull Requests list]
+
+## Continuous Integration (Backend CI)
+
+We set up a GitHub Actions workflow named **Backend CI** in Sprint 1 (issue #18, assigned to Quintin). The workflow lives at `.github/workflows/backend-ci.yml` and runs on every push to `main`, every push to any `feature/*` branch, and every Pull Request targeting `main`.
+
+When triggered, it sets up Python 3.12, installs dependencies from `requirements.txt`, and runs the full pytest suite (`pytest -v`). Runs complete in around 1 minute 15 seconds.
+
+As of submission the workflow has run **114 times** with all four developers triggering runs (R20eem, bossladymaryam, qst777, tenten265). The CI gate means broken code cannot reach `main`: if any test fails, the PR cannot be merged cleanly.
+
+[Screenshot: Actions tab with green workflow runs]
+
+## Issue Tracking and Project Board
+
+GitHub Issues were the canonical record of work to be done. Each issue was assigned to a responsible team member, and issue numbers were referenced directly in the [Task Allocation](Task-Allocation) page (e.g. `#18`, `#46`, `#74`) so planning documents and executable work were always linked. The GitHub Project Board mirrored these issues and was used during weekly meetings as the reference point for status updates.
