@@ -574,11 +574,14 @@ In total, **16 blog tests were run and all passed successfully**.
 
 The tests were organised inside the backend `tests` folder like this:
 
+```
 tests/
-└── posts/
-├── test_posts.py
-├── test_comments.py
-└── test_likes.py
+└── auth/
+    ├── test_farmer_auth.py
+    ├── test_researcher_auth.py
+    ├── test_me_router.py
+    └── test_token_endpoint.py
+```
 
 
 
