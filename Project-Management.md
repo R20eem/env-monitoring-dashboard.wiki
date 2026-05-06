@@ -17,24 +17,21 @@ We followed an Agile-style process with weekly meetings as informal sprint bound
 
 Early branches were less consistent; we standardised on this convention from Sprint 2 onwards.
 
-[Screenshot: GitHub branches view]
 
 ## Pull Requests and Code Review
 
 Every change to `main` went through a Pull Request. We did not allow direct pushes to `main`. Each PR was reviewed by another team member before being merged, which caught issues that automated tests could not — code style, missing edge cases, and design decisions that needed discussion.
 
-[Screenshot: closed Pull Requests list]
 
 ## Continuous Integration (Backend CI)
 
 We set up a GitHub Actions workflow named **Backend CI** in Sprint 1 (issue #18, assigned to Quintin). The workflow lives at `.github/workflows/backend-ci.yml` and runs on every push to `main`, every push to any `feature/*` branch, and every Pull Request targeting `main`.
 
-When triggered, it sets up Python 3.12, installs dependencies from `requirements.txt`, and runs the full pytest suite (`pytest -v`). Runs complete in around 1 minute 15 seconds.
+When triggered, it sets up Python 3.12, installs dependencies from `requirements.txt`, and runs the full pytest suite.
 
-As of submission the workflow has run **114 times** with all four developers triggering runs (R20eem, bossladymaryam, qst777, tenten265). The CI gate means broken code cannot reach `main`: if any test fails, the PR cannot be merged cleanly.
+The CI workflow runs on every push and every Pull Request, so if any test fails the PR cannot be merged into `main`. This way, broken code never reaches the main branch.
 
-[Screenshot: Actions tab with green workflow runs]
 
 ## Issue Tracking and Project Board
 
-GitHub Issues were the canonical record of work to be done. Each issue was assigned to a responsible team member, and issue numbers were referenced directly in the [Task Allocation](Task-Allocation) page (e.g. `#18`, `#46`, `#74`) so planning documents and executable work were always linked. The GitHub Project Board mirrored these issues and was used during weekly meetings as the reference point for status updates.
+GitHub Issues were the main record of work to be done. Each issue was assigned to a team member, and issue numbers were referenced directly in the [Task Allocation](Task-Allocation) page (e.g. `#18`, `#46`, `#74`) so planning documents and executable work were always linked. The GitHub Project Board mirrored these issues and was used during weekly meetings as the reference point for status updates (we may not have had many meetings, but we always knew where each person was).
