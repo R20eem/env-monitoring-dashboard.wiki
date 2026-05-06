@@ -27,6 +27,7 @@ Introduce team members, understand the project, and decided how we can divide th
 - Environmental focus not yet decided waiting for the workshop
 
 
+
 ## Week 2 – Project Changing Discussion
 **Date:** 27 Feb 2026  
 **Duration:** 20 minutes     
@@ -65,6 +66,7 @@ Improvements:
 - Confirm project direction before proceeding with development  
 
 
+
 ## Week 3 – System Planning & Task Allocation
 ### Meeting Details
 **Date:** 03 March 2026  
@@ -92,10 +94,9 @@ Plan system structure, decide on system design (dashboard, pages, users), define
 | Sign Up Editing | Reem | [#17](https://github.com/R20eem/env-monitoring-dashboard/issues/17) | 18 March 2026 |  
 | CICD Tools | Quintin | [#18](https://github.com/R20eem/env-monitoring-dashboard/issues/18) |  Mar 2026 |
 | Wiki Set-up | Maryam | [#19](https://github.com/R20eem/env-monitoring-dashboard/issues/19) |  Mar 2026 |
-| Front-end NavBar/Footer | Kuye | [#20](https://github.com/R20eem/env-monitoring-dashboard/issues/20) |  Mar 2026 | 
+| Front-end NavBar/Footer | Tenyi | [#20](https://github.com/R20eem/env-monitoring-dashboard/issues/20) |  Mar 2026 | 
 | Front-end Sign-in and Sign-up | Maryam | [#21](https://github.com/R20eem/env-monitoring-dashboard/issues/21) |  Mar 2026 |  
 | Blog page | Reem | [#22](https://github.com/R20eem/env-monitoring-dashboard/issues/22) |  Mar 2026 |  
-
 
 ### Progress Update
 - System structure and features clearly defined  
@@ -104,8 +105,8 @@ Plan system structure, decide on system design (dashboard, pages, users), define
 - Dashboard implementation delayed due to lack of data
 
 ### Retrospective
-Following Week 2's improvement to confirm project direction before proceeding, we settled on continuing with the Environmental Monitoring 
-Dashboard. With direction now clear, planning moved much faster this week.
+*Following Week 2's improvement to confirm project direction before proceeding, we settled on continuing with the Environmental Monitoring 
+Dashboard. With direction now clear, planning moved much faster this week.*
 
 **What went well:**
 - Clear system direction established after earlier uncertainty  
