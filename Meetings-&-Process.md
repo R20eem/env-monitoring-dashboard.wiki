@@ -86,7 +86,8 @@ Plan system structure, decide on system design (dashboard, pages, users), define
 - Git branches will be used for teamwork  
 - Green/white colour scheme selected  
 
-#### Action Items
+#### Action Items 
+
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
 | Sign Up Editing | Reem | [#17](https://github.com/R20eem/env-monitoring-dashboard/issues/17) | 18 March 2026 |  
