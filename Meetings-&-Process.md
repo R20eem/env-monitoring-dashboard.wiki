@@ -53,15 +53,15 @@ Review project progress and consider alternative approaches
 
 ### Retrospective
 
-What went well:
+**What went well:**
 - Team openly discussed challenges  
 - Identified risks early  
 
-What didn’t go well:
+**What didn’t go well:**
 - Lack of clarity in project scope  
 - Uncertainty slowed decision-making  
 
-Improvements:
+**Improvements:**
 - Seek clarification earlier from product owner  
 - Confirm project direction before proceeding with development  
 
@@ -174,7 +174,7 @@ Review current development progress and update task responsibilities
 **Date:** 27 Mar 2026  
 **Duration:** 20 minutes  
 **Attendees:** Quintin, Reem, Tenyi, Maryam   
-**Minutes Recorded By:** Tenyi
+**Minutes Recorded By:** Maryam
 
 ### Meeting Objective 
 Finalise system structure, define features for each user type, and prepare for task allocation during the Easter break  
@@ -215,7 +215,7 @@ Finalise system structure, define features for each user type, and prepare for t
 - Break down complex features earlier  
 - Plan frontend–backend integration more clearly  
 
-Note: Task allocation for the Easter break was completed after this meeting and is documented in [Task Allocation](Task-Allocation)
+Note: Task allocation for the Easter break was completed after this meeting and is documented in [Task Allocation](Task-Allocation).
 
 
 
@@ -224,7 +224,7 @@ Note: Task allocation for the Easter break was completed after this meeting and 
 **Date:** 27 March 2026
 **Duration:** approx 20 minutes 
 **Attendees:** Maryam, Tenyi, Product Owner (Julian) 
-**Minutes Recorded By:** Tenyi 
+**Minutes Recorded By:** Tenyi
  
 ### Meeting Objective  
 Discuss project progress, asking questions, and receive feedback on system direction, and presentation.  
@@ -257,15 +257,16 @@ Discuss project progress, asking questions, and receive feedback on system direc
  
 ### Notes  
 - Follow-up meeting suggested after Easter break  
- 
- 
+
+
+
 ## Week 6 – Progress Review & Testing Planning (After The Easter)  
  
 ### Meeting Details  
 **Date:** 29 Apr 2026  
 **Duration:** 58 minutes     
 **Attendees:** Tenyi, Reem, Maryam  
-**Minutes Recorded By:**  
+**Minutes Recorded By:** Maryam 
  
 ### Meeting Objective  
 Review overall project progress, discuss testing, improvements, documentation updates, demo, and poster ideas. 
@@ -304,11 +305,28 @@ Review overall project progress, discuss testing, improvements, documentation up
   - Should the website be published publicly?  
   - Should researcher interface also be mobile responsive?  
   - What is expected for the poster content and focus?  
-- Increased focus on usability, accessibility, and real user needs  
- 
+- Increased focus on usability, accessibility, and real user needs
 
-## Product Owner Meeting – Post-Easter Feedback  
- 
+### Retrospective
+*Following Week 5's improvements to break down complex features earlier and plan frontend–backend integration more clearly, the team came back from Easter with most of the system already built. This week was focused on testing, fixing issues, and tightening up the documentation rather than building new features.*
+
+**What went well:**
+- Most core features are complete and working
+- Clear scope decisions made (simple farmer view, detailed view separate)
+- Testing already underway with real participants
+- Team aligned on what still needs polishing
+
+**What didn't go well:**
+- A few small features and fixes still outstanding
+- Documentation needed catching up
+
+**Improvements:**
+- Stay focused on testing and fixing rather than adding new things
+- Keep documentation moving in parallel with the final fixes
+
+
+
+## Product Owner Meeting – Post-Easter Feedback
 ### Meeting Details  
 **Date:** 1 May 2026
 **Duration:** 27 minutes  
