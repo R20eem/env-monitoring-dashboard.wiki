@@ -32,6 +32,7 @@ When triggered, it sets up Python 3.12, installs dependencies from `requirements
 The CI workflow runs on every push and every Pull Request, so if any test fails the PR cannot be merged into `main`. This way, broken code never reaches the main branch.
 
 <img width="700" alt="Actions tab showing 114 successful Backend CI workflow runs" src="https://github.com/user-attachments/assets/3dabd71f-66c2-4b6b-b1b3-e97fca6179c1" />
+*GitHub Actions tab showing the Backend CI workflow with 114 successful runs across the project.*
 
 ## Issue Tracking and Project Board
 
