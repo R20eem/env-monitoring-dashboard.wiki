@@ -170,9 +170,110 @@ Since they often need to act quickly, showing confidence levels, clear status in
 
 The confidence score also encourages users to upload multiple images over time. By comparing results, farmers can see if the confidence increases, which may indicate that the model is becoming more certain about a potential issue. This helps them confirm whether action is needed and supports more informed decision-making in the field.
 
-
-
 ---
+
+### Class Diagram
+
+```mermaid
+classDiagram
+
+class Farmer {
+    +int id
+    +string first_name
+    +string last_name
+    +string email
+    +string experience
+    +string location
+    +string hashed_password
+}
+
+class Researcher {
+    +int id
+    +string email
+    +string first_name
+    +string last_name
+    +string org_code
+    +string connection_end
+    +string hashed_password
+}
+
+class SensorReading {
+    +int id
+    +string site_id
+    +string timestamp
+    +float air_temperature_c
+    +float relative_humidity_pct
+    +float leaf_wetness_0_1
+    +float pest_trap_count
+    +float wx_rain_mm_hr
+    +string status
+    +float alert_triggered
+}
+
+class SiteMetadata {
+    +string site_id
+    +string location
+    +string crop_type
+    +string sensor_status
+}
+
+class AlertLog {
+    +int id
+    +string site_id
+    +string timestamp
+    +string alert_type
+    +string severity
+    +string message
+}
+
+class ScanResult {
+    +int id
+    +int farmer_id
+    +string site_id
+    +string crop_type
+    +string prediction
+    +float confidence
+    +string reason
+    +datetime created_at
+}
+
+class Post {
+    +int id
+    +string title
+    +string content
+    +int author_id
+    +string author_role
+    +datetime created_at
+}
+
+class PostComment {
+    +int id
+    +int post_id
+    +int author_id
+    +string author_role
+    +string content
+    +datetime created_at
+}
+
+class PostLike {
+    +int id
+    +int post_id
+    +int user_id
+    +string user_role
+    +datetime created_at
+}
+
+Farmer "1" --> "many" ScanResult : creates
+SiteMetadata "1" --> "many" SensorReading : has
+SiteMetadata "1" --> "many" AlertLog : generates
+Post "1" --> "many" PostComment : has
+Post "1" --> "many" PostLike : has
+Farmer "1" --> "many" Post : authors
+Researcher "1" --> "many" Post : authors
+```
+
+----
+
 ## Data Structure
 
 The system data is organised based on the different features in the project, so everything is easier to manage.
@@ -237,6 +338,7 @@ Since farmers like [Enzokuhle](Personas#enzokuhle-farmer) and [Azibo](Personas#a
 
 This is why a hybrid model was used, combining both speed and accuracy based on the crop type and user needs.
 
+This decision is documented in more detail in the [Design Decisions](Design-Decisions#17-ml-scanner-with-confidence-score-and-explanation) page.
 ---
 ## Data & Alerts
 
