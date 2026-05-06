@@ -3,6 +3,10 @@
 
 <img width="1487" height="1849" alt="image" src="https://github.com/user-attachments/assets/bdaf7cd4-a53b-4700-af62-6be7780cc9d6" />
 
+<img width="2048" height="929" alt="WhatsApp Image 2026-05-06 at 18 47 43" src="https://github.com/user-attachments/assets/6d09b47d-93e7-43fa-b56b-0ba670da3a8e" />
+
+<img width="1536" height="688" alt="WhatsApp Image 2026-05-06 at 18 47 44" src="https://github.com/user-attachments/assets/55907984-358f-4287-9b1b-31d8247282ef" />
+
 
 # Design Decisions
 
