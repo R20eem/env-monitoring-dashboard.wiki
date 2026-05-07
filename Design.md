@@ -502,7 +502,6 @@ reads "model matched pest damage patterns" and the updated result reads "The
 image shows signs that may indicate pest activity. Check your crops closely 
 and consider setting more traps."
 
-<img width="400" alt="Scanner explanation before and after" src="INSERT_SCANNER_EXPLANATION_URL" />
 
 Although the UX testing tasks did not specifically target the confidence score 
 or explanation text, we observed that participants found the scanner 
