@@ -65,6 +65,10 @@ without making it worse for at least one of them, so we built two separate views
 ### Trade-off
 Maintaining two dashboards did add extra development effort, bug fixes sometimes had to be applied to both views separately. That said, merging them into one would have meant either exposing farmers to filters and data tables they do not need, or removing the CSV export and trend analysis that researchers depend on. Neither was an acceptable trade-off given the needs of our user groups.
 
+| Farmer Dashboard | Researcher Dachboard |
+|--------|-------|
+| <img width="480" alt="Farmer's Dashboard" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> | <img width="480" alt="Researcher's's Dashboard" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> 
+
 ### Change After Testing
 Initially the farmer dashboard had one single view. During Phase 1 UX testing, 
 [P1](Testing#t2-view-dashboard) and [P4](Testing#t2-view-dashboard) both struggled 
@@ -74,12 +78,24 @@ finding the health indicators. One view was clearly not working for all farmers.
 
 So we split it into two:
 
-- **Quick View** — clean, simple, just colour indicators and short alerts. 
+- **Simple View** — clean, simple, just colour indicators and short alerts. 
   Built with [Azibo](Personas#azibo-farmer) in mind. The goal is to answer 
   "are my crops okay?" in a few seconds.
 - **Detailed View** — still simple, but includes some trend data and more context 
   for farmers like [Enzokuhle](Personas#enzokuhle-farmer) who have some 
   agricultural background and want a bit more before making a decision.
+
+
+Farmers Dashboard
+| Before | After |
+|--------|-------|
+| <img width="480" alt="Dashboard with one view" src="https://github.com/user-attachments/assets/9a7507bb-9191-4c0b-9c86-f3bb1de1afa7" /> | <img width="480" alt="Dashboard with two views" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> 
+
+| Simple | Detailed |
+|--------|-------|
+| <img width="480" alt="Dashboard with one view" src="https://github.com/user-attachments/assets/9a7507bb-9191-4c0b-9c86-f3bb1de1afa7" /> | <img width="480" alt="Dashboard with two views" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> 
+
+
 
 Full test results are in the [Testing](Testing#t2-view-dashboard) page.
 
@@ -139,7 +155,7 @@ sure the combinations passed the minimum contrast ratio requirements.
 ----
 
 
-## 1.3 Plain Language and Visual Communication
+## 1.3 Plain Language and Visual Communication ((add somithibg avbout two view
 
 ### Decision
 All farmer-facing screens use plain-language descriptions and visual icons. 
@@ -174,6 +190,11 @@ plain language descriptions like "Your maize field has high humidity right now.
 This can cause disease to spread. Check your plants soon." replaced the technical 
 labels. No participant raised confusion about what the alerts meant after this 
 change was made.
+
+Farmers Dashboard
+| Before | After |
+|--------|-------|
+| <img width="480" alt="Dashboard with one view" src="https://github.com/user-attachments/assets/9a7507bb-9191-4c0b-9c86-f3bb1de1afa7" /> | <img width="480" alt="Dashboard with two views" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> 
 
 ------
 
