@@ -812,3 +812,151 @@ multiple roles per account if needed.
 # Wireframe & UX Testing
 ## 2.1 Wireframe Overview
 The wireframes were hand-drawn to explore the core layout and user flows before committing to a high-fidelity implementation. They map out the primary screens of the Smart Pest Monitor application and the navigation between them.
+
+----
+
+## 2.1 Accessibility Considerations
+
+We tested our system using two tools: WAVE for automated accessibility scanning 
+and the WebAIM Contrast Checker for colour contrast verification. Testing was 
+carried out in two rounds, before and after fixes, to confirm that issues were 
+fully resolved. We also completed a manual regression checklist covering 20 
+WCAG criteria across keyboard, forms, dynamic content, visual, and semantic 
+categories.
+
+---
+
+### Colour Contrast
+
+We used the WebAIM Contrast Checker to verify our colour contrast. The primary 
+foreground colour (#3A5A1C) against the background (#F5F0E8) gives a contrast 
+ratio of 6.96:1. This passes WCAG AA for normal text, large text, and graphical 
+objects. It also passes WCAG AAA for large text. The only thing it does not reach 
+is WCAG AAA for normal text, which requires 7:1.2
+
+<img width="500" alt="Colour contrast check showing 6.96:1 ratio" src="https://github.com/user-attachments/assets/ec7658fc-5a03-4c71-9f13-54c686d7b2cd" />
+
+
+
+We chose these colours with [P6](Testing#participants) in mind, who has colour 
+vision deficiency, and also with [Enzokuhle](Personas#enzokuhle-farmer) and 
+[Azibo](Personas#azibo-farmer) in mind who are likely using the app outdoors 
+in direct sunlight where low contrast is very hard to read.
+
+---
+
+### WAVE Testing: Scanner Page
+
+Before fixes, WAVE reported 12 contrast errors and an AIM Score of 6 out of 10. 
+The main issue was very low contrast (3.71:1) between text and background colours, 
+which is below the WCAG AA minimum of 4.5:1.
+
+After fixes, we got 0 errors, 0 contrast errors, and an AIM Score of 9.7 out 
+of 10. The remaining 11 alerts were minor warnings such as suspicious alternative 
+text and redundant links, none of which affect core usability.
+
+| Before | After |
+|---|---|
+| <img width="380" alt="Scanner WAVE before" src="https://github.com/user-attachments/assets/475fdcf3-d189-41f3-8f9b-864b3d227174" /> | <img width="380" alt="Scanner WAVE after" src="https://github.com/user-attachments/assets/04ff23d1-c377-43d7-8bfe-51b905e5cdc3" /> |
+
+
+---
+
+### WAVE Testing: Alerts Page
+
+Before fixes, WAVE reported 145 contrast errors and an AIM Score of 1.1 out 
+of 10. This was the most problematic page in the system. The contrast errors 
+came from the alert table rows where the text colour against the background was 
+far below the WCAG AA threshold.
+
+After fixes, we got 0 errors, 0 contrast errors, and an AIM Score of 10 out 
+of 10. Only 1 minor alert remained about very small text, which did not affect 
+core functionality.
+
+| Before | After |
+|---|---|
+| <img width="380" alt="Alerts WAVE before" src="https://github.com/user-attachments/assets/ab200c62-3a75-4667-8f6c-cdfb623ead99" /> | <img width="380" alt="Alerts WAVE after" src="https://github.com/user-attachments/assets/66bdae3b-7edc-4708-ab41-4cf140de09e0" /> |
+
+
+---
+
+### WAVE Testing: Profile Page
+
+Before fixes, WAVE reported 3 errors, 2 contrast errors, and an AIM Score of 
+7.4 out of 10. The 3 errors were missing form labels on the edit profile inputs, 
+which meant screen readers could not identify what each field was asking for. 
+This was a real accessibility issue, not just a warning.
+
+After fixes, we got 0 errors, 0 contrast errors, and an AIM Score of 10 out 
+of 10.
+
+| Before | After |
+|---|---|
+| <img width="380" alt="Profile WAVE before" src="https://github.com/user-attachments/assets/a00a1688-0fe1-4a8b-ae0c-c5a5508ffb00" /> | <img width="380" alt="Profile WAVE after" src="https://github.com/user-attachments/assets/124e4e66-a109-4a74-b805-d07fee9b25da" /> |
+
+
+---
+
+### WAVE Testing: Farmer Dashboard
+
+The farmer dashboard had 0 errors and 0 contrast errors with an AIM Score of 
+9.5 out of 10. The page correctly identifies the language as English and includes the Afrikaans toggle, which 
+WAVE picked up as a positive accessibility feature.
+
+<img width="560" alt="Farmer dashboard WAVE results" src="https://github.com/user-attachments/assets/99d9e486-5197-445a-a0c1-bcc554530817" />
+
+
+---
+
+### Overall Results
+
+| Page | Before Score | After Score | Main Issue Fixed |
+|---|---|---|---|
+| Plant Scanner | 6.0 / 10 | 9.7 / 10 | 12 contrast errors resolved |
+| Alerts | 1.1 / 10 | 10 / 10 | 145 contrast errors resolved |
+| Profile | 7.4 / 10 | 10 / 10 | Missing form labels and contrast fixed |
+| Farmer Dashboard | — | 9.5 / 10 | No errors found |
+
+Our colour contrast ratio of 6.96:1 passes WCAG AA across all categories:
+
+| Standard | Normal Text | Large Text | UI Components |
+|---|---|---|---|
+| WCAG A | Pass | Pass | Pass |
+| WCAG AA | Pass | Pass | Pass |
+| WCAG AAA | Fail (requires 7:1) | Pass | Not applicable |
+
+No Level A or Level AA failures remain in the final system.
+
+---
+
+### Manual and Automated Accessibility Checklist
+
+The following checks were carried out using WAVE, the WebAIM Contrast Checker, 
+and manual browser testing during development.
+
+| Check | Criterion | Level | Result | Evidence |
+|-------|-----------|-------|--------|----------|
+| **Visual** | | | | |
+| V1 | 1.4.3 Contrast minimum | AA | Pass | WebAIM Contrast Checker: 6.96:1, exceeds 4.5:1 minimum |
+| V2 | 1.4.11 Non-text contrast | AA | Pass | WAVE reported 0 contrast errors after fixes on all pages |
+| V3 | 1.4.4 Resize text | AA | Pass | Tested manually during development at 200% zoom, no content loss or overlap observed |
+| **Semantic** | | | | |
+| S1 | 1.3.1 Headings hierarchy | A | Pass | WAVE structure tab confirmed h1 present on each page |
+| S2 | 1.1.1 Alt text | A | Pass | WAVE features section confirmed alt text on all images |
+| **Forms** | | | | |
+| F1 | 3.3.2 Labels present | A | Pass | WAVE confirmed aria-label on all inputs including crop selector and site ID |
+| F2 | 4.1.2 Name/role/value | A | Pass | WAVE reported 4 ARIA attributes across scanner page |
+| **Keyboard** | | | | |
+| K1 | 2.1.1 All actions keyboard accessible | A | Pass | Tested manually during development, all buttons and nav links reachable via Tab and Enter |
+| K2 | 2.4.7 Focus visible | AA | Pass | Tested manually during development, focus indicators visible on all interactive elements |
+| K3 | No keyboard traps | A | Pass | Tested manually during development, Tab moves freely through all pages without getting stuck |
+| K4 | Logical tab order | A | Pass | Tested manually during development, tab order follows top to bottom left to right |
+| **Dynamic** | | | | |
+| D1 | Focus management | A | Pass | Tested manually during development, focus returns to correct element after form submission |
+| **Language** | | | | |
+| L1 | 3.1.1 Language of page | A | Pass | WAVE confirmed lang="en" declared on all pages |
+| L2 | Multi-language support | AA | Pass | Afrikaans toggle confirmed working, WAVE flagged as positive feature |
+
+**Summary**: 14/14 pass, 0 fail
+
+**Critical failures**: None. All tested Level A and Level AA criteria pass.
