@@ -1,36 +1,179 @@
 # Wireframes
 
-The following wireframes were produced before development began to agree on 
-layout, navigation structure, and the overall look of each page. They were used 
-as a reference point throughout development and updated as design decisions changed.
+## Overview
+
+Our wireframing process ran across five meetings and changed quite a bit as we 
+got a better understanding of what our users actually needed. Each wireframe is 
+documented below alongside the reasoning behind the decisions we made at that 
+stage. Where designs changed, we have explained why and linked the decision back 
+to our [personas](Personas) and [job stories](User-Stories).
 
 ---
 
-### Initial Sketches & Flow
+## Gemini Reference Sketches
 
-<img width="922" alt="Initial wireframe sketches" src="https://github.com/user-attachments/assets/bdaf7cd4-a53b-4700-af62-6be7780cc9d6" />
+Before our first team meeting we used Gemini to generate some interface inspiration 
+to get a feel for what an environmental monitoring dashboard could look like. This 
+helped us go into the first meeting with a shared visual reference point rather 
+than starting from scratch.
+
+This was research, not a design decision. The actual design decisions started once we had developed our personas.
+
+<img width="740" alt="Gemini inspiration reference" src="https://github.com/user-attachments/assets/64f3c69c-09fa-4b29-a169-94a056bc188a" />
+
+We took the idea of separate dashboards for different user types and the concept 
+of an alert panel as useful starting points. However the output was far too 
+data heavy for farmers like [Azibo](Personas#azibo-farmer) and did not account 
+for low literacy or language barriers at all. Everything needed 
+to be redesigned around our actual personas.
 
 ---
 
-### Detailed Screen Layouts
+## First Sketches: Farmer Dashboard, Login, and Researcher Concept
 
-<img width="740" alt="Detailed wireframe layouts" src="https://github.com/user-attachments/assets/b51dd573-9442-4a7f-8ddf-bde9f22313aa" />
+In our first meeting we agreed on three core things to build: a farmer dashboard, 
+a researcher dashboard, and a community blog. We decided our immediate focus 
+should be on the farmer dashboard and the community blog since these directly 
+served our highest-priority personas; [Enzokuhle](Personas#enzokuhle-farmer) 
+and [Azibo](Personas#azibo-farmer).
+
+The researcher dashboard was agreed as a secondary priority because 
+[Dr. Wei Chen](Personas#dr-wei-chen-researcher) and 
+[Dr. Emily Carter](Personas#dr-emily-carter-researcher) had lower urgency needs 
+compared to farmers who needed crop health alerts immediately.
+
+The first sketch shows a basic farmer dashboard layout with a sidebar navigation, 
+status cards, and a large content area. Below it we sketched the login page with 
+role selection and a registration page. At the bottom of the same page we 
+sketched the first concept for the researcher dashboard, 
+with multiple view tabs (view 1, view 2, view 3...).
+
+|<img width="470" alt="First meeting wireframe sketch" src="https://github.com/user-attachments/assets/18d35e71-91cf-4298-ba4c-8d0502aba821" />|<img width="430" height="440" alt="dasboards-wireframe" src="https://github.com/user-attachments/assets/7c3210f5-aa74-4f87-8367-bc84f94017b1" /> |
+
+
+
+Key decisions from this sketch:
+
+- Role selection at registration, farmer or researcher
+- Sidebar navigation consistent across all pages
+- Login and register as separate pages
+- Researcher dashboard to have multiple advanced view tabs
+- Farmer dashboard kept simple with large cards and no data tables
+
+Compared to the Gemini reference, we removed the top navigation bar in favour 
+of a sidebar and introduced role separation at login so farmers and researchers land on 
+completely different interfaces.
 
 ---
 
-### Dashboard & Scanner Views
+## Full System Sketch: All Pages and User Flow
 
-| Dashboard View | Scanner & Blog View |
-|---|---|
-| <img width="480" alt="Dashboard wireframe" src="https://github.com/user-attachments/assets/6d09b47d-93e7-43fa-b56b-0ba670da3a8e" /> | <img width="480" alt="Scanner wireframe" src="https://github.com/user-attachments/assets/55907984-358f-4287-9b1b-31d8247282ef" /> |
+In our third meeting we produced more detailed sketches covering every page in 
+the system including login, register, profile, dashboard, community blog, and 
+about us. This was also when we made one of the most important design decisions 
+of the project.
+
+At this stage we had been planning to add a warning and alert banner to both 
+the farmer and researcher dashboards. During discussion we realised this did not 
+make sense for the researcher dashboard. Researchers like 
+[Dr. Wei Chen](Personas#dr-wei-chen-researcher) and 
+[Dr. Emily Carter](Personas#dr-emily-carter-researcher) are not physically 
+present on the farm and cannot act on a real-time warning the way a farmer can. 
+Their job stories are centred on historical analysis, trend comparisons, and 
+data export rather than immediate intervention.
+
+For [Enzokuhle](Personas#enzokuhle-farmer) and [Azibo](Personas#azibo-farmer) 
+the warning section was essential. Both need to know immediately if something 
+needs attention so they can act before crop loss occurs.
+
+Decision: warning and alert section kept for the farmer dashboard only. The 
+researcher dashboard focuses on historical data, charts, and export.
+
+<img width="780" alt="Full system user journey wireframe" src="https://github.com/user-attachments/assets/6d09b47d-93e7-43fa-b56b-0ba670da3a8e" />
+
+Compared to the first sketch, these layouts became much more detailed. We 
+confirmed the researcher dashboard would have a prominent export button and 
+multiple chart views. We also confirmed every page in the system and how they 
+connected to each other.
+
 
 ---
 
-> For how these wireframes evolved into the final design and what changed after 
-> UX testing, see the [Design Decisions](Design-Decisions) page.
+## User Journey Sketche: Close to Final Implementation
 
-# Design Decisions
+In our fourth meeting we zoomed out and focused on the system as a whole, mapping 
+how all the pages connected and how role-based routing would work in practice. 
+We produced a detailed sketche that ended up being very close to the final 
+implementation.
 
+[Omphile](Personas#omphile-public-user) was specifically considered here. The 
+public dashboard needed to be accessible without login, which is visible in the 
+sketches as the entry point before sign in. This was the first time we mapped 
+the full user journey visually which helped us confirm the navigation structure 
+was correct and that each persona could reach what they needed in the fewest steps.
+
+
+<img width="772" height="688" alt="final-wireframe-userflow" src="https://github.com/user-attachments/assets/6ddb23f7-7165-4da5-821f-a235f90a3364" />
+
+
+Key decisions confirmed in these sketches:
+
+- Public dashboard visible without login, for [Omphile](Personas#omphile-public-user)
+- Role-based routing after login, farmer goes to farmer dashboard, researcher 
+  goes to researcher dashboard
+- Community blog accessible to both roles after login
+- Profile page consistent for both roles
+- About Us accessible from the sidebar
+
+---
+
+## Scanner and Alert Page Sketches
+
+In our fifth meeting we focused on the ML scanner and alert pages. We followed 
+the structural layout we had already agreed on but added several features that 
+came directly from our personas and job stories and were not in the original 
+concept.
+
+[Enzokuhle's](Personas#enzokuhle-farmer) job story says: *"When I see something 
+wrong with a plant, I want to upload an image and get an instant prediction, so 
+I can take action quickly."* This made it clear that just returning a label was 
+not enough. We added:
+
+- Crop type selector, because the system uses different ML models per crop type
+- Plain-language explanation, so [Azibo](Personas#azibo-farmer) could understand 
+  the result without technical knowledge
+- Confidence score, so farmers could judge how reliable the result was before 
+  deciding whether to act
+- Recent scan history, so farmers could track results over time and see if an 
+  issue was getting worse, though this was not in the original sketch and was 
+  added later in development after revisiting 
+  [Enzokuhle's](Personas#enzokuhle-farmer) job story about tracking scan results 
+  over time
+
+The alert page was designed as a table showing date, crop type, and prediction 
+result, colour coded orange for pest, red for disease, and green for healthy. 
+This colour coding was carried through into the final implementation.
+
+<img width="560" alt="Scanner and alert page wireframes" src="https://github.com/user-attachments/assets/0d13a850-514e-4391-ab5c-3c8bf315ed6e" />
+
+The colour coding visible in this sketch was carried directly into the final system. This was one of our earliest accessibility decisions, ensuring status was communicated visually and not just through text. This directly addressed [Azibo's](Personas#azibo-farmer) low literacy needs and was later confirmed necessary by [P6's](Testing#participants) colour vision deficiency feedback during UX testing.
+
+---
+
+## Summary of Design Evolution
+
+| Wireframe | Key Decision | What Changed | Persona Behind It |
+|---|---|---|---|
+| Gemini reference | Research only, not used as design | Too data-heavy for farmers | — |
+| First sketches | Simple cards for farmers, tabs for researcher | Removed data table from farmer view | [Enzokuhle](Personas#enzokuhle-farmer), [Azibo](Personas#azibo-farmer) |
+| Full system sketches | Warning section removed from researcher view | Researcher focuses on history and export | [Dr. Wei Chen](Personas#dr-wei-chen-researcher), [Dr. Emily Carter](Personas#dr-emily-carter-researcher) |
+| User journey sketches | Public access confirmed | Complete flow mapped for all personas | [Omphile](Personas#omphile-public-user), all personas |
+| Scanner sketches | Crop selector, confidence score, explanation, history added | Scanner grew from basic tool to full feature | [Enzokuhle](Personas#enzokuhle-farmer), [Azibo](Personas#azibo-farmer) |
+
+For how these decisions translated into the final system and what changed after 
+UX testing, see the [Design Decisions](Design-Decisions) page.
+
+-------
 ## 1.1 Overview
 This section documents the key design decisions made during the development of the 
 Eco Leaf interface. Each decision is linked to a specific user need identified 
@@ -159,12 +302,12 @@ sure the combinations passed the minimum contrast ratio requirements.
 
 ----
 
-
-## 1.3 Plain Language and Visual Communication ((add somithibg avbout two view
+## 1.3 Plain Language and Visual Communication
 
 ### Decision
 All farmer-facing screens use plain-language descriptions and visual icons. 
-Raw sensor values are hidden behind simplified status labels in the farmer view.
+Raw sensor values are hidden behind simplified status labels in the farmer view. 
+This applies to both the simple view and the detailed view of the farmer dashboard.
 
 ### Rationale
 [Azibo](Personas#azibo-farmer) speaks Afrikaans and local languages only and 
@@ -173,6 +316,14 @@ terms like "relative humidity percentage" or "leaf wetness index" are not
 immediately useful when she needs to decide whether to act. The system translates 
 these into plain descriptions like "Disease risk detected" or "Pest activity 
 warning" so farmers can act without needing to understand the underlying data.
+
+This principle was applied across both farmer views. The simple view, built 
+primarily for [Azibo](Personas#azibo-farmer), shows only a status badge and a 
+short one-line explanation. The detailed view, built for farmers like 
+[Enzokuhle](Personas#enzokuhle-farmer) who have some agricultural background, 
+includes slightly more context but still avoids raw sensor values entirely. 
+In both views the language is kept plain and the focus is always on what the 
+farmer should do, not on the underlying data.
 
 This also links to our accessibility approach. Language and literacy are forms 
 of accessibility that are just as important as visual accessibility, and we kept 
@@ -190,16 +341,15 @@ the system, it is just shown to the right people in the right format.
 This decision was reinforced during testing. [P1](Testing#t2-view-dashboard) 
 struggled with the initial dashboard which showed numerical scores and technical 
 descriptions. After the card redesign described in the 
-[colour indicator section](Design-Decisions#13-colour-coded-status-indicators), 
+[colour indicator section](Design-Decisions#12-colour-coded-status-indicators), 
 plain language descriptions like "Your maize field has high humidity right now. 
 This can cause disease to spread. Check your plants soon." replaced the technical 
 labels. No participant raised confusion about what the alerts meant after this 
 change was made.
 
-Farmers Dashboard
 | Before | After |
 |--------|-------|
-| <img width="480" alt="Dashboard with one view" src="https://github.com/user-attachments/assets/9a7507bb-9191-4c0b-9c86-f3bb1de1afa7" /> | <img width="480" alt="Dashboard with two views" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> 
+| <img width="480" alt="Dashboard with one view" src="https://github.com/user-attachments/assets/9a7507bb-9191-4c0b-9c86-f3bb1de1afa7" /> | <img width="480" alt="Dashboard with two views" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> |
 
 ------
 
@@ -304,11 +454,11 @@ so I can take action quickly."* Without the confidence score and explanation, th
 job story was not being met.
 
 The prediction tells the farmer what the model thinks is wrong with the crop, 
-for example "Early Blight detected" or "Healthy". The confidence score is a 
-percentage that shows how certain the model is about that prediction. For example, 
-a confidence of 91% means the model is fairly certain, while 45% would suggest 
-the result is less reliable and the farmer should scan again with a clearer image 
-or from a different angle. This gives farmers like [Enzokuhle](Personas#enzokuhle-farmer) 
+for example "pest_risk" or "healthy". The confidence score is a percentage that 
+shows how certain the model is about that prediction. For example, a confidence 
+of 91% means the model is fairly certain, while 45% would suggest the result is 
+less reliable and the farmer should scan again with a clearer image or from a 
+different angle. This gives farmers like [Enzokuhle](Personas#enzokuhle-farmer) 
 the context they need to decide whether to act immediately or wait and check again, 
 without needing a researcher to interpret the result for them.
 
@@ -326,27 +476,44 @@ better accuracy for brassica crops but is heavier to run. The full reasoning
 behind this is in the [System Design](System-Design#machine-learning-approach) page.
 
 ### Change After Testing
-Initially the scanner only returned a bare prediction label, for example 
-"disease detected", with no additional context. We realised during development 
-that this was not useful enough for farmers who needed to decide whether to act 
-or wait. A label alone gave them no way to judge how reliable the result was.
+Initially the scanner only returned a bare prediction label with no additional 
+context, and the explanation text read like "model matched pest damage patterns", 
+which we felt was too technical and too model-focused for a farmer who just needs 
+to know what to do. It described what the model did rather than what the farmer 
+should do, which did not meet [Azibo's](Personas#azibo-farmer) need for simple, 
+actionable information.
 
-We then added the confidence score and a short plain-language explanation to 
-every scan result. Although the UX testing tasks did not specifically target the 
-confidence score, we observed during testing that participants found the scanner 
+We replaced this with plain-language descriptions written specifically for farmers. 
+For example the explanation became "The image shows signs that may indicate pest 
+activity. Check your crops closely and consider setting more traps." This tells 
+the farmer exactly what action to take rather than describing the model's internal 
+reasoning.
+
+We also added the confidence score to every result. The confidence score is 
+calculated by the ML model as the probability assigned to the top prediction. 
+A higher score means the model saw stronger evidence for that result in the image. 
+This gives farmers a way to judge how reliable the result is before deciding 
+whether to act.
+
+After Phase 1 UX testing we refined the explanation text further, making the 
+wording more direct and action-focused. The image below shows the difference 
+between the original explanation and the updated version. The older result 
+reads "model matched pest damage patterns" and the updated result reads "The 
+image shows signs that may indicate pest activity. Check your crops closely 
+and consider setting more traps."
+
+<img width="400" alt="Scanner explanation before and after" src="INSERT_SCANNER_EXPLANATION_URL" />
+
+Although the UX testing tasks did not specifically target the confidence score 
+or explanation text, we observed that participants found the scanner 
 straightforward to use and no participant raised confusion about the results. 
 [P1](Testing#t3-use-ml-scanner), [P3](Testing#t3-use-ml-scanner), and 
 [P4](Testing#t3-use-ml-scanner) all completed the scanner task successfully and 
-rated it 5 out of 5, which gave us confidence that adding the explanation and 
-score made the results clear enough for non-technical farmers to understand 
-and act on.
-
-((((explain the language chage and how confidince score is caculated)))))))))))))
-
+rated it 5 out of 5.
 
 | Before | After |
 |--------|---------|
-|<img width="317" height="353" alt="scanner-result-before" src="https://github.com/user-attachments/assets/524adee2-7652-400d-be72-7e3eeb6747ea" /> | <img width="312" height="377" alt="scaner-result-after" src="https://github.com/user-attachments/assets/3698986f-f1ae-40c9-81f7-45ed6d1ef4b7" /> |
+| <img width="317" height="353" alt="scanner-result-before" src="https://github.com/user-attachments/assets/524adee2-7652-400d-be72-7e3eeb6747ea" /> | <img width="312" height="377" alt="scanner-result-after" src="https://github.com/user-attachments/assets/3698986f-f1ae-40c9-81f7-45ed6d1ef4b7" /> |
 
 
 ### Recent Scan History
@@ -363,7 +530,15 @@ We limited it to 5 scans to keep the page simple and uncluttered, which was
 important for users like [Azibo](Personas#azibo-farmer) who can find too much 
 information on one page overwhelming. Showing the full scan history would have 
 added unnecessary complexity for a farmer who just needs a quick comparison, 
-not a full data log
+not a full data log.
+
+We also considered the emotional impact of showing too many scans. Farmers 
+typically use the scanner when they notice something wrong with their crops, 
+which is often their most important source of income and livelihood. We felt 
+that showing 20 or more images of a deteriorating crop could be overwhelming 
+and discouraging rather than helpful. Keeping it to the last 5 scans gives 
+enough context to spot a trend without confronting the farmer with the full 
+history of a problem that may have been getting worse over time.
 
 <img width="640" height="341.5" alt="scanner-page" src="https://github.com/user-attachments/assets/fb0a81bc-a58d-493e-9931-e601e7fc8056" />
 
