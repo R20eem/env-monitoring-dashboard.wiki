@@ -1,12 +1,33 @@
-#  Wireframes
-<img width="922" height="972" alt="image" src="https://github.com/user-attachments/assets/b51dd573-9442-4a7f-8ddf-bde9f22313aa" />
+# Wireframes
 
-<img width="1487" height="1849" alt="image" src="https://github.com/user-attachments/assets/bdaf7cd4-a53b-4700-af62-6be7780cc9d6" />
+The following wireframes were produced before development began to agree on 
+layout, navigation structure, and the overall look of each page. They were used 
+as a reference point throughout development and updated as design decisions changed.
 
-<img width="2048" height="929" alt="WhatsApp Image 2026-05-06 at 18 47 43" src="https://github.com/user-attachments/assets/6d09b47d-93e7-43fa-b56b-0ba670da3a8e" />
+---
 
-<img width="1536" height="688" alt="WhatsApp Image 2026-05-06 at 18 47 44" src="https://github.com/user-attachments/assets/55907984-358f-4287-9b1b-31d8247282ef" />
+### Initial Sketches & Flow
 
+<img width="922" alt="Initial wireframe sketches" src="https://github.com/user-attachments/assets/bdaf7cd4-a53b-4700-af62-6be7780cc9d6" />
+
+---
+
+### Detailed Screen Layouts
+
+<img width="740" alt="Detailed wireframe layouts" src="https://github.com/user-attachments/assets/b51dd573-9442-4a7f-8ddf-bde9f22313aa" />
+
+---
+
+### Dashboard & Scanner Views
+
+| Dashboard View | Scanner & Blog View |
+|---|---|
+| <img width="480" alt="Dashboard wireframe" src="https://github.com/user-attachments/assets/6d09b47d-93e7-43fa-b56b-0ba670da3a8e" /> | <img width="480" alt="Scanner wireframe" src="https://github.com/user-attachments/assets/55907984-358f-4287-9b1b-31d8247282ef" /> |
+
+---
+
+> For how these wireframes evolved into the final design and what changed after 
+> UX testing, see the [Design Decisions](Design-Decisions) page.
 
 # Design Decisions
 
