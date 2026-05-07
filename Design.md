@@ -812,13 +812,3 @@ multiple roles per account if needed.
 # Wireframe & UX Testing
 ## 2.1 Wireframe Overview
 The wireframes were hand-drawn to explore the core layout and user flows before committing to a high-fidelity implementation. They map out the primary screens of the Smart Pest Monitor application and the navigation between them.
-
---------
-
-
-## 2.1 Accessibility Considerations
-Based on the Azibo persona and the accessibility task assigned in the project, the following considerations apply to the wireframe design:
-* Color alone is not used to convey status — icons or text labels accompany all color-coded indicators
-* Font sizes are sufficient for readability on small screens
-* Touch targets are sized appropriately for mobile interaction without requiring precision input
-* Image-based communication (icons) is supported alongside text, particularly for users with low English literacy
