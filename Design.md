@@ -641,8 +641,6 @@ when the dashboard is opened.
 [Enzokuhle](Personas#enzokuhle-farmer) and [Azibo](Personas#azibo-farmer) cannot 
 be expected to look at a humidity reading of 92% and know whether that is 
 dangerous for their crops. The threshold logic does that interpretation for them. 
-For example, if temperature is between 10 and 25 degrees, humidity is above 90%, 
-and leaf wetness is above 0.6, the system flags a disease warning automatically. 
 This means farmers get a direct answer rather than having to figure it out 
 themselves.
 
@@ -651,8 +649,7 @@ For researchers like [Dr. Emily Carter](Personas#dr-emily-carter-researcher) and
 through the researcher dashboard so they can do their own analysis on top of 
 what the system already calculates.
 
-The full threshold rules are documented in the 
-[System Design](System-Design#data-flow) page.
+The full threshold rules are documented in the [System Design](System-Design#data-flow) page.
 
 ### Trade-off
 Threshold-based rules are simpler and more predictable than machine learning 
@@ -660,8 +657,7 @@ models, but they are also less flexible. A rule that works well for one region
 or crop type might not be accurate for another. For this version of the system 
 we used fixed thresholds based on the dataset provided, with the intention of 
 moving towards more adaptive logic as more data becomes available. This is noted 
-as a future improvement in the 
-[project overview](Project-Overview#future-improvements).
+as a future improvement in the [project overview](Project-Overview#future-improvements).
 
 ### Change After Testing
 The alert logic itself did not change after testing. However, how alerts are 
@@ -670,14 +666,55 @@ indicator section above. The thresholds were already producing correct results
 during testing, but participants could not always interpret what the alerts 
 meant, which is why the card redesign was needed.
 
-| Condition | Threshold | Alert Level |
+### Validation Rules
+
+Before any threshold logic runs, each row is checked against these validation 
+rules. Rows with values outside these ranges are skipped entirely and not stored 
+in the database, as they are likely corrupted or unrealistic sensor readings.
+
+| Sensor | Valid Range | Reason |
 |---|---|---|
-| Pest count | 5 or more | Warning |
-| Pest count | 20 or more | Critical |
-| Temp 10-25°C + Humidity 90%+ + Leaf wetness 0.6+ | All three met | Disease Warning |
-| Temp 10-25°C + Humidity 95%+ + Leaf wetness 0.85+ | All three met | Disease Critical |
+| Air temperature | -20°C to 60°C | Catches corrupted or physically impossible readings |
+| Relative humidity | 0% to 100% | Humidity cannot exceed these bounds by definition |
+| Leaf wetness | 0 to 1 | Normalised scale, values outside this are invalid |
+| Pest trap count | 0 or above | Cannot be negative |
+| Rainfall | 0 or above | Cannot be negative |
+
+Duplicate rows with the same site and timestamp are also skipped to avoid 
+double-counting readings from the same sensor at the same time.
+
+### Alert Threshold Rules
+
+Once a row passes validation, the following rules are applied to compute the 
+alert status stored alongside each reading.
+
+**Pest alerts:**
+
+| Condition | Threshold | Alert Type | Status |
+|---|---|---|---|
+| Pest trap count | 5 or more | pest_action | Warning |
+| Pest trap count | 20 or more | pest_outbreak | Critical |
+
+**Disease alerts** (all three conditions must be met together):
+
+| Condition | Temperature | Humidity | Leaf Wetness | Alert Type | Status |
+|---|---|---|---|---|---|
+| Disease moderate | 10°C to 25°C | 90% or above | 0.6 or above | disease_moderate | Warning |
+| Disease high | 10°C to 25°C | 95% or above | 0.85 or above | disease_high | Critical |
+
+**Status priority:** If both a pest and a disease alert trigger on the same 
+reading, the critical status takes priority over warning. A reading is only 
+marked normal if none of the above conditions are met.
+
+**Note:** Rainfall and temperature are stored and used for trend analysis on 
+the researcher dashboard but do not trigger alerts on their own. Rainfall was 
+excluded from alert rules because short heavy rain events are common and not 
+directly indicative of crop risk without additional context.
+
 
 ---------
+
+
 ## 1.10 Language Support (Afrikaans)
 
 ### Decision
