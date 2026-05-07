@@ -341,6 +341,14 @@ rated it 5 out of 5, which gave us confidence that adding the explanation and
 score made the results clear enough for non-technical farmers to understand 
 and act on.
 
+((((explain the language chage and how confidince score is caculated)))))))))))))
+
+
+| Before | After |
+|--------|---------|
+|<img width="317" height="353" alt="scanner-result-before" src="https://github.com/user-attachments/assets/524adee2-7652-400d-be72-7e3eeb6747ea" /> | <img width="312" height="377" alt="scaner-result-after" src="https://github.com/user-attachments/assets/3698986f-f1ae-40c9-81f7-45ed6d1ef4b7" /> |
+
+
 ### Recent Scan History
 
 We also added a recent scan history section to the scanner page, which displays 
