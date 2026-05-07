@@ -93,7 +93,8 @@ Farmers Dashboard
 
 | Simple | Detailed |
 |--------|-------|
-| <img width="480" alt="Dashboard with one view" src="https://github.com/user-attachments/assets/9a7507bb-9191-4c0b-9c86-f3bb1de1afa7" /> | <img width="480" alt="Dashboard with two views" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> 
+| <img width="480" alt="Dashboard with one view" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> | <img width="480" alt="Dashboard with two views" src="https://github.com/user-attachments/assets/21fa4a7a-2f19-48eb-8c78-29b7640cb051" /> 
+
 
 
 
