@@ -816,38 +816,7 @@ The wireframes were hand-drawn to explore the core layout and user flows before 
 --------
 
 
-## 2.2 Screens Designed
-
-### Landing / Public Dashboard
-The entry point for unauthenticated users. Displays three status cards (e.g. Soil, Humidity, Temperature), a multi-line environmental trend chart, a secondary trend graph, a list of plant/crop categories, and an information section at the bottom. Navigation includes Register and Sign In links. This screen establishes at a glance whether conditions are normal, at warning, or critical.
-
-### Sign In Page
-A simple form with role selection (Farmer or Researcher), a name or email field, password, and an optional organisation code field. The role selection at sign-in determines which dashboard the user is directed to after authentication.
-
-### Registration Page
-An extended form collecting: role selection (Farmer or Researcher), first and last name, email, organisation code (for researchers), years of experience, and password confirmation. On successful registration, the user is directed to the Community Blog.
-
-### Researcher Dashboard (Authenticated)
-Displays a welcome message, metric filter tabs (Temp, Humidity, pH, Soil), a primary multi-series line chart showing fluctuating environmental readings, a secondary table/list panel on the left, and a secondary comparison chart on the right. A Sign Out button is accessible at the bottom left. This dashboard is more data-dense than the farmer view.
-
-### Community Blog
-Accessible after sign-in or registration. Includes a post creation panel with a details field and a submit button, a chart showing Farmer posts vs. Researcher posts over time, and a list of community posts color-coded by role (blue for farmer, green for researcher). A Sign Out option is present.
-
-### Profile Page
-Displays the user's personal information and account details. Includes a Sign Out button at the bottom.
-
-### About Us Page
-A text-based informational page providing context on the project and its mission. Accessible via sidebar navigation. Includes a Sign Out option.
-
-
-## 2.5 UX Design Principles Applied
-* Color-coded status indicators to make conditions immediately legible without text reading
-* Plain language throughout — no technical sensor jargon in farmer-facing screens
-* Mobile-first layout to support lower-end Android devices and rural connectivity
-* Minimal navigation structure: Dashboard, Blog, Profile, Sign Out — reducing cognitive load
-* Role-appropriate information density — farmers see summaries, researchers see raw data
-
-## 2.6 Accessibility Considerations
+## 2.1 Accessibility Considerations
 Based on the Azibo persona and the accessibility task assigned in the project, the following considerations apply to the wireframe design:
 * Color alone is not used to convey status — icons or text labels accompany all color-coded indicators
 * Font sizes are sufficient for readability on small screens
