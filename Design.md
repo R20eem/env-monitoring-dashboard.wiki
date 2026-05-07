@@ -67,7 +67,12 @@ Maintaining two dashboards did add extra development effort, bug fixes sometimes
 
 | Farmer Dashboard | Researcher Dachboard |
 |--------|-------|
-| <img width="480" alt="Farmer's Dashboard" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> | <img width="480" alt="Researcher's's Dashboard" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> 
+| <img width="480" alt="Farmer's Dashboard" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> | <img width="480" alt="Researcher's's Dashboard" src="https://github.com/user-attachments/assets/30de5668-748f-48f6-b712-85a48444b6b8" /> 
+
+
+
+
+
 
 ### Change After Testing
 Initially the farmer dashboard had one single view. During Phase 1 UX testing, 
@@ -94,7 +99,6 @@ Farmers Dashboard
 | Simple | Detailed |
 |--------|-------|
 | <img width="480" alt="Dashboard with one view" src="https://github.com/user-attachments/assets/c4b7dcf1-f423-473d-bcc5-783b4fed07d8" /> | <img width="480" alt="Dashboard with two views" src="https://github.com/user-attachments/assets/21fa4a7a-2f19-48eb-8c78-29b7640cb051" /> 
-
 
 
 
