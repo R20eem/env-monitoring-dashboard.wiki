@@ -740,6 +740,10 @@ the translation was wrong, that defeats the entire purpose of the feature.
 Afrikaans was the most practical and responsible starting point given these 
 constraints.
 
+
+<img width="700" height="359" alt="afrikaans" src="https://github.com/user-attachments/assets/9f3fe1de-78d2-4578-ad2c-1c96530a54d0" />
+
+
 ### Trade-off
 Supporting only Afrikaans means a large portion of the farmers we designed for 
 may still not be able to use the system in their first language. This is a 
