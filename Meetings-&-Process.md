@@ -142,7 +142,7 @@ Review current development progress and update task responsibilities
 ### Action Items
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
-| Develop backend for dashboard | Quintin | [#](https://github.com/R20eem/env-monitoring-dashboard/issues/) | 2026 |  
+| Develop backend for dashboard | Quintin | [#7](https://github.com/R20eem/env-monitoring-dashboard/issues/7) | 2026 |
 
 ### Progress Update  
 - Login and registration pages completed  
@@ -254,7 +254,7 @@ Discuss project progress, asking questions, and receive feedback on system direc
 |------|------------|----------|
 | Improve communication between frontend and backend teams | All Members | Ongoing |
 | Clarify data format and backend–frontend integration | Backend Team | Next Meeting |
- 
+
 ### Notes  
 - Follow-up meeting suggested after Easter break  
 
@@ -291,8 +291,7 @@ Review overall project progress, discuss testing, improvements, documentation up
 | Improve navigation bar consistency and responsiveness | Tenyi | 5 May |
 | Offline functionality | Maryam | 5 May |
 | Password visibility | Quintin | 5 May |
- 
- 
+
 ### Progress Update  
 - Two tests completed by Reem  
 - Additional testing planned with more users
