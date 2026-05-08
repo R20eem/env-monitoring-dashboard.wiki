@@ -388,7 +388,7 @@ Full rationale in [Design Decisions — Export Button Placement](Design-Decision
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
 | P1 | ✔ | 27s | 3 |  | user did not notice but nav bar in researcher page shows the farmers pages  |
-| P2 | ✔  | 16.3 | 5 | the issue has been fixed after P1 so now it looks good |  |
+| P2 | ✔  | 26s | 5 | - |  |
 
 ---
 
