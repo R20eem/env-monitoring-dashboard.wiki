@@ -357,31 +357,29 @@ Full rationale in [Design Decisions — Export Button Placement](Design-Decision
 
 ## UX Testing Matrix **PHASE 2, Post-improvments**
 
-### T1: Register & Login
+### T1: Register
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 |  |  |  |  |  |
+| P1 | ✔ | 66.9s | 5 | - | - |
 | P2 |  |  |  |  |  |
 
 ---
-
-### T2: View Dashboard
+### T2: Login
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 |  |  |  |  |  |
+| P1 | ✔ | 27.3s | 5 | - | - |
+| P2 |  |  |  |  |  |
+
+
+### T3: View Dashboard
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 | ✔ | 5.2s | 5 |  |  |
 | P2 |  |  |  |  |  |
 | P3 |  |  |  |  |  |
-
----
-
-### T3: Use ML Scanner
-
-| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
-|------------|--------------|----------|--------------|----------|-----------------|
-| P1 |  |  |  |  |  |
-| P2 |  |  |  |  |  |
 
 ---
 
@@ -389,7 +387,7 @@ Full rationale in [Design Decisions — Export Button Placement](Design-Decision
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 |  |  |  |  |  |
+| P1 | ✔ | 17.13s |  |  |  |
 | P2 |  |  |  |  |  |
 
 ---
@@ -398,7 +396,7 @@ Full rationale in [Design Decisions — Export Button Placement](Design-Decision
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 |  |  |  |  |  |
+| P1 | ✔ | 1.86s |  |  |  |
 | P2 |  |  |  |  |  |
 ---
 
@@ -406,8 +404,16 @@ Full rationale in [Design Decisions — Export Button Placement](Design-Decision
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P3 |  |  |  |  |  |
+| P3 | ✔ | 5.75s |  |  |  |
 | P4 |  |  |  |  |  |
+
+---
+### T7: Use ML Scanner
+
+| Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
+|------------|--------------|----------|--------------|----------|-----------------|
+| P1 | ✔ | 17.52s |  |  |  |
+| P2 |  |  |  |  |  |
 
 ---
 
