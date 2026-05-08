@@ -4,7 +4,7 @@
 
 A security policy is a set of criteria used to provide security services. 
 It defines what those services should provide and constrains how they should 
-be implemented (University of Leeds, COMP2860, 2026). For example, a password 
+be implemented (COMP2860, 2026). For example, a password 
 policy defines how many and what characters must be used, and an access policy 
 defines what resources certain users can view or edit.
 
