@@ -1,21 +1,19 @@
 ## Authentication System
-- [[Authentication System]]
+- [[Authentication System - Overview & Setup]]
+- [[Authentication System - Implementation Details]]
 
 ## Public System
+- [[Public System]]
 
 ## Farmer System
+- [[Farmer System]]
 
 ## Researcher System
+- [[Researcher System]]
 
 ## Blog system 
+- [[Blog System]]
 
-## Challenges (not the main challenges page so make it short) 
-What to include here:
-feature problems and technical issues
-such as 
-difficulty connecting frontend to backend
-handling missing data
-UI complexity
-or maybe network stuff
-duplicate folder 
+## Challenges
+- [[Challenges]] 
 
