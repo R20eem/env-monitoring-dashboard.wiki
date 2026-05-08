@@ -1,6 +1,6 @@
 # Wireframes
 
-## Overview
+### Overview
 
 Our wireframing process ran across five meetings and changed quite a bit as we 
 got a better understanding of what our users actually needed. Each wireframe is 
@@ -174,7 +174,9 @@ For how these decisions translated into the final system and what changed after
 UX testing, see the [Design Decisions](Design-Decisions) page.
 
 -------
-## 1.1 Overview
+# Design Decisions 
+
+## Overview
 This section documents the key design decisions made during the development of the 
 Eco Leaf interface. Each decision is linked to a specific user need identified 
 through our personas and job stories, and where relevant, updated based on findings 
@@ -809,9 +811,6 @@ a new account. This is a minor limitation, but for the scope of this project it
 was not a priority since farmers and researchers are distinct user groups with 
 no overlap in our personas. A future version could allow role switching or 
 multiple roles per account if needed.
-# Wireframe & UX Testing
-## 2.1 Wireframe Overview
-The wireframes were hand-drawn to explore the core layout and user flows before committing to a high-fidelity implementation. They map out the primary screens of the Smart Pest Monitor application and the navigation between them.
 
 ----
 
@@ -929,7 +928,7 @@ No Level A or Level AA failures remain in the final system.
 
 ---
 
-### Manual and Automated Accessibility Checklist
+## 2.2 Manual and Automated Accessibility Checklist
 
 The following checks were carried out using WAVE, the WebAIM Contrast Checker, 
 and manual browser testing during development.
