@@ -366,3 +366,5 @@ References
 FastAPI (n.d.) *FastAPI Documentation*. Available at: https://fastapi.tiangolo.com/ (Accessed: 27 April 2026).
 
 SQLite (n.d.) *SQLite Documentation*. Available at: https://www.sqlite.org/docs.html (Accessed: 27 April 2026).
+
+ClaudeAI was used to generate the database diagram and the class diagram used in this page.
