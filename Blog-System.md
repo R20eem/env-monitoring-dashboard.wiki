@@ -1,0 +1,7 @@
+Unauthenticated users can read everything on the community blog without having to login. An auth guard was implemented in an earlier version of `blog.js` but was removed based on the premise that the blog was always meant to be open to anyone.
+ 
+Posts can be created by farmers and researchers; a Bearer token authenticates them. The backend will then decide the user's role from the token, which is then stored against the post as `author_role`. The frontend renders this as role badges, green for farmers (`.badge-farmer` CSS class), blue for researchers (`.badge-researcher` CSS class).
+ 
+Filtering to farmer and researcher posts, users can look for specific posts, each being displayed in reverse chronological order. `/posts/{post_id}/like` handles user likes with `POST` and `DELETE`, and the backend returns an updated `likes_count` after each action. Comments load via `GET /posts/{post_id}/comments`. Likes are updated without having to refresh the page, while comments open on demand. Unauthenticated visitors see a sign in prompt instead of a comment field.
+ 
+When the backend is unreachable, `blog.js` will fall back to `SAMPLE_POSTS` and `SAMPLE_COMMENTS` which contain hardcoded values. The fallback content includes both English and Afrikaans variants (`content_en` and `content_af`), ensuring compatibility with the internationalisation system in `frontend/js/l18n.js`.
