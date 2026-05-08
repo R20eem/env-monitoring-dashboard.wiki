@@ -15,5 +15,4 @@
 - [[Blog System]]
 
 ## Challenges
-- [[Challenges]] 
-
+- [[Challenges]]
