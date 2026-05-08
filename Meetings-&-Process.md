@@ -215,7 +215,7 @@ Finalise system structure, define features for each user type, and prepare for t
 - Break down complex features earlier  
 - Plan frontend–backend integration more clearly  
 
-Note: Task allocation for the Easter break was completed after this meeting and is documented in [Project Management](Project Management).
+Note: Task allocation for the Easter break was completed after this meeting and is documented in [Project Management](Project-Management).
 
 
 
@@ -260,8 +260,7 @@ Discuss project progress, asking questions, and receive feedback on system direc
 
 
 
-## Week 6 – Progress Review & Testing Planning (After The Easter)  
- 
+## Week 6 – Progress Review & Testing Planning (After The Easter)
 ### Meeting Details  
 **Date:** 29 Apr 2026  
 **Duration:** 58 minutes     
