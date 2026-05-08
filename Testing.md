@@ -361,25 +361,25 @@ Full rationale in [Design Decisions — Export Button Placement](Design-Decision
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | ✔ | 66.9s | 5 | - | - |
-| P2 |  |  |  |  |  |
+| P1 | ✔ | 66.9s | 5 | Everything was good but the user was slow in typing | - |
+| P2 | ✔ | 34.23s | 5 | -  | - |
 
 ---
 ### T2: Login
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | ✔ | 27.3s | 5 | - | - |
-| P2 |  |  |  |  |  |
+| P1 | ✔ | 27.3s | 4 | - | - |
+| P2 | ✔ | 19.79 | 5 | - | - |
 
 
 ### T3: View Dashboard
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | ✔ | 5.2s | 5 |  |  |
-| P2 |  |  |  |  |  |
-| P3 |  |  |  |  |  |
+| P1 | ✔ | 5.2s | 5 | User mention it is clear how to view the dashboard | - |
+| P2 | ✔ | 9.1s | 4 | - | - |
+| P3 | ✔ | 7.05s | 4 | - | - |
 
 ---
 
@@ -387,8 +387,8 @@ Full rationale in [Design Decisions — Export Button Placement](Design-Decision
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | ✔ | 17.13s |  |  |  |
-| P2 |  |  |  |  |  |
+| P1 | ✔ | 27s | 3 |  | user did not notice but nav bar in researcher page shows the farmers pages  |
+| P2 | ✔  | 16.3 | 5 | the issue has been fixed after P1 so now it looks good |  |
 
 ---
 
@@ -396,24 +396,24 @@ Full rationale in [Design Decisions — Export Button Placement](Design-Decision
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | ✔ | 1.86s |  |  |  |
-| P2 |  |  |  |  |  |
+| P1 | ✔ | 1.86s | 5 | user comment"one of the esaist task" | - |
+| P2 | ✔ | 2.33s | 5 | - | - |
 ---
 
 ### T6: Export Data
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P3 | ✔ | 5.75s |  |  |  |
-| P4 |  |  |  |  |  |
+| P3 | ✔ | 5.75s | 5 | - | - |
+| P4 | ✔ | 5.26 | 5 | - | - |
 
 ---
 ### T7: Use ML Scanner
 
 | Participant | Success (✔/✖) | Time (s) | Rating (1–5) | Comments | Issues Observed |
 |------------|--------------|----------|--------------|----------|-----------------|
-| P1 | ✔ | 17.52s |  |  |  |
-| P2 |  |  |  |  |  |
+| P1 | ✔ | 17.52s | 5 | - | - |
+| P2 | ✔ | 14.78s | 5 | - | - |
 
 ---
 
