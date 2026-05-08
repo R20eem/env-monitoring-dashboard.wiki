@@ -9,7 +9,6 @@
 - [[Implementation]]
 - [[Testing]]
 - [[Meetings & Process]]
-- [[Task Allocation]]
 - [[Project Management]]
 
 
