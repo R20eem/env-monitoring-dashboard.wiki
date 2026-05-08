@@ -1,6 +1,6 @@
 ## Authentication System
-- [[Authentication System - Overview & Setup]]
-- [[Authentication System - Implementation Details]]
+- [[Overview & Setup]]
+- [[Implementation Details]]
 
 ## Public System
 - [[Public System]]
