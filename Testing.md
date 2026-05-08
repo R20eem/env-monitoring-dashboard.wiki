@@ -417,6 +417,26 @@ Full rationale in [Design Decisions — Export Button Placement](Design-Decision
 
 ---
 
+
+## UX Testing Phase 2 — Summary
+
+Phase 2 testing was carried out after implementing the improvements identified 
+in Phase 1. Overall the results showed a clear improvement across all tasks. 
+Registration time dropped significantly for P1 from over a minute to 66.9 
+seconds, and login improved from 1:07 to 27.3 seconds, directly reflecting 
+the impact of the password visibility toggle. The dashboard task was completed 
+in under 10 seconds by all three participants and rated 4 or 5 out of 5, 
+compared to P1's rating of 2 out of 5 in Phase 1. The scanner task improved 
+from 10 to 43 seconds in Phase 1 to 14 to 17 seconds in Phase 2, and the 
+export task dropped from 27 seconds to under 6 seconds following the button 
+relocation. The only issue observed was that the researcher navigation bar 
+showed farmer page links, which was noted for a future fix. Filter posts 
+remained the fastest task with P1 completing it in 1.86 seconds and commenting 
+it was "one of the easiest tasks".
+
+
+---
+
 ## 4.5 Authentication Testing
 
 We tested the authentication part of the system using automated tests written with **pytest**. The goal was to check that both farmers and researchers can register and log in properly, and that protected routes only work when a valid token is provided.
