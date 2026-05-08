@@ -142,7 +142,7 @@ Review current development progress and update task responsibilities
 ### Action Items
 | Task | Assigned To | Linked Issue | Deadline |
 |------|------------|--------------|----------|
-| Develop backend for dashboard | Quintin | [#7](https://github.com/R20eem/env-monitoring-dashboard/issues/7) | 2026 |
+| Develop backend for dashboard | Quintin | [#33](https://github.com/R20eem/env-monitoring-dashboard/issues/33) | 26 March 2026 |
 
 ### Progress Update  
 - Login and registration pages completed  
