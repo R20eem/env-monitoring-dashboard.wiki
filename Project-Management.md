@@ -38,3 +38,5 @@ The CI workflow runs on every push and every Pull Request, so if any test fails 
 ## Issue Tracking and Project Board
 
 GitHub Issues were the main record of work to be done. Each issue was assigned to a team member, and issue numbers were referenced directly in the [Task Allocation](Task-Allocation) page (e.g. `#18`, `#46`, `#74`) so planning documents and executable work were always linked. The GitHub Project Board mirrored these issues and was used during weekly meetings as the reference point for status updates (we may not have had many meetings, but we always knew where each person was).
+
+## agreed on comment format
